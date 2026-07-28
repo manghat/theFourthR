@@ -1,26 +1,1099 @@
 @import "tailwindcss";
 
+/* ==========================================================================
+   The Fourth R — "Deep Field" (ticket 05, amended by decision #28)
+   A committed dark world. Boldness is spent in exactly one place: the gold
+   on the word "curiosity". Everything else is quiet.
+   The hero is cosmic; the reading column below it is a document.
+   ========================================================================== */
+
+@theme {
+  --color-ground: #070b12;
+  --color-ink: #eef2fb;
+  /* 8.0:1 on the ground — safe for small text */
+  --color-muted: #9aa6bd;
+  /* 6.0:1 on the ground — larger text, rules, decoration */
+  --color-faint: #828ea6;
+  --color-accent: #f7c56b;
+  --color-accent-hot: #ffe6ab;
+  --color-focus: #6fb7ff;
+  --color-cap: #9fb0d0;
+  --color-on-accent: #151007;
+  --color-warn: #ff9a8a;
+
+  --font-display: var(--font-instrument-serif), Georgia, serif;
+  --font-body: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-plex-mono), ui-monospace, Menlo, monospace;
+}
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  color-scheme: dark;
+  /* the reading measure — ~62–66 characters at the body size */
+  --measure: 39rem;
+  /* the outer frame every band shares, so the hero and the document below it
+     start on the same left edge */
+  --frame: 54rem;
+  --pad: clamp(1.25rem, 5vw, 2.5rem);
+  --rule: color-mix(in srgb, var(--color-ink) 14%, transparent);
+  --panel: color-mix(in srgb, var(--color-ink) 4%, transparent);
+  --panel-line: color-mix(in srgb, var(--color-ink) 11%, transparent);
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+* {
+  box-sizing: border-box;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 2rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
   }
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-ground);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  font-size: clamp(1.0625rem, 0.98rem + 0.34vw, 1.1875rem);
+  line-height: 1.68;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow-x: hidden;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--color-accent) 30%, transparent);
+  color: var(--color-ink);
+}
+
+a {
+  color: inherit;
+}
+
+/* --------------------------------------------------------------------------
+   Skip link
+   -------------------------------------------------------------------------- */
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 100;
+  background: var(--color-accent);
+  color: var(--color-on-accent);
+  padding: 0.75rem 1.25rem;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  border-radius: 0 0 6px 0;
+}
+.skip-link:focus {
+  left: 0;
+}
+
+/* --------------------------------------------------------------------------
+   Shared building blocks
+   -------------------------------------------------------------------------- */
+
+/* The frame is centred; the text inside it is capped at the reading measure
+   and sits against the frame's left edge — the same edge the hero starts on. */
+.column {
+  width: 100%;
+  max-width: var(--frame);
+  margin-inline: auto;
+  padding-inline: var(--pad);
+}
+
+.column > * {
+  max-width: var(--measure);
+}
+
+/* the join panel wants more room than a reading measure */
+.column-form > * {
+  max-width: 44rem;
+}
+
+/* a full-width frame for grids that would be cramped at the measure */
+.column-wide {
+  width: 100%;
+  max-width: var(--frame);
+  margin-inline: auto;
+  padding-inline: var(--pad);
+}
+
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  line-height: 1;
+}
+.eyebrow::before {
+  content: "";
+  width: 2rem;
+  height: 1px;
+  background: currentColor;
+  opacity: 0.6;
+  flex: none;
+}
+
+/* --------------------------------------------------------------------------
+   Hero — the one cosmic moment. The broken pattern is real, selectable text.
+   -------------------------------------------------------------------------- */
+
+.hero {
+  position: relative;
+  min-height: min(88svh, 46rem);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-block: clamp(4rem, 12vh, 7rem);
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.hero-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  z-index: -1;
+  pointer-events: none;
+}
+
+/* the band's lower edge dissolves into the document below */
+.hero::after {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  bottom: 0;
+  height: 8rem;
+  z-index: -1;
+  background: linear-gradient(to bottom, transparent, var(--color-ground));
+  pointer-events: none;
+}
+
+.hero-inner {
+  width: 100%;
+  max-width: var(--frame);
+  margin-inline: auto;
+  padding-inline: var(--pad);
+}
+
+.pattern {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(2rem, 7.4vw, 4.5rem);
+  line-height: 1.06;
+  letter-spacing: -0.015em;
+  margin: 0;
+}
+
+.pattern .three {
+  display: block;
+  color: color-mix(in srgb, var(--color-ink) 88%, transparent);
+}
+
+.pattern .cap {
+  color: var(--color-cap);
+}
+
+.pattern .word {
+  white-space: nowrap;
+}
+
+.pattern .sep {
+  color: var(--color-faint);
+  opacity: 0.55;
+  padding-inline: 0.08em;
+}
+
+/* the break — a new line, a different colour, on fire */
+.pattern .fourth {
+  display: block;
+  margin-top: 0.12em;
+  color: var(--color-accent);
+  text-shadow: 0 0 32px color-mix(in srgb, var(--color-accent) 45%, transparent);
+}
+
+.wordmark {
+  margin-top: clamp(1.75rem, 5vh, 2.75rem);
+  font-family: var(--font-display);
+  font-size: clamp(1.2rem, 2.6vw, 1.75rem);
+  line-height: 1.2;
+  color: var(--color-ink);
+}
+
+.wordmark-tag {
+  color: var(--color-muted);
+  font-style: italic;
+}
+
+/* --------------------------------------------------------------------------
+   The manifesto — document register. No ambient motion down here.
+   -------------------------------------------------------------------------- */
+
+.manifesto {
+  padding-block: clamp(1rem, 4vh, 2rem) clamp(3rem, 8vh, 5rem);
+}
+
+.beat {
+  margin-block: clamp(2rem, 5.5vh, 3.25rem);
+}
+
+.beat > p + p {
+  margin-top: 1.15em;
+}
+
+.beat p {
+  text-wrap: pretty;
+}
+
+/* beat 1 — the hook, set as a lead */
+.lead {
+  font-family: var(--font-display);
+  font-size: clamp(1.4rem, 1.1rem + 1.5vw, 1.95rem);
+  line-height: 1.32;
+  letter-spacing: -0.005em;
+  color: var(--color-ink);
+}
+
+/* beat 4 — the lyrical peak */
+.peak {
+  font-family: var(--font-display);
+  font-size: clamp(1.25rem, 1.05rem + 1vw, 1.6rem);
+  line-height: 1.42;
+}
+
+.beat strong {
+  font-weight: 600;
+  color: var(--color-ink);
+}
+
+.beat em {
+  font-style: italic;
+}
+
+/* "curiosity" wherever it lands in the prose */
+.spark {
+  color: var(--color-accent);
+  font-weight: 600;
+}
+
+.aside {
+  color: var(--color-muted);
+  font-style: italic;
+}
+
+.kicker {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 1.2rem + 1.6vw, 2.2rem);
+  line-height: 1.28;
+  color: var(--color-ink);
+}
+
+.rule {
+  border: 0;
+  border-top: 1px solid var(--rule);
+  margin-block: clamp(2.5rem, 7vh, 4rem);
+}
+
+/* the property list in beat 6 */
+.properties {
+  list-style: none;
+  margin: 1.4em 0 0;
+  padding: 0;
+  display: grid;
+  gap: 1.05em;
+}
+
+.properties li {
+  padding-left: 1.1rem;
+  border-left: 2px solid color-mix(in srgb, var(--color-accent) 40%, transparent);
+}
+
+/* --------------------------------------------------------------------------
+   Expanders — native <details>, so they work with JS off and expose
+   aria-expanded for free.
+   -------------------------------------------------------------------------- */
+
+.expander {
+  margin-top: 1.6em;
+  border: 1px solid var(--panel-line);
+  border-radius: 8px;
+  background: var(--panel);
+}
+
+.expander > summary {
+  cursor: pointer;
+  list-style: none;
+  padding: 0.85rem 1.1rem;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.expander > summary::-webkit-details-marker {
+  display: none;
+}
+
+.expander > summary::before {
+  content: "+";
+  font-size: 1rem;
+  line-height: 1;
+  width: 0.9rem;
+  color: var(--color-faint);
+}
+
+.expander[open] > summary::before {
+  content: "–";
+}
+
+.expander > summary:hover {
+  color: var(--color-accent-hot);
+}
+
+.expander-body {
+  padding: 0 1.1rem 1.15rem;
+  font-size: 0.97em;
+  color: color-mix(in srgb, var(--color-ink) 92%, transparent);
+}
+
+.expander-body > * + * {
+  margin-top: 1em;
+}
+
+.expander-body .position {
+  border-top: 1px solid var(--rule);
+  padding-top: 1em;
+  color: var(--color-muted);
+}
+
+.problem-list {
+  color: var(--color-muted);
+}
+
+/* --------------------------------------------------------------------------
+   Signature block
+   -------------------------------------------------------------------------- */
+
+.signature {
+  font-size: 0.97rem;
+  line-height: 1.6;
+  color: var(--color-muted);
+  border-left: 2px solid var(--rule);
+  padding-left: 1.1rem;
+}
+
+.signature strong {
+  color: var(--color-ink);
+  font-weight: 600;
+}
+
+.signature a {
+  color: var(--color-muted);
+  text-decoration-color: var(--color-faint);
+  text-underline-offset: 3px;
+}
+.signature a:hover {
+  color: var(--color-ink);
+}
+
+/* --------------------------------------------------------------------------
+   Links in prose
+   -------------------------------------------------------------------------- */
+
+.link {
+  color: var(--color-accent);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  text-decoration-color: color-mix(in srgb, var(--color-accent) 45%, transparent);
+}
+.link:hover {
+  text-decoration-color: var(--color-accent);
+}
+
+/* --------------------------------------------------------------------------
+   Buttons
+   -------------------------------------------------------------------------- */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 1rem;
+  line-height: 1;
+  padding: 0.95rem 1.5rem;
+  border: 0;
+  border-radius: 4px;
+  background: var(--color-accent);
+  color: var(--color-on-accent);
+  cursor: pointer;
+  text-decoration: none;
+  transition: filter 0.18s ease, transform 0.18s ease;
+  box-shadow: 0 0 28px color-mix(in srgb, var(--color-accent) 26%, transparent);
+}
+.btn:hover:not(:disabled) {
+  filter: brightness(1.06);
+  transform: translateY(-1px);
+}
+.btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.btn-quiet {
+  background: none;
+  border: 0;
+  padding: 0.4rem 0;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+  color: var(--color-muted);
+  cursor: pointer;
+  text-decoration: underline;
+  text-decoration-color: var(--rule);
+  text-underline-offset: 4px;
+}
+.btn-quiet:hover {
+  color: var(--color-accent);
+}
+
+/* --------------------------------------------------------------------------
+   Join panel
+   -------------------------------------------------------------------------- */
+
+.join {
+  border: 1px solid var(--panel-line);
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--color-ink) 3%, transparent);
+  padding: clamp(1.25rem, 4vw, 2.25rem);
+  scroll-margin-top: 2rem;
+}
+
+.join-headline {
+  font-family: var(--font-display);
+  font-size: clamp(1.75rem, 1.4rem + 1.8vw, 2.6rem);
+  line-height: 1.15;
+  margin: 0;
+}
+.join-headline .accent {
+  color: var(--color-accent);
+}
+
+.join-sub {
+  margin-top: 0.7rem;
+  color: var(--color-muted);
+  font-size: 0.97rem;
+}
+
+fieldset {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+}
+
+legend {
+  padding: 0;
+}
+
+.field-label,
+.legend-label {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+  margin-bottom: 0.6rem;
+}
+
+/* --- the five pieces ----------------------------------------------------- */
+
+.pieces {
+  display: grid;
+  gap: 0.6rem;
+}
+
+.piece {
+  position: relative;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.85rem;
+  align-items: start;
+  padding: 0.95rem 1.05rem;
+  border: 1px solid var(--panel-line);
+  border-radius: 9px;
+  background: color-mix(in srgb, var(--color-ink) 2%, transparent);
+  cursor: pointer;
+  transition: border-color 0.18s ease, background 0.18s ease;
+}
+.piece:hover {
+  border-color: color-mix(in srgb, var(--color-accent) 40%, transparent);
+}
+.piece:has(input:checked) {
+  border-color: color-mix(in srgb, var(--color-accent) 70%, transparent);
+  background: color-mix(in srgb, var(--color-accent) 7%, transparent);
+}
+.piece:has(input:focus-visible) {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 3px;
+}
+
+.piece-label {
+  font-weight: 600;
+  color: var(--color-ink);
+}
+
+.piece-sub {
+  display: block;
+  margin-top: 0.15rem;
+  font-size: 0.88rem;
+  line-height: 1.5;
+  color: var(--color-muted);
+}
+
+/* the real control — visually replaced by .tick, but never removed from the
+   accessibility tree or the tab order */
+.control {
+  position: absolute;
+  opacity: 0;
+  width: 1.15rem;
+  height: 1.15rem;
+  margin: 0;
+}
+
+.tick {
+  flex: none;
+  width: 1.15rem;
+  height: 1.15rem;
+  margin-top: 0.28rem;
+  border: 1.5px solid var(--color-faint);
+  border-radius: 4px;
+  display: grid;
+  place-items: center;
+  transition: border-color 0.18s ease, background 0.18s ease;
+}
+.tick::after {
+  content: "";
+  width: 0.62rem;
+  height: 0.34rem;
+  border-left: 2px solid var(--color-on-accent);
+  border-bottom: 2px solid var(--color-on-accent);
+  transform: rotate(-45deg) scale(0.4);
+  opacity: 0;
+  transition: opacity 0.14s ease, transform 0.14s ease;
+}
+:checked + .tick {
+  background: var(--color-accent);
+  border-color: var(--color-accent);
+}
+:checked + .tick::after {
+  opacity: 1;
+  transform: rotate(-45deg) scale(1);
+}
+
+/* --- the second tier ----------------------------------------------------- */
+
+.tier {
+  margin-top: 0.6rem;
+  margin-left: clamp(0rem, 2vw, 1rem);
+  padding: 1.05rem;
+  border: 1px dashed var(--panel-line);
+  border-left: 2px solid color-mix(in srgb, var(--color-accent) 45%, transparent);
+  border-radius: 0 9px 9px 0;
+  background: color-mix(in srgb, var(--color-ink) 2%, transparent);
+}
+
+.tier-prompt {
+  font-size: 0.95rem;
+  color: var(--color-muted);
+  margin: 0 0 0.9rem;
+}
+.tier-prompt strong {
+  color: var(--color-ink);
+  font-weight: 600;
+}
+
+.tier-group + .tier-group {
+  margin-top: 1.1rem;
+}
+
+.tier-group-name {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--color-faint);
+  margin-bottom: 0.45rem;
+}
+
+.problem {
+  border-bottom: 1px solid var(--rule);
+  padding-block: 0.55rem;
+}
+.problem:last-child {
+  border-bottom: 0;
+}
+
+.problem-row {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.75rem;
+  align-items: start;
+  cursor: pointer;
+  position: relative;
+}
+.problem-row:has(input:focus-visible) {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+.problem-name {
+  font-weight: 600;
+  font-size: 0.97rem;
+  color: var(--color-ink);
+}
+.problem-row:has(input:checked) .problem-name {
+  color: var(--color-accent);
+}
+
+.problem-one-liner {
+  display: block;
+  margin-top: 0.1rem;
+  font-size: 0.87rem;
+  line-height: 1.5;
+  color: var(--color-muted);
+}
+
+/* the "what makes it hard" disclosure sits OUTSIDE the label, so opening it
+   never toggles the checkbox */
+.hard {
+  margin: 0.35rem 0 0 1.9rem;
+}
+.hard > summary {
+  list-style: none;
+  cursor: pointer;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.06em;
+  color: var(--color-faint);
+  text-transform: uppercase;
+  display: inline-flex;
+  gap: 0.4rem;
+  padding: 0.2rem 0;
+}
+.hard > summary::-webkit-details-marker {
+  display: none;
+}
+.hard > summary::before {
+  content: "+";
+}
+.hard[open] > summary::before {
+  content: "–";
+}
+.hard > summary:hover {
+  color: var(--color-accent);
+}
+.hard-body {
+  font-size: 0.87rem;
+  line-height: 1.6;
+  color: var(--color-muted);
+  padding: 0.3rem 0 0.5rem;
+}
+.tag {
+  display: inline-block;
+  margin-top: 0.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  color: var(--color-faint);
+}
+
+/* --- escape hatch -------------------------------------------------------- */
+
+.escaped {
+  font-size: 0.93rem;
+  color: var(--color-muted);
+  margin: 0 0 0.6rem;
+}
+.escaped strong {
+  color: var(--color-accent);
+  font-weight: 600;
+}
+
+/* --- text fields --------------------------------------------------------- */
+
+.fields {
+  display: grid;
+  gap: 1.05rem;
+  margin-top: 1.75rem;
+}
+
+@media (min-width: 34rem) {
+  .fields-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.05rem;
+  }
+}
+
+.input,
+.textarea {
+  width: 100%;
+  font: inherit;
+  font-size: 1rem;
+  color: var(--color-ink);
+  background: color-mix(in srgb, var(--color-ground) 70%, black);
+  border: 1px solid var(--panel-line);
+  border-radius: 7px;
+  padding: 0.75rem 0.9rem;
+  transition: border-color 0.18s ease;
+}
+.textarea {
+  min-height: 5.5rem;
+  resize: vertical;
+  line-height: 1.55;
+}
+.input::placeholder,
+.textarea::placeholder {
+  color: var(--color-faint);
+  opacity: 1;
+}
+.input:hover,
+.textarea:hover {
+  border-color: color-mix(in srgb, var(--color-ink) 22%, transparent);
+}
+.input[aria-invalid="true"] {
+  border-color: var(--color-warn);
+}
+
+.optional {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  letter-spacing: 0.12em;
+  color: var(--color-faint);
+  text-transform: uppercase;
+}
+
+.field-error {
+  margin-top: 0.4rem;
+  font-size: 0.85rem;
+  color: var(--color-warn);
+}
+
+/* --- the three tick-boxes at the foot ------------------------------------ */
+
+.checks {
+  display: grid;
+  gap: 0.9rem;
+  margin-top: 1.75rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--rule);
+}
+
+.check {
+  position: relative;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.8rem;
+  align-items: start;
+  cursor: pointer;
+}
+.check:has(input:focus-visible) {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+.check-label {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: var(--color-ink);
+}
+.check-note {
+  display: block;
+  margin-top: 0.2rem;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: var(--color-muted);
+}
+
+/* --- submit -------------------------------------------------------------- */
+
+.submit-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1.75rem;
+}
+
+.hint {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  letter-spacing: 0.03em;
+  color: var(--color-muted);
+}
+.hint[data-state="ready"] {
+  color: var(--color-accent);
+}
+.hint[data-state="error"] {
+  color: var(--color-warn);
+}
+
+/* the honeypot: off-screen and out of the tab order, but not display:none */
+.honeypot {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+/* --------------------------------------------------------------------------
+   Confirmation + roster
+   -------------------------------------------------------------------------- */
+
+.confirm-heading {
+  font-family: var(--font-display);
+  font-size: clamp(1.75rem, 1.4rem + 1.8vw, 2.6rem);
+  line-height: 1.15;
+  margin: 0.6rem 0 0;
+}
+.confirm-heading .accent {
+  color: var(--color-accent);
+}
+
+.reflect {
+  margin-top: 1rem;
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+.roster {
+  list-style: none;
+  margin: 0.8rem 0 0;
+  padding: 0;
+  display: grid;
+  gap: 0.1rem;
+}
+
+.roster li {
+  display: grid;
+  grid-template-columns: minmax(6rem, auto) 1fr auto;
+  gap: 0.9rem;
+  align-items: baseline;
+  padding: 0.55rem 0;
+  border-bottom: 1px solid var(--rule);
+  font-size: 0.95rem;
+}
+
+.roster .who {
+  font-weight: 600;
+}
+.roster .what {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.04em;
+  color: var(--color-accent);
+}
+.roster .where {
+  font-size: 0.85rem;
+  color: var(--color-muted);
+  text-align: right;
+}
+
+.roster-empty {
+  margin-top: 0.8rem;
+  color: var(--color-muted);
+  font-size: 0.95rem;
+}
+
+.caption {
+  margin-top: 0.7rem;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  color: var(--color-faint);
+}
+
+/* --------------------------------------------------------------------------
+   Interior pages (/problems, /signed, /privacy)
+   -------------------------------------------------------------------------- */
+
+.page-head {
+  padding-block: clamp(3.5rem, 12vh, 6rem) clamp(1.5rem, 4vh, 2.5rem);
+}
+
+.page-h1 {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 1.5rem + 2.6vw, 3.4rem);
+  line-height: 1.1;
+  letter-spacing: -0.015em;
+  margin: 0.9rem 0 0;
+}
+
+.standfirst {
+  margin-top: 1.1rem;
+  font-size: 1.08rem;
+  line-height: 1.6;
+  color: var(--color-muted);
+  max-width: 42rem;
+}
+
+.section-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.4rem, 1.15rem + 1.2vw, 1.9rem);
+  line-height: 1.25;
+  margin: 0;
+  padding-top: clamp(2.5rem, 6vh, 3.5rem);
+}
+
+.group-title {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--color-faint);
+  margin: 2rem 0 0.9rem;
+}
+
+.problem-entry {
+  padding: 1.15rem 0;
+  border-top: 1px solid var(--rule);
+  scroll-margin-top: 5rem;
+}
+
+.problem-entry:target {
+  border-left: 2px solid var(--color-accent);
+  padding-left: 1rem;
+  margin-left: -1rem;
+}
+
+.problem-entry h3 {
+  font-size: 1.12rem;
+  font-weight: 600;
+  margin: 0;
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+
+.anchor {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--color-faint);
+  text-decoration: none;
+  opacity: 0;
+  transition: opacity 0.15s ease;
+}
+.problem-entry:hover .anchor,
+.anchor:focus-visible {
+  opacity: 1;
+}
+.anchor:hover {
+  color: var(--color-accent);
+}
+
+.prose > * + * {
+  margin-top: 1.15em;
+}
+.prose h2 {
+  font-family: var(--font-display);
+  font-size: clamp(1.3rem, 1.1rem + 1vw, 1.65rem);
+  line-height: 1.3;
+  margin-top: 2.4em;
+}
+.prose h3 {
+  font-size: 1.05rem;
+  font-weight: 600;
+  margin-top: 1.8em;
+}
+.prose ul {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 0.7em;
+}
+.prose ul li {
+  padding-left: 1.1rem;
+  border-left: 2px solid var(--rule);
+}
+.prose strong {
+  font-weight: 600;
+}
+.prose .muted {
+  color: var(--color-muted);
+}
+
+/* --------------------------------------------------------------------------
+   Footer
+   -------------------------------------------------------------------------- */
+
+.footer {
+  margin-top: auto;
+  border-top: 1px solid var(--rule);
+  padding-block: 2.5rem 3.5rem;
+}
+
+.footer-inner {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.1rem;
+  align-items: baseline;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.04em;
+  color: var(--color-muted);
+}
+
+.footer-inner .brand {
+  color: var(--color-ink);
+}
+
+.footer-inner a {
+  text-decoration: none;
+  border-bottom: 1px solid var(--rule);
+  padding-bottom: 1px;
+}
+.footer-inner a:hover {
+  color: var(--color-accent);
+  border-bottom-color: currentColor;
+}
+
+.footer-sep {
+  opacity: 0.4;
 }
