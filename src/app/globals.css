@@ -319,18 +319,188 @@ a {
   margin-block: clamp(2.5rem, 7vh, 4rem);
 }
 
-/* the property list in beat 6 */
+/* --------------------------------------------------------------------------
+   Editorial furniture.
+
+   The manifesto is ~660 words and every beat used to be the same paragraph in
+   the same column, which read as one wall. These give each beat its own shape.
+   Still document register (#28): no ambient motion, no wallpaper — this is
+   magazine-feature setting, not decoration.
+
+   `.breakout` escapes the reading measure that `.column > *` imposes, so a
+   block can use the full frame while the prose stays at 39rem.
+   -------------------------------------------------------------------------- */
+
+.breakout {
+  max-width: none !important;
+}
+
+/* --- beat 2: captured | obsolete, as a diptych ---------------------------- */
+
+.diptych {
+  display: grid;
+  gap: 1.75rem;
+  margin-top: 1.9em;
+}
+
+@media (min-width: 46rem) {
+  .diptych {
+    grid-template-columns: 1fr 1fr;
+    gap: 2.5rem;
+  }
+}
+
+.facet {
+  border-top: 1px solid var(--rule);
+  padding-top: 1rem;
+}
+
+.facet-name {
+  display: block;
+  font-family: var(--font-display);
+  font-size: clamp(1.7rem, 1.3rem + 2vw, 2.5rem);
+  line-height: 1;
+  font-style: italic;
+  color: var(--color-cap);
+  margin-bottom: 0.6rem;
+}
+
+.facet p {
+  font-size: 0.97rem;
+  line-height: 1.62;
+  color: color-mix(in srgb, var(--color-ink) 90%, transparent);
+  margin: 0;
+}
+
+/* --- beat 3: the hinge, as a pull line ----------------------------------- */
+
+.pull {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 1.15rem + 1.8vw, 2.2rem);
+  line-height: 1.25;
+  color: var(--color-ink);
+  border-left: 2px solid color-mix(in srgb, var(--color-accent) 55%, transparent);
+  padding-left: clamp(1rem, 3vw, 1.75rem);
+  margin-top: 1.4em;
+}
+
+/* --- beat 4: the payoff word --------------------------------------------- */
+
+.reveal {
+  display: block;
+  font-family: var(--font-display);
+  font-size: clamp(3rem, 1.6rem + 8vw, 5.5rem);
+  line-height: 0.95;
+  color: var(--color-accent);
+  letter-spacing: -0.02em;
+  margin: 0.28em 0 0.2em -0.03em;
+  text-shadow: 0 0 44px color-mix(in srgb, var(--color-accent) 34%, transparent);
+}
+
+/* --- beat 5: the living-map figure --------------------------------------- */
+
+.figure {
+  margin-top: 1.9em;
+  border-block: 1px solid var(--rule);
+  padding-block: 1.5rem;
+}
+
+.figure svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* --- beat 6: the four properties, as cards -------------------------------- */
+
 .properties {
   list-style: none;
-  margin: 1.4em 0 0;
+  margin: 1.9em 0 0;
   padding: 0;
   display: grid;
-  gap: 1.05em;
+  gap: 1rem;
+}
+
+@media (min-width: 46rem) {
+  .properties {
+    grid-template-columns: 1fr 1fr;
+    gap: 1.1rem;
+  }
 }
 
 .properties li {
-  padding-left: 1.1rem;
-  border-left: 2px solid color-mix(in srgb, var(--color-accent) 40%, transparent);
+  border: 1px solid var(--panel-line);
+  border-top: 2px solid color-mix(in srgb, var(--color-accent) 55%, transparent);
+  border-radius: 10px;
+  padding: 1.15rem 1.25rem 1.25rem;
+  background: var(--panel);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: color-mix(in srgb, var(--color-ink) 88%, transparent);
+}
+
+.prop-name {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  line-height: 1.2;
+  color: var(--color-ink);
+  margin-bottom: 0.5rem;
+}
+
+/* --- the eight problem names, as chips ----------------------------------- */
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin: 0.2rem 0 1rem;
+  padding: 0;
+  list-style: none;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.42rem 0.8rem;
+  border: 1px solid var(--panel-line);
+  border-radius: 999px;
+  font-size: 0.84rem;
+  line-height: 1.25;
+  color: color-mix(in srgb, var(--color-ink) 88%, transparent);
+  text-decoration: none;
+  transition: border-color 0.16s ease, color 0.16s ease;
+}
+.chip:hover {
+  border-color: color-mix(in srgb, var(--color-accent) 65%, transparent);
+  color: var(--color-accent);
+}
+
+/* --- beat 7: the ninety-day commitment ----------------------------------- */
+
+.callout {
+  margin: 1.5em 0;
+  padding: 1.25rem 1.4rem;
+  border-radius: 10px;
+  border: 1px solid color-mix(in srgb, var(--color-accent) 30%, transparent);
+  background: linear-gradient(
+    100deg,
+    color-mix(in srgb, var(--color-accent) 9%, transparent),
+    transparent 70%
+  );
+  font-size: 1.05rem;
+  line-height: 1.55;
+}
+
+/* --- beat 8: the close ---------------------------------------------------- */
+
+.finale {
+  font-family: var(--font-display);
+  font-size: clamp(2.1rem, 1.4rem + 3.6vw, 3.6rem);
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  color: var(--color-accent);
+  margin-top: 0.5em;
 }
 
 /* --------------------------------------------------------------------------
@@ -990,26 +1160,72 @@ legend {
   margin: 2rem 0 0.9rem;
 }
 
+/* fourteen long entries stacked in one column read as a wall; as cards they
+   read as fourteen distinct things you can pick one of */
+.problem-grid {
+  display: grid;
+  gap: 1rem;
+  margin-top: 0.5rem;
+}
+
+@media (min-width: 52rem) {
+  .problem-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 1.1rem;
+  }
+}
+
 .problem-entry {
-  padding: 1.15rem 0;
-  border-top: 1px solid var(--rule);
+  position: relative;
+  border: 1px solid var(--panel-line);
+  border-radius: 12px;
+  background: var(--panel);
+  padding: 1.3rem 1.4rem 1.15rem;
   scroll-margin-top: 5rem;
+  transition: border-color 0.18s ease;
+}
+
+.problem-entry:hover {
+  border-color: color-mix(in srgb, var(--color-ink) 22%, transparent);
 }
 
 .problem-entry:target {
-  border-left: 2px solid var(--color-accent);
-  padding-left: 1rem;
-  margin-left: -1rem;
+  border-color: var(--color-accent);
+  background: color-mix(in srgb, var(--color-accent) 6%, transparent);
+}
+
+.problem-num {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.16em;
+  color: var(--color-faint);
 }
 
 .problem-entry h3 {
-  font-size: 1.12rem;
-  font-weight: 600;
-  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.2rem, 1.1rem + 0.5vw, 1.45rem);
+  font-weight: 400;
+  line-height: 1.2;
+  margin: 0.3rem 0 0;
   display: flex;
   align-items: baseline;
   gap: 0.6rem;
   flex-wrap: wrap;
+}
+
+.problem-lede {
+  margin-top: 0.55rem;
+  font-size: 0.97rem;
+  line-height: 1.55;
+}
+
+.problem-hard {
+  margin-top: 0.7rem;
+  padding-top: 0.7rem;
+  border-top: 1px solid var(--rule);
+  font-size: 0.87rem;
+  line-height: 1.6;
+  color: var(--color-muted);
 }
 
 .anchor {

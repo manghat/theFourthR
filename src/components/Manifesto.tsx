@@ -1,4 +1,8 @@
+import Link from "next/link";
+
+import { PROBLEMS } from "@/content/problems";
 import { SITE } from "@/content/site";
+import { MapFigure } from "./MapFigure";
 
 /**
  * COPY.md §1, beats 1–8 — verbatim.
@@ -35,19 +39,29 @@ export function Manifesto() {
           That machine is now both <strong>captured</strong> and{" "}
           <strong>obsolete</strong>.
         </p>
-        <p>
-          <em>Captured</em> — the curriculum is written by whoever holds the
-          pen, and the exams that gate a child’s entire future can be leaked,
-          bought, and rigged. In India right now, a generation that watched its
-          exams get sold is in the streets, having named itself after the one
-          creature nobody has ever managed to exterminate.
-        </p>
-        <p>
-          <em>Obsolete</em> — the whole machine was built to mass-produce the
-          single thing a machine now does better than any human alive: follow
-          instructions. Which is why the qualification you were promised would
-          carry you isn’t carrying you either.
-        </p>
+        {/* the two words the beat turns on, set as a diptych rather than two
+            more paragraphs in the same column */}
+        <div className="diptych breakout">
+          <div className="facet">
+            <em className="facet-name">Captured</em>
+            <p>
+              the curriculum is written by whoever holds the pen, and the exams
+              that gate a child’s entire future can be leaked, bought, and
+              rigged. In India right now, a generation that watched its exams
+              get sold is in the streets, having named itself after the one
+              creature nobody has ever managed to exterminate.
+            </p>
+          </div>
+          <div className="facet">
+            <em className="facet-name">Obsolete</em>
+            <p>
+              the whole machine was built to mass-produce the single thing a
+              machine now does better than any human alive: follow instructions.
+              Which is why the qualification you were promised would carry you
+              isn’t carrying you either.
+            </p>
+          </div>
+        </div>
       </section>
 
       {/* BEAT 3 — WHY NOW */}
@@ -59,7 +73,7 @@ export function Manifesto() {
           can give <em>every</em> learner a patient, personal tutor: one that
           never rushes, never shames, never runs out of time.
         </p>
-        <p>
+        <p className="pull">
           The exam factory is finally obsolete, and its replacement is finally
           buildable. Same force, both ways.
         </p>
@@ -74,9 +88,10 @@ export function Manifesto() {
           quietly left off the list.
         </p>
         <p className="peak">
-          Not reading, writing, or arithmetic. <span className="spark">
-            Curiosity.
-          </span>{" "}
+          Not reading, writing, or arithmetic.
+          {/* the payoff the whole page has been walking toward — it earns the
+              largest type on the page after the hero */}
+          <span className="reveal">Curiosity.</span>
           It was never an <em>R</em>, because it never fit their list. It won’t
           sit still. It can’t be standardized. It asks the questions the test
           didn’t plan for. So it got dropped.
@@ -108,6 +123,8 @@ export function Manifesto() {
           provoking, designing the map. The most human parts of the job become
           the whole job.
         </p>
+
+        <MapFigure />
 
         <details className="expander">
           <summary>see it in one learner</summary>
@@ -149,27 +166,32 @@ export function Manifesto() {
           properties we won’t trade away:
         </p>
 
-        <ul className="properties">
+        {/* four named principles — discrete things, so they get discrete cards
+            rather than four more bullets in the column */}
+        <ul className="properties breakout">
           <li>
-            <strong>The learner owns their trajectory.</strong> Not a school, not
-            a company. Theirs — under their own consent, guardian-held while
-            they’re young.
+            <strong className="prop-name">
+              The learner owns their trajectory.
+            </strong>
+            Not a school, not a company. Theirs — under their own consent,
+            guardian-held while they’re young.
           </li>
           <li>
-            <strong>Public money in the light.</strong> Every pooled dollar
-            traceable toward the learning it bought. Today the honest version of
-            that promise reaches the grant wallet, not the child — closing that
-            gap is one of the open problems below, and we’d rather say so than
-            sell it to you.
+            <strong className="prop-name">Public money in the light.</strong>
+            Every pooled dollar traceable toward the learning it bought. Today
+            the honest version of that promise reaches the grant wallet, not the
+            child — closing that gap is one of the open problems below, and we’d
+            rather say so than sell it to you.
           </li>
           <li>
-            <strong>An open commons.</strong> What we learn about{" "}
-            <em>how humans learn</em> — aggregated, stripped of the person, given
-            to everyone. Never a child’s record. Never for sale.
+            <strong className="prop-name">An open commons.</strong>
+            What we learn about <em>how humans learn</em> — aggregated, stripped
+            of the person, given to everyone. Never a child’s record. Never for
+            sale.
           </li>
           <li>
-            <strong>Built to last.</strong> A public good funded like Wikipedia,
-            not a startup built to be sold.
+            <strong className="prop-name">Built to last.</strong>
+            A public good funded like Wikipedia, not a startup built to be sold.
           </li>
         </ul>
 
@@ -180,17 +202,24 @@ export function Manifesto() {
         <details className="expander">
           <summary>the problems we can’t solve alone</summary>
           <div className="expander-body">
+            {/* the same eight names, but each one now goes somewhere — the
+                middle-dot run was the densest text on the page */}
+            <ul className="chips">
+              {PROBLEMS.filter((p) => p.piece === "build").map((problem) => (
+                <li key={problem.id}>
+                  <Link className="chip" href={`/problems#${problem.id}`}>
+                    {problem.name}
+                  </Link>
+                </li>
+              ))}
+            </ul>
             <p className="problem-list">
-              Knowledge tracing without tests · Proof of real learning in the AI
-              era · The knowledge graph itself · Identity and key recovery for
-              kids · Selective disclosure · The credential cold-start ·
-              Dollar-level fund tracing · Capture- and Sybil-resistant funding —
-              and six more on the learning side.
+              — and six more on the learning side.
             </p>
             <p>
-              <a className="link" href="/problems">
+              <Link className="link" href="/problems">
                 → Read all fourteen
-              </a>
+              </Link>
             </p>
           </div>
         </details>
@@ -204,8 +233,10 @@ export function Manifesto() {
           We’re not here to fight the old system. We’re here to make it
           irrelevant by building the better thing next to it.
         </p>
-        <p>
-          That work has started, and it’s small on purpose.{" "}
+        <p>That work has started, and it’s small on purpose.</p>
+        {/* the one concrete commitment on the page — it should not read like
+            the sentence before it */}
+        <p className="callout">
           <strong>
             Over the next ninety days we’re building one thing: a living map of a
             single domain, with a Socratic tutor on it, that one real learner can
@@ -225,9 +256,7 @@ export function Manifesto() {
       <section className="beat column" aria-label="The ask">
         <p className="kicker">It’s what you’d bring.</p>
         <p>Curiosity is the one thing they could never quite kill.</p>
-        <p className="kicker">
-          <strong>Let’s build what it deserves.</strong>
-        </p>
+        <p className="finale">Let’s build what it deserves.</p>
       </section>
 
       {/* Signature block — immediately above the join panel */}

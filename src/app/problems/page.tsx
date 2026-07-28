@@ -40,36 +40,39 @@ export default function ProblemsPage() {
             {section.groups.map((group) => (
               <div key={group}>
                 <h3 className="group-title">{group}</h3>
-                {PROBLEMS.filter(
-                  (p) => p.piece === section.piece && p.group === group,
-                ).map((problem) => {
-                  const number = PROBLEMS.indexOf(problem) + 1;
-                  return (
-                    <article
-                      className="problem-entry"
-                      id={problem.id}
-                      key={problem.id}
-                    >
-                      <h3>
-                        <span>
-                          {number}. {problem.name}
+                <div className="problem-grid">
+                  {PROBLEMS.filter(
+                    (p) => p.piece === section.piece && p.group === group,
+                  ).map((problem) => {
+                    const number = PROBLEMS.indexOf(problem) + 1;
+                    return (
+                      <article
+                        className="problem-entry"
+                        id={problem.id}
+                        key={problem.id}
+                      >
+                        <span className="problem-num">
+                          {String(number).padStart(2, "0")}
                         </span>
-                        <a
-                          className="anchor"
-                          href={`#${problem.id}`}
-                          aria-label={`Link to ${problem.name}`}
-                        >
-                          #{problem.id}
-                        </a>
-                      </h3>
-                      <p style={{ marginTop: "0.4rem" }}>{problem.oneLiner}</p>
-                      <p className="hard-body" style={{ marginTop: "0.6rem" }}>
-                        <em>What makes it hard:</em> {problem.hard}
-                      </p>
-                      <p className="tag">{problem.tag}</p>
-                    </article>
-                  );
-                })}
+                        <h3>
+                          <span>{problem.name}</span>
+                          <a
+                            className="anchor"
+                            href={`#${problem.id}`}
+                            aria-label={`Link to ${problem.name}`}
+                          >
+                            #{problem.id}
+                          </a>
+                        </h3>
+                        <p className="problem-lede">{problem.oneLiner}</p>
+                        <p className="problem-hard">
+                          <em>What makes it hard:</em> {problem.hard}
+                        </p>
+                        <p className="tag">{problem.tag}</p>
+                      </article>
+                    );
+                  })}
+                </div>
               </div>
             ))}
           </section>
