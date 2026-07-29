@@ -1,10 +1,12 @@
 import { Hero } from "@/components/Hero";
 import { JoinPanel } from "@/components/JoinPanel";
 import { Manifesto } from "@/components/Manifesto";
+import { ScrollReveal } from "@/components/ScrollReveal";
 
 export default function Page() {
   return (
     <>
+      <ScrollReveal />
       <Hero />
       <main id="main">
         <article>

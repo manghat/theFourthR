@@ -18,7 +18,7 @@ export function Manifesto() {
   return (
     <div className="manifesto">
       {/* BEAT 1 — HOOK */}
-      <section className="beat column" aria-label="The hook">
+      <section className="beat column" data-reveal="text" aria-label="The hook">
         <p className="lead">
           Every child is born asking why. Relentless, fearless, a hundred times
           a day.
@@ -29,7 +29,7 @@ export function Manifesto() {
       </section>
 
       {/* BEAT 2 — THE BREAK (the one oppositional beat) */}
-      <section className="beat column" aria-label="The break">
+      <section className="beat column" data-reveal="text" aria-label="The break">
         <p>
           We built schools for a world that needed factory workers and clerks:
           sit still, memorize, repeat it back on the test. Two centuries later
@@ -65,7 +65,7 @@ export function Manifesto() {
       </section>
 
       {/* BEAT 3 — WHY NOW */}
-      <section className="beat column" aria-label="Why now">
+      <section className="beat column" data-reveal="text" aria-label="Why now">
         <p>
           AI is the hinge. The same force that makes the old model pointless —
           why grind children into instruction-followers when software follows
@@ -82,7 +82,7 @@ export function Manifesto() {
       <hr className="rule column" />
 
       {/* BEAT 4 — THE BELIEF (lyrical peak — the fourth-R payoff) */}
-      <section className="beat column" aria-label="The belief">
+      <section className="beat column" data-reveal="text" aria-label="The belief">
         <p className="peak">
           There was always a fourth thing school was meant to protect, and
           quietly left off the list.
@@ -111,7 +111,7 @@ export function Manifesto() {
       <hr className="rule column" />
 
       {/* BEAT 5 — WHAT LEARNING BECOMES (educator-facing; expandable) */}
-      <section className="beat column" aria-label="What learning becomes">
+      <section className="beat column" data-reveal="text" aria-label="What learning becomes">
         <p className="peak">So build learning around it.</p>
         <p>
           Not a syllabus handed down, but a <strong>living map</strong> of what
@@ -158,7 +158,7 @@ export function Manifesto() {
       </section>
 
       {/* BEAT 6 — WHAT WE’LL BUILD (technologist-facing; expandable) */}
-      <section className="beat column" aria-label="What we’ll build">
+      <section className="beat column" data-reveal="text" aria-label="What we’ll build">
         <p>
           Making that real — for every curious mind on Earth — is an engineering
           problem worth a life’s work. We won’t pretend to have the architecture.
@@ -228,7 +228,7 @@ export function Manifesto() {
       <hr className="rule column" />
 
       {/* BEAT 7 — WHAT HAPPENS IF YOU JOIN */}
-      <section className="beat column" aria-label="What happens if you join">
+      <section className="beat column" data-reveal="text" aria-label="What happens if you join">
         <p>
           We’re not here to fight the old system. We’re here to make it
           irrelevant by building the better thing next to it.
@@ -253,7 +253,7 @@ export function Manifesto() {
       </section>
 
       {/* BEAT 8 — THE ASK */}
-      <section className="beat column" aria-label="The ask">
+      <section className="beat column" data-reveal="text" aria-label="The ask">
         <p className="kicker">It’s what you’d bring.</p>
         <p>Curiosity is the one thing they could never quite kill.</p>
         <p className="finale">Let’s build what it deserves.</p>

@@ -29,7 +29,15 @@ const STAR_DENSITY = 1 / 9000; // stars per px² of band
 const MAX_STARS = 150;
 const MAX_EMBERS = 90;
 
-export function HeroCanvas({ anchorId }: { anchorId: string }) {
+export function HeroCanvas({
+  anchorId,
+  showEmbers = true,
+}: {
+  /** element the glow and embers centre on */
+  anchorId?: string;
+  /** screen 1 gets a bare star-field; the accent belongs to `curiosity` alone */
+  showEmbers?: boolean;
+}) {
   const canvasRef = useRef<HTMLCanvasElement>(null);
 
   useEffect(() => {
@@ -59,7 +67,7 @@ export function HeroCanvas({ anchorId }: { anchorId: string }) {
       canvas!.height = Math.round(height * dpr);
       ctx!.setTransform(dpr, 0, 0, dpr, 0, 0);
 
-      const anchor = document.getElementById(anchorId);
+      const anchor = anchorId ? document.getElementById(anchorId) : null;
       if (anchor) {
         const wr = anchor.getBoundingClientRect();
         word.x = wr.left - rect.left;
@@ -131,46 +139,48 @@ export function HeroCanvas({ anchorId }: { anchorId: string }) {
 
       // warm glow behind "curiosity" — additive, so it reads as light thrown
       // onto the dark rather than a milky wash laid over it
-      const gx = word.x + word.w * 0.5;
-      const gy = word.y + word.h * 0.55;
-      const gr = Math.max(word.w, 180) * 1.15;
-      const glow = ctx!.createRadialGradient(gx, gy, 0, gx, gy, gr);
-      glow.addColorStop(0, "rgba(247,197,107,.17)");
-      glow.addColorStop(0.28, "rgba(247,180,90,.075)");
-      glow.addColorStop(0.6, "rgba(247,170,80,.02)");
-      glow.addColorStop(1, "rgba(247,170,80,0)");
-      ctx!.globalCompositeOperation = "lighter";
-      ctx!.fillStyle = glow;
-      ctx!.fillRect(gx - gr, gy - gr, gr * 2, gr * 2);
-      ctx!.globalCompositeOperation = "source-over";
+      if (showEmbers) {
+        const gx = word.x + word.w * 0.5;
+        const gy = word.y + word.h * 0.55;
+        const gr = Math.max(word.w, 180) * 1.15;
+        const glow = ctx!.createRadialGradient(gx, gy, 0, gx, gy, gr);
+        glow.addColorStop(0, "rgba(247,197,107,.17)");
+        glow.addColorStop(0.28, "rgba(247,180,90,.075)");
+        glow.addColorStop(0.6, "rgba(247,170,80,.02)");
+        glow.addColorStop(1, "rgba(247,170,80,0)");
+        ctx!.globalCompositeOperation = "lighter";
+        ctx!.fillStyle = glow;
+        ctx!.fillRect(gx - gr, gy - gr, gr * 2, gr * 2);
+        ctx!.globalCompositeOperation = "source-over";
 
-      // embers rising off the word
-      if (!animating) {
-        while (embers.length < 22) embers.push(spawnEmber(true));
-      } else if (embers.length < MAX_EMBERS && Math.random() < 0.8) {
-        embers.push(spawnEmber());
-      }
-
-      for (let i = embers.length - 1; i >= 0; i -= 1) {
-        const e = embers[i];
-        if (animating) {
-          e.life += 1;
-          e.x += e.vx;
-          e.y += e.vy;
-          e.vy -= 0.002;
-          if (e.life >= e.max) {
-            embers.splice(i, 1);
-            continue;
-          }
+        // embers rising off the word
+        if (!animating) {
+          while (embers.length < 22) embers.push(spawnEmber(true));
+        } else if (embers.length < MAX_EMBERS && Math.random() < 0.8) {
+          embers.push(spawnEmber());
         }
-        const fade = 1 - e.life / e.max;
-        ctx!.globalAlpha = Math.min(1, fade * 1.4);
-        ctx!.fillStyle = e.hot ? "#ffe6ab" : "#f7c56b";
-        ctx!.beginPath();
-        ctx!.arc(e.x, e.y, e.r * fade + 0.3, 0, Math.PI * 2);
-        ctx!.fill();
+
+        for (let i = embers.length - 1; i >= 0; i -= 1) {
+          const e = embers[i];
+          if (animating) {
+            e.life += 1;
+            e.x += e.vx;
+            e.y += e.vy;
+            e.vy -= 0.002;
+            if (e.life >= e.max) {
+              embers.splice(i, 1);
+              continue;
+            }
+          }
+          const fade = 1 - e.life / e.max;
+          ctx!.globalAlpha = Math.min(1, fade * 1.4);
+          ctx!.fillStyle = e.hot ? "#ffe6ab" : "#f7c56b";
+          ctx!.beginPath();
+          ctx!.arc(e.x, e.y, e.r * fade + 0.3, 0, Math.PI * 2);
+          ctx!.fill();
+        }
+        ctx!.globalAlpha = 1;
       }
-      ctx!.globalAlpha = 1;
 
       // reduced motion, an off-screen hero, or a hidden tab all stop here
       raf = animating ? requestAnimationFrame(draw) : 0;
@@ -239,7 +249,7 @@ export function HeroCanvas({ anchorId }: { anchorId: string }) {
       document.removeEventListener("visibilitychange", onVisibility);
       motion.removeEventListener("change", onMotionChange);
     };
-  }, [anchorId]);
+  }, [anchorId, showEmbers]);
 
   return <canvas ref={canvasRef} className="hero-canvas" aria-hidden="true" />;
 }
