@@ -13,10 +13,14 @@ import { useEffect } from "react";
  *    paragraphs. Every initial state is set *by GSAP*, never in CSS — so with
  *    JS off (acceptance criterion 5) the manifesto reads normally.
  * 2. **It never dims below the contrast floor.** The tween runs `--color-read`
- *    (10.6:1 on the ground) → `--color-ink` (17.6:1). A conventional fade from
- *    `opacity: 0` would put body text far under 4.5:1 for most of its life,
+ *    (**4.85:1** on the ground) → `--color-ink` (17.6:1). A conventional fade
+ *    from `opacity: 0` would put body text far under 4.5:1 for most of its life,
  *    which on a page whose whole job is to be read is not a trade worth making.
- *    This is a *highlight*, not a fade-in.
+ *    This is a *highlight*, not a fade-in — but it sits deliberately *just*
+ *    above the 4.5:1 AA floor rather than comfortably above it, because a floor
+ *    set safely high (an earlier attempt used 10.8:1) leaves the unrevealed text
+ *    only ~1.6× darker than full ink and the effect stops reading at all. The
+ *    range is now ~4.3×. 4.5:1 is the line; everything up to it is available.
  * 3. **It costs nothing before it is needed.** GSAP is dynamically imported
  *    inside the effect, so ~70KB stays out of the initial bundle and off the
  *    LCP path — mobile LCP is already at target.

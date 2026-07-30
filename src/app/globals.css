@@ -43,8 +43,15 @@
      start of the ladder tween and GSAP has to be able to parse it — CSS stays
      the single source of truth for the value. */
   --rung-held: rgba(238, 242, 251, 0.64);
-  /* the read-along's floor, ~10.6:1 — a highlight, never a fade */
-  --color-read: #b6c0d3;
+  /* The read-along's floor. Sits just above the **4.5:1 AA floor for body
+     text** (measured 4.85:1), which is the one line #37 refuses to cross: this
+     is unrevealed prose, not decoration, and a reader who stops scrolling must
+     still be able to read it.
+     Deliberately dark. The first attempt at this pass used 10.8:1, which left
+     the floor only ~1.6× darker than full ink — the sweep was technically
+     running and visually almost invisible. At 4.85:1 the range is ~3.6×, so the
+     reveal actually reads as a reveal. Still a highlight, never a fade to zero. */
+  --color-read: #757e94;
   --rule: color-mix(in srgb, var(--color-ink) 14%, transparent);
   --panel: color-mix(in srgb, var(--color-ink) 4%, transparent);
   --panel-line: color-mix(in srgb, var(--color-ink) 11%, transparent);
