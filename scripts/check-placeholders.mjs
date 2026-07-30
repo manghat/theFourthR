@@ -1,11 +1,20 @@
 #!/usr/bin/env node
 /**
- * Ticket 08, acceptance criterion 7: the site does not deploy to production
- * with a `[[PLACEHOLDER]]` in it.
+ * Reports any `[[PLACEHOLDER]]` still unfilled in `src/content/site.ts`.
  *
- * Fails the build only on a Vercel production deploy — previews and local
- * builds warn instead, so the site stays buildable while ticket 10 and ticket
- * 11 settle the signer's city, the contact address and the work-surface URL.
+ * **This no longer blocks a deploy** (changed 2026-07-30, decision #43, at the
+ * signer's request). Ticket 08's acceptance criterion 7 originally said the site
+ * must not deploy to production with a `[[PLACEHOLDER]]` in it, and this script
+ * enforced it by exiting non-zero when `VERCEL_ENV=production`. It worked — it
+ * caught the real thing and failed three deploys for it — but the cost was that
+ * one missing human input took the entire pipeline down, so there was no way to
+ * see the deployed site at all until someone filled a string.
+ *
+ * The trade now runs the other way: a placeholder *can* reach production, where
+ * it renders literally as `[[CITY]]` to a visitor. So this warns loudly on every
+ * build instead, and the warning is the thing to read in the log. AC 7 becomes
+ * advisory rather than enforced. If it ever needs teeth again, restore the
+ * `process.exit(1)` behind a `VERCEL_ENV === "production"` check.
  */
 
 import { readFileSync } from "node:fs";
@@ -19,22 +28,31 @@ const unfilled = [...source.matchAll(/^\s*(\w+):\s*"(\[\[[A-Z_]+\]\])"/gm)].map(
   ([, key, value]) => `${key} = ${value}`,
 );
 
-const isProduction = process.env.VERCEL_ENV === "production";
-
 if (unfilled.length === 0) {
   console.log("✓ no placeholders left in src/content/site.ts");
   process.exit(0);
 }
 
 const lines = unfilled.map((entry) => `  · ${entry}`).join("\n");
-
-if (isProduction) {
-  console.error(
-    `\n✗ Refusing to build for production with unfilled placeholders:\n${lines}\n\nFill them in src/content/site.ts (source of truth: .scratch/manifesto/COPY.md).\n`,
-  );
-  process.exit(1);
-}
+const severity =
+  process.env.VERCEL_ENV === "production"
+    ? "THIS IS A PRODUCTION BUILD — these will render literally to visitors"
+    : "harmless locally; they would render literally in production";
 
 console.warn(
-  `\n⚠ ${unfilled.length} placeholder(s) still unfilled — fine for local and preview builds, fatal for production:\n${lines}\n`,
+  [
+    "",
+    "┌────────────────────────────────────────────────────────────────────┐",
+    "│  ⚠  UNFILLED PLACEHOLDERS                                          │",
+    "└────────────────────────────────────────────────────────────────────┘",
+    lines,
+    "",
+    `  ${severity}.`,
+    "  Fill them in src/content/site.ts (source: .scratch/manifesto/COPY.md).",
+    "  Not fatal, by choice — see the header of scripts/check-placeholders.mjs.",
+    "",
+  ].join("\n"),
 );
+
+// Deliberately exit 0: a missing string must not be able to fail a deploy.
+process.exit(0);
