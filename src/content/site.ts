@@ -19,8 +19,8 @@ export const SITE = {
 
   /** COPY.md §1 signature block — ticket 10 */
   signer: "Ashwin Manghat",
-  city: "[[CITY]]",
-  contactEmail: "[[CONTACT_EMAIL]]",
+  city: "Bengaluru",
+  contactEmail: "hello@thefourthr.now",
 
   /**
    * The open work surface — ticket 11 owns this decision. Provisionally the

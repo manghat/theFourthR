@@ -12,8 +12,8 @@ import { useEffect } from "react";
  * 1. **Progressive enhancement.** The server HTML is plain, fully-visible
  *    paragraphs. Every initial state is set *by GSAP*, never in CSS — so with
  *    JS off (acceptance criterion 5) the manifesto reads normally.
- * 2. **It never dims below the contrast floor.** The tween runs `--color-muted`
- *    (8.0:1 on the ground) → `--color-ink` (17.6:1). A conventional fade from
+ * 2. **It never dims below the contrast floor.** The tween runs `--color-read`
+ *    (10.6:1 on the ground) → `--color-ink` (17.6:1). A conventional fade from
  *    `opacity: 0` would put body text far under 4.5:1 for most of its life,
  *    which on a page whose whole job is to be read is not a trade worth making.
  *    This is a *highlight*, not a fade-in.
@@ -89,8 +89,10 @@ export function ScrollReveal() {
       gsap.registerPlugin(ScrollTrigger);
 
       const styles = getComputedStyle(document.documentElement);
-      const muted = styles.getPropertyValue("--color-muted").trim() || "#9aa6bd";
+      const read = styles.getPropertyValue("--color-read").trim() || "#b6c0d3";
       const ink = styles.getPropertyValue("--color-ink").trim() || "#eef2fb";
+      const rungHeld =
+        styles.getPropertyValue("--rung-held").trim() || "rgba(238,242,251,0.64)";
 
       ctx = gsap.context(() => {
         /* --- the prose read-along ---------------------------------------- */
@@ -111,7 +113,7 @@ export function ScrollReveal() {
 
             gsap.fromTo(
               words,
-              { color: muted },
+              { color: read },
               {
                 color: ink,
                 ease: "none",
@@ -140,10 +142,14 @@ export function ScrollReveal() {
           const ours = ladder.querySelectorAll<HTMLElement>(".rung-ours");
           if (ours.length > 0) {
             // Resist and Reform are where the street already is; the two this
-            // movement stands on come up as the reader scrolls toward them
+            // movement stands on come up as the reader scrolls toward them.
+            // The start tone must match `.rung`'s held-back colour, or the two
+            // rungs that carry the argument open *dimmer* than the two that are
+            // meant to recede and the ladder reads backwards. Weight already
+            // separates them before the scroll begins.
             gsap.fromTo(
               ours,
-              { color: "rgba(238,242,251,0.34)" },
+              { color: rungHeld },
               {
                 color: ink,
                 ease: "none",
