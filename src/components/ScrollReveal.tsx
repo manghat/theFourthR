@@ -29,6 +29,16 @@ import { useEffect } from "react";
  * Word splitting happens on the client only, walking text nodes so inline
  * `<strong>`/`<em>` survive and whitespace stays as real text nodes — copy and
  * paste, and screen readers, behave exactly as they did before.
+ *
+ * Two properties the effect is easy to lose and worth measuring when it is
+ * touched, because both failed silently once:
+ *
+ * - **Every run of prose is in it** (`PROSE`), not just the argument column.
+ *   A block left out doesn't look untouched — it looks *already read*, because
+ *   it holds full ink beside prose still at the floor.
+ * - **The triggers are re-measured whenever the document changes height.**
+ *   They cache pixels. A stale trigger doesn't error; the sweep just finishes
+ *   off-screen and the feature quietly stops existing.
  */
 
 const WORD_CLASS = "rw";
@@ -40,25 +50,125 @@ const WORD_CLASS = "rw";
  */
 const KEEPS_ITS_COLOUR = ".reveal, .spark, .aside, a";
 
-function splitWords(root: HTMLElement): HTMLElement[] {
+/**
+ * Every run of prose in a beat, wherever it sits in the markup.
+ *
+ * This used to be `:scope > p` alone, which reached only the argument column —
+ * about half the body text. The other half (the beat-2 diptych, the four
+ * property cards, both expander bodies) never entered the sweep, so it sat at
+ * its full CSS colour while the prose around it was still at the read floor:
+ * measured, 13.4–17.6:1 against 4.85:1. The densest passage on the page was
+ * also the brightest thing on screen, and it read as *already read* while the
+ * paragraph above it was mid-sentence.
+ *
+ * `.callout` and `.finale` stay out on purpose — they are display objects, not
+ * reading, and the finale is gold.
+ */
+const PROSE = [
+  ":scope > p:not(.callout):not(.finale)", // the argument column
+  ":scope .facet p", // beat 2 — captured | obsolete
+  ":scope .properties li", // beat 6 — the four named properties
+  ":scope .expander-body p", // both expanders
+].join(", ");
+
+/**
+ * The width of the leading edge, in words.
+ *
+ * `stagger` advances the front one word at a time and `duration` is how long a
+ * single word takes to cross, so `duration / stagger` *is* the number of words
+ * mid-transition at any moment. The old pairing (0.5 / 0.4) put that at ~1:
+ * measured on all nineteen paragraphs, exactly one word was ever in flight.
+ * That is a karaoke cursor, not the reading band the effect is named for. Five
+ * words is roughly a phrase — the unit the eye actually takes in at once.
+ */
+const FRONT_WORDS = 5;
+const WORD_STEP = 0.4;
+
+/**
+ * Normalises a computed colour into something GSAP can actually tween.
+ *
+ * `color-mix()` — which is how this stylesheet holds a card back to 88% ink —
+ * computes to CSS Color 4 `color(srgb r g b / a)`, whose channels run **0–1**.
+ * GSAP's colour parser reads those numbers as 0–255 components, so a tween
+ * from `rgb(117, 126, 148)` to a mixed colour interpolates across two
+ * different scales: measured mid-sweep, the band ran
+ * `color(srgb 2.17 …)` → `color(srgb 95.03 …)`, every channel far above white
+ * and clamped there. The held-back blocks flared solid white instead of
+ * sweeping — brighter than either end of their own tween.
+ *
+ * Anything already in legacy `rgb()`/`rgba()` form passes through. Anything
+ * unrecognised falls back rather than being handed over to be mangled, so a
+ * future colour syntax degrades to a plain reveal instead of a white flash.
+ */
+const LEGACY_RGB = /^rgba?\(/;
+const MODERN_SRGB =
+  /^color\(srgb\s+([^\s/]+)\s+([^\s/]+)\s+([^\s/]+)(?:\s*\/\s*([^\s)]+))?\s*\)$/;
+
+function toTweenableColour(value: string, fallback: string): string {
+  const raw = value.trim();
+  if (LEGACY_RGB.test(raw)) return raw;
+
+  const parts = MODERN_SRGB.exec(raw);
+  if (!parts) return fallback;
+
+  const unit = (c: string) => {
+    const n = c.endsWith("%") ? parseFloat(c) / 100 : parseFloat(c);
+    return Number.isFinite(n) ? Math.min(1, Math.max(0, n)) : null;
+  };
+  const channels = [parts[1], parts[2], parts[3]].map(unit);
+  if (channels.some((c) => c === null)) return fallback;
+
+  const alpha = parts[4] === undefined ? 1 : unit(parts[4]);
+  if (alpha === null) return fallback;
+
+  const [r, g, b] = channels.map((c) => Math.round((c as number) * 255));
+  return alpha >= 1
+    ? `rgb(${r}, ${g}, ${b})`
+    : `rgba(${r}, ${g}, ${b}, ${alpha})`;
+}
+
+/**
+ * Splits `root` into word spans and records, for each one, the colour CSS had
+ * already given it.
+ *
+ * The tween lands on *that* colour rather than a single global ink, so blocks
+ * the design deliberately holds back — cards at 88% ink, expander bodies at
+ * 92%, the muted `.position` and `.problem-list` — arrive exactly where the
+ * stylesheet put them. Bringing them into the sweep must not flatten the
+ * hierarchy that separates a card from the column.
+ */
+function splitWords(
+  root: HTMLElement,
+  inkOf: Map<HTMLElement, string>,
+  fallbackInk: string,
+): HTMLElement[] {
   const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
     acceptNode: (node) =>
       node.parentElement?.closest(KEEPS_ITS_COLOUR)
         ? NodeFilter.FILTER_REJECT
         : NodeFilter.FILTER_ACCEPT,
   });
-  const textNodes: Text[] = [];
-  while (walker.nextNode()) textNodes.push(walker.currentNode as Text);
+
+  // read every colour up front, before a single node is replaced — reading
+  // computed style back and forth across DOM writes would thrash style recalc
+  const runs: { node: Text; ink: string }[] = [];
+  while (walker.nextNode()) {
+    const node = walker.currentNode as Text;
+    if (!node.textContent?.trim()) continue;
+    const parent = node.parentElement;
+    if (!parent) continue;
+    runs.push({
+      node,
+      ink: toTweenableColour(getComputedStyle(parent).color, fallbackInk),
+    });
+  }
 
   const words: HTMLElement[] = [];
-  for (const node of textNodes) {
-    const value = node.textContent ?? "";
-    if (!value.trim()) continue;
-
+  for (const { node, ink } of runs) {
     const fragment = document.createDocumentFragment();
     // keep the separators — splitting on a capturing group preserves them, so
     // the re-assembled text is byte-identical and nothing reflows
-    for (const part of value.split(/(\s+)/)) {
+    for (const part of (node.textContent ?? "").split(/(\s+)/)) {
       if (!part) continue;
       if (/^\s+$/.test(part)) {
         fragment.appendChild(document.createTextNode(part));
@@ -68,6 +178,7 @@ function splitWords(root: HTMLElement): HTMLElement[] {
       span.className = WORD_CLASS;
       span.textContent = part;
       fragment.appendChild(span);
+      inkOf.set(span, ink);
       words.push(span);
     }
     node.replaceWith(fragment);
@@ -82,6 +193,7 @@ export function ScrollReveal() {
     let cancelled = false;
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
     let ctx: any = null;
+    let stopWatchingHeight: (() => void) | null = null;
 
     (async () => {
       const [{ gsap }, { ScrollTrigger }] = await Promise.all([
@@ -98,6 +210,8 @@ export function ScrollReveal() {
       const rungHeld =
         styles.getPropertyValue("--rung-held").trim() || "rgba(238,242,251,0.64)";
 
+      const inkOf = new Map<HTMLElement, string>();
+
       ctx = gsap.context(() => {
         /* --- the prose read-along ---------------------------------------- */
         const blocks = document.querySelectorAll<HTMLElement>(
@@ -105,25 +219,23 @@ export function ScrollReveal() {
         );
 
         blocks.forEach((block) => {
-          // display lines and card text keep their own colour; only run this
-          // on the paragraphs that carry the argument
-          const paragraphs = block.querySelectorAll<HTMLElement>(
-            ":scope > p:not(.callout):not(.finale)",
-          );
-
-          paragraphs.forEach((paragraph) => {
-            const words = splitWords(paragraph);
+          block.querySelectorAll<HTMLElement>(PROSE).forEach((run) => {
+            const words = splitWords(run, inkOf, ink);
             if (words.length === 0) return;
 
             gsap.fromTo(
               words,
               { color: read },
               {
-                color: ink,
+                // each word returns to the colour CSS gave it, not to one
+                // global ink — see `splitWords`
+                color: (_i: number, target: HTMLElement) =>
+                  inkOf.get(target) ?? ink,
                 ease: "none",
-                stagger: 0.4,
+                duration: FRONT_WORDS * WORD_STEP,
+                stagger: WORD_STEP,
                 scrollTrigger: {
-                  trigger: paragraph,
+                  trigger: run,
                   // The sweep has to finish *at* the reading line, not below
                   // it: ending at "bottom 60%" meant every word was already
                   // lit by the time it was comfortable to read, so the effect
@@ -174,10 +286,28 @@ export function ScrollReveal() {
       document.fonts?.ready
         .then(() => ScrollTrigger.refresh())
         .catch(() => {});
+
+      /* --- the page changes height under its own triggers ----------------- */
+      // `<details>` is the one thing here that resizes the document after
+      // load, and the page invites it twice ("see it in one learner", "the
+      // problems we can't solve alone"). Opening both adds ~830px. Every
+      // trigger below them caches its start/end in pixels, so without this
+      // they stay measured against a page that no longer exists and the whole
+      // back third of the manifesto arrives already lit — beat 7 measured
+      // 100% revealed where it should have been 68%. ScrollTrigger cannot see
+      // this on its own; it has to be told.
+      const expanders = Array.from(document.querySelectorAll("details"));
+      // one frame later, so the new layout is the thing being measured
+      const remeasure = () =>
+        requestAnimationFrame(() => ScrollTrigger.refresh());
+      expanders.forEach((el) => el.addEventListener("toggle", remeasure));
+      stopWatchingHeight = () =>
+        expanders.forEach((el) => el.removeEventListener("toggle", remeasure));
     })();
 
     return () => {
       cancelled = true;
+      stopWatchingHeight?.();
       ctx?.revert();
     };
   }, []);
