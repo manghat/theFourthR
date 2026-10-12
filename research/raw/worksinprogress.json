@@ -1,0 +1,974 @@
+{
+ "url": "https://worksinprogress.co",
+ "widths": {
+  "390": {
+   "type": {
+    "h1": [
+     {
+      "family": "Editor-Bold, serif",
+      "weight": "400",
+      "size": "24px",
+      "lh": "36px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Works in Progress",
+      "count": 1
+     }
+    ],
+    "h2": [],
+    "h3": [
+     {
+      "family": "Editor-Bold, serif",
+      "weight": "400",
+      "size": "20px",
+      "lh": "26px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Do people prefer traditional architecture?",
+      "count": 205
+     },
+     {
+      "family": "Editor-Bold, serif",
+      "weight": "400",
+      "size": "22px",
+      "lh": "28px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Why were Victorian elites so effective?",
+      "count": 29
+     }
+    ],
+    "p": [
+     {
+      "family": "Editor-Regular, serif",
+      "weight": "400",
+      "size": "12px",
+      "lh": "18px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Taste is subjective. But when it comes to architec",
+      "count": 205
+     },
+     {
+      "family": "Editor-Regular, serif",
+      "weight": "400",
+      "size": "14px",
+      "lh": "21px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "The biggest empire the world has ever seen was run",
+      "count": 29
+     },
+     {
+      "family": "\"GT America Mono Light\", serif",
+      "weight": "400",
+      "size": "12px",
+      "lh": "15px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Phoebe Arslanagic-Little and Samuel Hughes on lova",
+      "count": 10
+     },
+     {
+      "family": "\"GT America Mono Light\", serif",
+      "weight": "400",
+      "size": "14px",
+      "lh": "18px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Subscribe for $100 to receive six beautiful issues",
+      "count": 2
+     }
+    ],
+    "nav": [
+     {
+      "family": "\"GT America Mono Bold\", serif",
+      "weight": "400",
+      "size": "12px",
+      "lh": "15px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Robert Kwolek",
+      "count": 154
+     },
+     {
+      "family": "\"GT America Mono Light\", serif",
+      "weight": "400",
+      "size": "16px",
+      "lh": "normal",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Do people prefer traditional architecture?",
+      "count": 136
+     },
+     {
+      "family": "\"GT America Mono Light\", serif",
+      "weight": "400",
+      "size": "20px",
+      "lh": "25.16px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Films",
+      "count": 8
+     },
+     {
+      "family": "\"GT America Mono Light\", serif",
+      "weight": "400",
+      "size": "12px",
+      "lh": "15px",
+      "ls": "normal",
+      "color": "rgb(255, 247, 244)",
+      "tt": "none",
+      "sample": "Subscribe",
+      "count": 1
+     }
+    ],
+    "button": [
+     {
+      "family": "\"GT America Mono Light\", serif",
+      "weight": "400",
+      "size": "16px",
+      "lh": "normal",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Read now",
+      "count": 9
+     },
+     {
+      "family": "\"GT America Mono Light\", serif",
+      "weight": "600",
+      "size": "12px",
+      "lh": "24px",
+      "ls": "normal",
+      "color": "rgb(255, 247, 244)",
+      "tt": "none",
+      "sample": "Accept all",
+      "count": 3
+     },
+     {
+      "family": "\"GT America Mono Light\", serif",
+      "weight": "400",
+      "size": "12px",
+      "lh": "15px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Topics",
+      "count": 2
+     },
+     {
+      "family": "\"GT America Mono Light\", serif",
+      "weight": "400",
+      "size": "42px",
+      "lh": "54px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "↑ Back to top",
+      "count": 1
+     }
+    ],
+    "small": []
+   },
+   "textColors": [
+    [
+     "rgb(0, 0, 0)",
+     58252
+    ],
+    [
+     "rgb(18, 18, 18)",
+     11125
+    ],
+    [
+     "rgb(255, 255, 255)",
+     4279
+    ],
+    [
+     "rgb(20, 20, 20)",
+     255
+    ],
+    [
+     "rgb(216, 217, 241)",
+     64
+    ],
+    [
+     "rgb(248, 230, 234)",
+     63
+    ],
+    [
+     "rgb(206, 224, 220)",
+     63
+    ],
+    [
+     "rgb(255, 247, 244)",
+     61
+    ]
+   ],
+   "bgColors": [
+    [
+     "rgb(255, 247, 244)",
+     4396747
+    ],
+    [
+     "rgb(54, 59, 143)",
+     3411428
+    ],
+    [
+     "rgb(244, 208, 111)",
+     2072919
+    ],
+    [
+     "rgb(206, 224, 220)",
+     1823933
+    ],
+    [
+     "rgb(226, 10, 57)",
+     1536563
+    ],
+    [
+     "rgb(255, 240, 234)",
+     210600
+    ],
+    [
+     "rgb(0, 0, 0)",
+     103745
+    ],
+    [
+     "rgb(242, 242, 242)",
+     22436
+    ]
+   ],
+   "bodyBg": "rgb(255, 247, 244)",
+   "htmlBg": "rgba(0, 0, 0, 0)",
+   "maxWidths": [
+    [
+     "1472px",
+     9
+    ],
+    [
+     "732px",
+     4
+    ],
+    [
+     "380px",
+     1
+    ],
+    [
+     "133px",
+     1
+    ],
+    [
+     "435px",
+     1
+    ],
+    [
+     "502px",
+     1
+    ],
+    [
+     "455px",
+     1
+    ]
+   ],
+   "firstParaWidth": 297,
+   "paraCharsPerLine": 50,
+   "sectionSpacing": [
+    [
+     "15px",
+     207
+    ],
+    [
+     "10px",
+     205
+    ],
+    [
+     "16px",
+     27
+    ],
+    [
+     "30px",
+     2
+    ],
+    [
+     "20px",
+     2
+    ],
+    [
+     "50px",
+     1
+    ]
+   ],
+   "radii": [
+    [
+     "card/other:0px",
+     2187
+    ],
+    [
+     "img:0px",
+     43
+    ],
+    [
+     "btn:0px",
+     27
+    ]
+   ],
+   "interactiveTransitions": [
+    [
+     "all 0.15s ease-in-out",
+     893
+    ],
+    [
+     "transform 0.5s ease",
+     205
+    ],
+    [
+     "opacity 0.2s ease-in-out",
+     33
+    ],
+    [
+     "background, color, border-color 0.15s, 0.15s, 0.15s ease, ease, ease",
+     2
+    ],
+    [
+     "all 0.5s ease",
+     1
+    ],
+    [
+     "opacity 0.2s ease",
+     1
+    ]
+   ],
+   "mediaQueries": [
+    "(max-width: 44.99em)",
+    "(min-width: 45em) and (max-width: 63.99em)",
+    "(min-width: 64em)",
+    "(min-width: 45em)",
+    "(min-width: 1280px)",
+    "(max-width: 1279px)",
+    "screen and (max-width: 600px)",
+    "(max-width: 41.24em)",
+    "(min-width: 41.25em)",
+    "(min-width: 45em) and (max-width: 78.49em)",
+    "(max-width: 28.74em)",
+    "(min-width: 61.25em)",
+    "(min-width: 45em) and (max-width: 44.99em)",
+    "(min-width: 45em) and (min-width: 45em) and (max-width: 63.99em)",
+    "(min-width: 45em) and (min-width: 64em)",
+    "(max-width: 44.99em) and (max-width: 44.99em)",
+    "(max-width: 44.99em) and (min-width: 45em) and (max-width: 63.99em)",
+    "(max-width: 44.99em) and (min-width: 64em)",
+    "(min-width: 45em) and (max-width: 61.24em)",
+    "(min-width: 41.25em) and (max-width: 44.99em)",
+    "(min-width: 78.5em)",
+    "(min-width: 78.5em) and (min-height: 1200px)",
+    "(max-width: 61.24em)",
+    "(max-width: 78.49em)",
+    "(min-width: 78.5em) and (max-width: 91.99em)",
+    "(min-width: 92em)",
+    "(min-width: 61.25em) and (min-width: 45em)",
+    "(min-width: 61.25em) and (min-width: 61.25em)",
+    "(min-width: 41.25em) and (max-width: 61.24em)",
+    "(min-width: 28.75em)",
+    "(min-width: 33.75em)",
+    "(max-width: 33.74em)",
+    "(min-width: 33.75em) and (max-width: 44.99em)",
+    "(min-width: 33.75em) and (min-width: 45em) and (max-width: 63.99em)",
+    "(min-width: 33.75em) and (min-width: 64em)",
+    "(min-width: 33.75em) and (max-width: 41.24em)",
+    "(min-width: 33.75em) and (max-width: 61.24em)",
+    "(min-width: 28.75em) and (max-width: 41.24em)",
+    "(min-width: 61.25em) and (max-width: 78.49em)",
+    "(min-width: 28.75em) and (max-width: 44.99em)"
+   ],
+   "cssDurations": [
+    [
+     "0.15s",
+     37
+    ],
+    [
+     "0.5s",
+     7
+    ],
+    [
+     "0.2s",
+     6
+    ],
+    [
+     "0s",
+     6
+    ],
+    [
+     "0.25s",
+     4
+    ],
+    [
+     "0.65s",
+     4
+    ],
+    [
+     "0.3s",
+     2
+    ],
+    [
+     "0.1s",
+     2
+    ],
+    [
+     "1.5s",
+     1
+    ],
+    [
+     "5s",
+     1
+    ]
+   ],
+   "cssEasings": [
+    [
+     "ease-in-out",
+     10
+    ],
+    [
+     "ease",
+     6
+    ],
+    [
+     "linear",
+     1
+    ],
+    [
+     "ease-out",
+     1
+    ]
+   ],
+   "keyframes": 8,
+   "inaccessibleSheets": 0,
+   "breakpoints": [
+    "28.74em",
+    "28.75em",
+    "33.74em",
+    "33.75em",
+    "41.24em",
+    "41.25em",
+    "44.99em",
+    "45em",
+    "61.24em",
+    "61.25em",
+    "63.99em",
+    "64em",
+    "78.49em",
+    "78.5em",
+    "91.99em",
+    "92em",
+    "600px",
+    "850px",
+    "1200px",
+    "1279px",
+    "1280px"
+   ],
+   "rootVars": [
+    "--color--science: #363b8f",
+    "--color--science-alt: #d8d9f1",
+    "--color--economics: #e20a39",
+    "--color--economics-alt: #f8e6ea",
+    "--color--culture: #cee0dc",
+    "--color--culture-alt: #073429",
+    "--color--politics: #f4d06f",
+    "--color--politics-alt: #4c3906"
+   ],
+   "title": "Works in Progress Magazine",
+   "docWidth": 390
+  },
+  "1440": {
+   "type": {
+    "h1": [
+     {
+      "family": "\"GT America Mono Light\", serif",
+      "weight": "400",
+      "size": "48px",
+      "lh": "62.4px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Works in Progress",
+      "count": 1
+     }
+    ],
+    "h2": [],
+    "h3": [
+     {
+      "family": "Editor-Bold, serif",
+      "weight": "400",
+      "size": "20px",
+      "lh": "26px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Do people prefer traditional architecture?",
+      "count": 205
+     },
+     {
+      "family": "Editor-Bold, serif",
+      "weight": "400",
+      "size": "28px",
+      "lh": "32px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Why were Victorian elites so effective?",
+      "count": 29
+     }
+    ],
+    "p": [
+     {
+      "family": "Editor-Regular, serif",
+      "weight": "400",
+      "size": "12px",
+      "lh": "18px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Taste is subjective. But when it comes to architec",
+      "count": 205
+     },
+     {
+      "family": "Editor-Regular, serif",
+      "weight": "400",
+      "size": "14px",
+      "lh": "21px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "The biggest empire the world has ever seen was run",
+      "count": 29
+     },
+     {
+      "family": "\"GT America Mono Light\", serif",
+      "weight": "400",
+      "size": "14px",
+      "lh": "18px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Subscribe for $100 to receive six beautiful issues",
+      "count": 12
+     },
+     {
+      "family": "\"GT America Mono Light\", serif",
+      "weight": "400",
+      "size": "12px",
+      "lh": "19.2px",
+      "ls": "normal",
+      "color": "rgb(20, 20, 20)",
+      "tt": "none",
+      "sample": "Cookie banners are ugly, annoying, and make the in",
+      "count": 1
+     }
+    ],
+    "nav": [
+     {
+      "family": "\"GT America Mono Bold\", serif",
+      "weight": "400",
+      "size": "12px",
+      "lh": "15px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Robert Kwolek",
+      "count": 154
+     },
+     {
+      "family": "\"GT America Mono Light\", serif",
+      "weight": "400",
+      "size": "16px",
+      "lh": "normal",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Do people prefer traditional architecture?",
+      "count": 135
+     },
+     {
+      "family": "\"GT America Mono Light\", serif",
+      "weight": "400",
+      "size": "24px",
+      "lh": "30.19px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Films",
+      "count": 8
+     },
+     {
+      "family": "\"GT America Mono Light\", serif",
+      "weight": "400",
+      "size": "14px",
+      "lh": "18px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Newsletter",
+      "count": 2
+     }
+    ],
+    "button": [
+     {
+      "family": "\"GT America Mono Light\", serif",
+      "weight": "400",
+      "size": "16px",
+      "lh": "normal",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Sign up",
+      "count": 5
+     },
+     {
+      "family": "\"GT America Mono Light\", serif",
+      "weight": "600",
+      "size": "12px",
+      "lh": "24px",
+      "ls": "normal",
+      "color": "rgb(255, 247, 244)",
+      "tt": "none",
+      "sample": "Accept all",
+      "count": 3
+     },
+     {
+      "family": "\"GT America Mono Light\", serif",
+      "weight": "400",
+      "size": "14px",
+      "lh": "18px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Topics",
+      "count": 3
+     }
+    ],
+    "small": []
+   },
+   "textColors": [
+    [
+     "rgb(0, 0, 0)",
+     58292
+    ],
+    [
+     "rgb(18, 18, 18)",
+     11125
+    ],
+    [
+     "rgb(255, 255, 255)",
+     4259
+    ],
+    [
+     "rgb(20, 20, 20)",
+     255
+    ],
+    [
+     "rgb(216, 217, 241)",
+     64
+    ],
+    [
+     "rgb(248, 230, 234)",
+     63
+    ],
+    [
+     "rgb(206, 224, 220)",
+     63
+    ],
+    [
+     "rgb(244, 208, 111)",
+     61
+    ]
+   ],
+   "bgColors": [
+    [
+     "rgb(54, 59, 143)",
+     7892469
+    ],
+    [
+     "rgb(255, 247, 244)",
+     6217053
+    ],
+    [
+     "rgb(244, 208, 111)",
+     3986933
+    ],
+    [
+     "rgb(206, 224, 220)",
+     3605568
+    ],
+    [
+     "rgb(226, 10, 57)",
+     3238738
+    ],
+    [
+     "rgb(0, 0, 0)",
+     96123
+    ],
+    [
+     "rgb(242, 242, 242)",
+     50270
+    ],
+    [
+     "rgb(216, 217, 241)",
+     20667
+    ]
+   ],
+   "bodyBg": "rgb(255, 247, 244)",
+   "htmlBg": "rgba(0, 0, 0, 0)",
+   "maxWidths": [
+    [
+     "1472px",
+     10
+    ],
+    [
+     "732px",
+     4
+    ],
+    [
+     "500px",
+     2
+    ],
+    [
+     "1440px",
+     1
+    ],
+    [
+     "1430px",
+     1
+    ],
+    [
+     "133px",
+     1
+    ],
+    [
+     "435px",
+     1
+    ],
+    [
+     "502px",
+     1
+    ]
+   ],
+   "firstParaWidth": 897,
+   "paraCharsPerLine": 149,
+   "sectionSpacing": [
+    [
+     "15px",
+     205
+    ],
+    [
+     "10px",
+     205
+    ],
+    [
+     "50px",
+     3
+    ],
+    [
+     "40px",
+     2
+    ],
+    [
+     "30px",
+     2
+    ],
+    [
+     "60px",
+     2
+    ]
+   ],
+   "radii": [
+    [
+     "card/other:0px",
+     2187
+    ],
+    [
+     "img:0px",
+     43
+    ],
+    [
+     "btn:0px",
+     27
+    ]
+   ],
+   "interactiveTransitions": [
+    [
+     "all 0.15s ease-in-out",
+     893
+    ],
+    [
+     "transform 0.5s ease",
+     205
+    ],
+    [
+     "opacity 0.2s ease-in-out",
+     33
+    ],
+    [
+     "background, color, border-color 0.15s, 0.15s, 0.15s ease, ease, ease",
+     2
+    ],
+    [
+     "all 0.5s ease",
+     1
+    ],
+    [
+     "opacity 0.2s ease",
+     1
+    ]
+   ],
+   "mediaQueries": [
+    "(max-width: 44.99em)",
+    "(min-width: 45em) and (max-width: 63.99em)",
+    "(min-width: 64em)",
+    "(min-width: 45em)",
+    "(min-width: 1280px)",
+    "(max-width: 1279px)",
+    "screen and (max-width: 600px)",
+    "(max-width: 41.24em)",
+    "(min-width: 41.25em)",
+    "(min-width: 45em) and (max-width: 78.49em)",
+    "(max-width: 28.74em)",
+    "(min-width: 61.25em)",
+    "(min-width: 45em) and (max-width: 44.99em)",
+    "(min-width: 45em) and (min-width: 45em) and (max-width: 63.99em)",
+    "(min-width: 45em) and (min-width: 64em)",
+    "(max-width: 44.99em) and (max-width: 44.99em)",
+    "(max-width: 44.99em) and (min-width: 45em) and (max-width: 63.99em)",
+    "(max-width: 44.99em) and (min-width: 64em)",
+    "(min-width: 45em) and (max-width: 61.24em)",
+    "(min-width: 41.25em) and (max-width: 44.99em)",
+    "(min-width: 78.5em)",
+    "(min-width: 78.5em) and (min-height: 1200px)",
+    "(max-width: 61.24em)",
+    "(max-width: 78.49em)",
+    "(min-width: 78.5em) and (max-width: 91.99em)",
+    "(min-width: 92em)",
+    "(min-width: 61.25em) and (min-width: 45em)",
+    "(min-width: 61.25em) and (min-width: 61.25em)",
+    "(min-width: 41.25em) and (max-width: 61.24em)",
+    "(min-width: 28.75em)",
+    "(min-width: 33.75em)",
+    "(max-width: 33.74em)",
+    "(min-width: 33.75em) and (max-width: 44.99em)",
+    "(min-width: 33.75em) and (min-width: 45em) and (max-width: 63.99em)",
+    "(min-width: 33.75em) and (min-width: 64em)",
+    "(min-width: 33.75em) and (max-width: 41.24em)",
+    "(min-width: 33.75em) and (max-width: 61.24em)",
+    "(min-width: 28.75em) and (max-width: 41.24em)",
+    "(min-width: 61.25em) and (max-width: 78.49em)",
+    "(min-width: 28.75em) and (max-width: 44.99em)"
+   ],
+   "cssDurations": [
+    [
+     "0.15s",
+     37
+    ],
+    [
+     "0.5s",
+     7
+    ],
+    [
+     "0.2s",
+     6
+    ],
+    [
+     "0s",
+     6
+    ],
+    [
+     "0.25s",
+     4
+    ],
+    [
+     "0.65s",
+     4
+    ],
+    [
+     "0.3s",
+     2
+    ],
+    [
+     "0.1s",
+     2
+    ],
+    [
+     "1.5s",
+     1
+    ],
+    [
+     "5s",
+     1
+    ]
+   ],
+   "cssEasings": [
+    [
+     "ease-in-out",
+     10
+    ],
+    [
+     "ease",
+     6
+    ],
+    [
+     "linear",
+     1
+    ],
+    [
+     "ease-out",
+     1
+    ]
+   ],
+   "keyframes": 8,
+   "inaccessibleSheets": 0,
+   "breakpoints": [
+    "28.74em",
+    "28.75em",
+    "33.74em",
+    "33.75em",
+    "41.24em",
+    "41.25em",
+    "44.99em",
+    "45em",
+    "61.24em",
+    "61.25em",
+    "63.99em",
+    "64em",
+    "78.49em",
+    "78.5em",
+    "91.99em",
+    "92em",
+    "600px",
+    "850px",
+    "1200px",
+    "1279px",
+    "1280px"
+   ],
+   "rootVars": [
+    "--color--science: #363b8f",
+    "--color--science-alt: #d8d9f1",
+    "--color--economics: #e20a39",
+    "--color--economics-alt: #f8e6ea",
+    "--color--culture: #cee0dc",
+    "--color--culture-alt: #073429",
+    "--color--politics: #f4d06f",
+    "--color--politics-alt: #4c3906"
+   ],
+   "title": "Works in Progress Magazine",
+   "docWidth": 1440
+  }
+ }
+}

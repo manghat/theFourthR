@@ -1,36 +1,21 @@
 import { SITE } from "./site";
 
-/**
- * The one transactional email. Mirrored into COPY.md §6 — change the words
- * there too.
- */
-
+/** The one transactional email, sent on signing. No drip, no newsletter. */
 export const EMAIL = {
-  subject: "You’re in — The Fourth R",
+  subject: "You signed The Fourth R",
 
-  body({
-    firstName,
-    piecesPhrase,
-    subPiecesPhrase,
-  }: {
-    firstName: string;
-    piecesPhrase: string;
-    subPiecesPhrase: string | null;
-  }): string[] {
+  body({ firstName }: { firstName: string }): string[] {
     return [
       `Hi ${firstName},`,
-      `You said you’d help by ${piecesPhrase}.${
-        subPiecesPhrase
-          ? ` You’re taking on ${subPiecesPhrase} — some of the hardest, most important pieces we have to figure out.`
-          : ""
-      }`,
-      "That’s it for now. No drip sequence, no newsletter. We’ll email you when the first build is far enough along to join — over the next ninety days we’re building one thing: a living map of a single domain, with a Socratic tutor on it, that one real learner can follow from their own question. Open source from the first commit.",
-      `Until then the work is in the open. Pick the problem you chose and tell us what we’ve got wrong: ${SITE.repoUrl}`,
-      `— ${SITE.signer}`,
+      "Thank you for signing. Your name is on the manifesto.",
+      "That’s it for now — no newsletter, no fundraising pitch. We’re starting with one small, open prototype: a map of a single subject, with a tutor that asks rather than tells. We’ll write when there’s work in it, and we’ll write to you about that and nothing else.",
+      `If one of the fourteen problems is yours, you can take it — privately — here: ${SITE.url}/problems`,
+      "If anything on the site is wrong, reply and tell us. A person reads this address.",
+      `— ${SITE.signer}, ${SITE.city}`,
     ];
   },
 
   unsubscribeLabel: "Unsubscribe",
   unsubscribeNote:
-    "You got this because you signed The Fourth R and ticked the consent box.",
+    "You got this because you signed The Fourth R and said we could email you.",
 } as const;

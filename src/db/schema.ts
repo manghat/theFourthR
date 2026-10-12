@@ -9,9 +9,11 @@ import {
 } from "drizzle-orm/pg-core";
 
 /**
- * The one table (ticket 08). This record IS the product — a wrong roster
- * defeats the objective — so everything the join panel can express has a
- * column, and nothing is inferred after the fact.
+ * Two tables, because there are two acts (DECISIONS.md #24):
+ *   - `signups` — the public stance. Created by `/api/sign`, insert-only.
+ *   - `takes`   — the private commitment to a problem. `/api/take`.
+ * The record is the product — a wrong roster defeats the objective — so
+ * everything the forms can express has a column, and nothing is inferred.
  */
 export const signups = pgTable(
   "signups",
@@ -22,21 +24,11 @@ export const signups = pgTable(
       .defaultNow(),
 
     name: text("name").notNull(),
-    /** Stored lowercased + trimmed; unique so a second signup updates. */
+    /** Stored lowercased + trimmed. Unique: a second signature is ignored, never merged. */
     email: text("email").notNull().unique(),
 
-    /** One or more of: teach · build · tell · fund · else */
-    pieces: text("pieces").array().notNull(),
-    /** Problem ids from the second tier, e.g. `tracing`, `map-design`. */
-    subPieces: text("sub_pieces").array().notNull().default([]),
-    /** Required free text when `else` is among the pieces. */
-    elseText: text("else_text"),
-
-    bringText: text("bring_text"),
-    workLinks: text("work_links"),
     location: text("location"),
 
-    fundInterest: boolean("fund_interest").notNull().default(false),
     publicOptIn: boolean("public_opt_in").notNull().default(false),
     /** Required at submit time; never trusted from the client. */
     consent: boolean("consent").notNull(),
@@ -55,5 +47,57 @@ export const signups = pgTable(
   ],
 );
 
+/**
+ * Someone taking a problem. Private: never read by any public query except
+ * `listRoster`, which shows only the problem name, only for a linked signature
+ * that is itself public, and only when `showOnList` was ticked.
+ * Append-only — taking another problem later is a new row.
+ */
+export const takes = pgTable(
+  "takes",
+  {
+    id: uuid("id").primaryKey().defaultRandom(),
+    createdAt: timestamp("created_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+
+    /** Set when taken straight after signing (proved by the sign token). */
+    signupId: uuid("signup_id").references(() => signups.id, {
+      onDelete: "cascade",
+    }),
+    /** Stored lowercased + trimmed. Copied from the signature when linked. */
+    email: text("email").notNull(),
+    /** Optional name or handle — standalone takes don't require a real name. */
+    handle: text("handle"),
+
+    /** One or two problem ids from content/problems.ts, or `other`. */
+    problems: text("problems").array().notNull(),
+    /** What they've done that's closest, and what they'd try first. */
+    account: text("account").notNull(),
+    link: text("link"),
+    /** `lt2` · `2to5` · `5plus` (content/take.ts HOURS). */
+    hours: text("hours").notNull(),
+
+    /**
+     * The writer asked for a person, not an AI. Rows with this set must never
+     * be sent to any AI model — a person reads them in full.
+     */
+    handWritten: boolean("hand_written").notNull().default(false),
+    showOnList: boolean("show_on_list").notNull().default(false),
+    consent: boolean("consent").notNull(),
+
+    /** When someone (or the triage) has read it. Null = unread. */
+    readAt: timestamp("read_at", { withTimezone: true }),
+
+    referrer: text("referrer"),
+    utm: jsonb("utm").$type<Record<string, string>>(),
+  },
+  (table) => [
+    index("takes_created_at_idx").on(table.createdAt),
+    index("takes_signup_id_idx").on(table.signupId),
+  ],
+);
+
 export type Signup = typeof signups.$inferSelect;
 export type NewSignup = typeof signups.$inferInsert;
+export type Take = typeof takes.$inferSelect;

@@ -39,3 +39,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# superseded intermediate QA shots (final sets live in qa/final and qa/take)
+/qa/*.png

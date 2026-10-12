@@ -1,0 +1,765 @@
+{
+ "url": "https://self-directed.org/",
+ "widths": {
+  "390": {
+   "type": {
+    "h1": [
+     {
+      "family": "Lato, Roboto, Helvetica, sans-serif",
+      "weight": "300",
+      "size": "24px",
+      "lh": "28.8px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "uppercase",
+      "sample": "Self-Directed Education",
+      "count": 1
+     }
+    ],
+    "h2": [
+     {
+      "family": "Lato, Roboto, Helvetica, sans-serif",
+      "weight": "300",
+      "size": "24px",
+      "lh": "28.8px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "uppercase",
+      "sample": "Stay Informed About The Movement",
+      "count": 1
+     }
+    ],
+    "h3": [
+     {
+      "family": "Lato, Roboto, Helvetica, sans-serif",
+      "weight": "300",
+      "size": "20px",
+      "lh": "24px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "ASDE News",
+      "count": 2
+     },
+     {
+      "family": "Lato, Roboto, Helvetica, sans-serif",
+      "weight": "400",
+      "size": "20px",
+      "lh": "24px",
+      "ls": "normal",
+      "color": "rgb(85, 85, 85)",
+      "tt": "none",
+      "sample": "The Alliance for",
+      "count": 1
+     }
+    ],
+    "p": [
+     {
+      "family": "Lato, Roboto, Helvetica, sans-serif",
+      "weight": "300",
+      "size": "18px",
+      "lh": "21.6px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Imagine what would happen if, instead of sending c",
+      "count": 2
+     },
+     {
+      "family": "Lato, Roboto, Helvetica, sans-serif",
+      "weight": "300",
+      "size": "22px",
+      "lh": "24.2px",
+      "ls": "normal",
+      "color": "rgb(85, 85, 85)",
+      "tt": "none",
+      "sample": "New to SDE and don't know where to start? \nLooking",
+      "count": 1
+     },
+     {
+      "family": "Lato, Roboto, Helvetica, sans-serif",
+      "weight": "300",
+      "size": "16px",
+      "lh": "19.2px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Click here if you’re not a robot.",
+      "count": 1
+     }
+    ],
+    "nav": [],
+    "button": [],
+    "small": [
+     {
+      "family": "Lato, Roboto, Helvetica, sans-serif",
+      "weight": "300",
+      "size": "18px",
+      "lh": "21.6px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Watch our intro video (3:56)",
+      "count": 1
+     },
+     {
+      "family": "Lato, Roboto, Helvetica, sans-serif",
+      "weight": "700",
+      "size": "14px",
+      "lh": "16.8px",
+      "ls": "normal",
+      "color": "rgb(85, 85, 85)",
+      "tt": "none",
+      "sample": "Watch our intro video (3:56)",
+      "count": 1
+     }
+    ]
+   },
+   "textColors": [
+    [
+     "rgb(0, 0, 0)",
+     962
+    ],
+    [
+     "rgb(85, 85, 85)",
+     299
+    ],
+    [
+     "rgb(38, 61, 176)",
+     282
+    ],
+    [
+     "rgb(119, 119, 119)",
+     147
+    ],
+    [
+     "rgb(38, 61, 144)",
+     63
+    ],
+    [
+     "rgb(187, 187, 187)",
+     61
+    ],
+    [
+     "rgb(238, 238, 238)",
+     22
+    ]
+   ],
+   "bgColors": [
+    [
+     "rgb(255, 255, 255)",
+     2022072
+    ],
+    [
+     "rgb(238, 238, 238)",
+     1680863
+    ],
+    [
+     "rgb(204, 204, 204)",
+     478350
+    ],
+    [
+     "rgb(63, 57, 57)",
+     95002
+    ],
+    [
+     "rgb(252, 252, 252)",
+     24000
+    ],
+    [
+     "rgb(247, 247, 247)",
+     20280
+    ],
+    [
+     "rgb(85, 85, 85)",
+     8775
+    ],
+    [
+     "rgb(221, 221, 221)",
+     6520
+    ]
+   ],
+   "bodyBg": "rgb(204, 204, 204)",
+   "htmlBg": "rgba(0, 0, 0, 0)",
+   "maxWidths": [
+    [
+     "1440px",
+     4
+    ],
+    [
+     "300px",
+     3
+    ],
+    [
+     "1000px",
+     2
+    ],
+    [
+     "400px",
+     2
+    ],
+    [
+     "800px",
+     1
+    ],
+    [
+     "900px",
+     1
+    ],
+    [
+     "1024px",
+     1
+    ],
+    [
+     "500px",
+     1
+    ]
+   ],
+   "firstParaWidth": 343,
+   "paraCharsPerLine": 38,
+   "sectionSpacing": [
+    [
+     "30px",
+     4
+    ]
+   ],
+   "radii": [
+    [
+     "img:0px",
+     30
+    ],
+    [
+     "card/other:0px",
+     21
+    ],
+    [
+     "btn:0px",
+     4
+    ]
+   ],
+   "interactiveTransitions": [
+    [
+     "all 0.1s ease",
+     21
+    ],
+    [
+     "all 0.2s ease-in-out",
+     3
+    ],
+    [
+     "all 0.4s ease",
+     1
+    ]
+   ],
+   "mediaQueries": [
+    "(max-width: 1440px)",
+    "(max-width: 1099px)",
+    "(max-width: 959px)",
+    "(max-width: 799px)",
+    "(max-width: 699px)",
+    "(max-width: 599px)",
+    "(max-width: 479px)",
+    "(max-width: 399px)",
+    "(max-width: 499px)",
+    "(max-width: 359px)",
+    "(max-width: 600px)",
+    "(min-width: 800px)",
+    "(max-width: 999px)",
+    "(max-width: 639px)",
+    "(max-width: 360px)",
+    "(min-width: 782px)",
+    "(max-width: 781px)",
+    "(min-width: 600px)",
+    "screen and (max-width: 600px)"
+   ],
+   "cssDurations": [
+    [
+     "0.1s",
+     4
+    ],
+    [
+     "0.2s",
+     2
+    ],
+    [
+     "0.05s",
+     2
+    ],
+    [
+     "0s",
+     2
+    ],
+    [
+     "400ms",
+     1
+    ],
+    [
+     "3s",
+     1
+    ],
+    [
+     "0.3s",
+     1
+    ],
+    [
+     "0.4s",
+     1
+    ],
+    [
+     "100ms",
+     1
+    ]
+   ],
+   "cssEasings": [
+    [
+     "ease-in-out",
+     2
+    ],
+    [
+     "ease",
+     1
+    ],
+    [
+     "linear",
+     1
+    ],
+    [
+     "ease-out",
+     1
+    ]
+   ],
+   "keyframes": 3,
+   "inaccessibleSheets": 1,
+   "breakpoints": [
+    "359px",
+    "360px",
+    "399px",
+    "479px",
+    "499px",
+    "599px",
+    "600px",
+    "639px",
+    "699px",
+    "781px",
+    "782px",
+    "799px",
+    "800px",
+    "959px",
+    "999px",
+    "1099px",
+    "1440px"
+   ],
+   "rootVars": [
+    "--wp--preset--font-size--normal: 16px",
+    "--wp--preset--font-size--huge: 42px"
+   ],
+   "title": "Alliance for Self-Directed Education | Home Page",
+   "docWidth": 390
+  },
+  "1440": {
+   "type": {
+    "h1": [
+     {
+      "family": "Lato, Roboto, Helvetica, sans-serif",
+      "weight": "300",
+      "size": "40px",
+      "lh": "48px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "uppercase",
+      "sample": "Self-Directed Education",
+      "count": 1
+     }
+    ],
+    "h2": [
+     {
+      "family": "Lato, Roboto, Helvetica, sans-serif",
+      "weight": "300",
+      "size": "32px",
+      "lh": "38.4px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "uppercase",
+      "sample": "Stay Informed About The Movement",
+      "count": 1
+     }
+    ],
+    "h3": [
+     {
+      "family": "Lato, Roboto, Helvetica, sans-serif",
+      "weight": "300",
+      "size": "24px",
+      "lh": "28.8px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "ASDE News",
+      "count": 2
+     },
+     {
+      "family": "Lato, Roboto, Helvetica, sans-serif",
+      "weight": "400",
+      "size": "24px",
+      "lh": "28.8px",
+      "ls": "normal",
+      "color": "rgb(85, 85, 85)",
+      "tt": "none",
+      "sample": "The Alliance for",
+      "count": 1
+     }
+    ],
+    "p": [
+     {
+      "family": "Lato, Roboto, Helvetica, sans-serif",
+      "weight": "300",
+      "size": "24px",
+      "lh": "28.8px",
+      "ls": "normal",
+      "color": "rgba(0, 0, 0, 0.87)",
+      "tt": "none",
+      "sample": "Imagine what would happen if, instead of sending c",
+      "count": 2
+     },
+     {
+      "family": "Lato, Roboto, Helvetica, sans-serif",
+      "weight": "300",
+      "size": "32px",
+      "lh": "35.2px",
+      "ls": "normal",
+      "color": "rgb(85, 85, 85)",
+      "tt": "none",
+      "sample": "New to SDE and don't know where to start? \nLooking",
+      "count": 1
+     },
+     {
+      "family": "Lato, Roboto, Helvetica, sans-serif",
+      "weight": "300",
+      "size": "18px",
+      "lh": "21.6px",
+      "ls": "normal",
+      "color": "rgba(0, 0, 0, 0.87)",
+      "tt": "none",
+      "sample": "Click here if you’re not a robot.",
+      "count": 1
+     }
+    ],
+    "nav": [
+     {
+      "family": "Lato, Roboto, Helvetica, sans-serif",
+      "weight": "400",
+      "size": "18px",
+      "lh": "27px",
+      "ls": "normal",
+      "color": "rgb(119, 119, 119)",
+      "tt": "none",
+      "sample": "Login",
+      "count": 8
+     },
+     {
+      "family": "Lato, Roboto, Helvetica, sans-serif",
+      "weight": "700",
+      "size": "18px",
+      "lh": "27px",
+      "ls": "normal",
+      "color": "rgb(255, 255, 255)",
+      "tt": "uppercase",
+      "sample": "Donate",
+      "count": 2
+     }
+    ],
+    "button": [
+     {
+      "family": "Lato, Roboto, Helvetica, sans-serif",
+      "weight": "700",
+      "size": "18px",
+      "lh": "27px",
+      "ls": "normal",
+      "color": "rgb(255, 255, 255)",
+      "tt": "uppercase",
+      "sample": "Donate",
+      "count": 2
+     },
+     {
+      "family": "Lato, Roboto, Helvetica, sans-serif",
+      "weight": "700",
+      "size": "17px",
+      "lh": "normal",
+      "ls": "normal",
+      "color": "rgb(255, 255, 255)",
+      "tt": "none",
+      "sample": "DONATE",
+      "count": 1
+     }
+    ],
+    "small": [
+     {
+      "family": "Lato, Roboto, Helvetica, sans-serif",
+      "weight": "300",
+      "size": "24px",
+      "lh": "28.8px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Watch our intro video (3:56)",
+      "count": 1
+     },
+     {
+      "family": "Lato, Roboto, Helvetica, sans-serif",
+      "weight": "700",
+      "size": "14px",
+      "lh": "16.8px",
+      "ls": "normal",
+      "color": "rgb(85, 85, 85)",
+      "tt": "none",
+      "sample": "Watch our intro video (3:56)",
+      "count": 1
+     }
+    ]
+   },
+   "textColors": [
+    [
+     "rgba(0, 0, 0, 0.87)",
+     660
+    ],
+    [
+     "rgb(0, 0, 0)",
+     302
+    ],
+    [
+     "rgb(85, 85, 85)",
+     299
+    ],
+    [
+     "rgb(38, 61, 176)",
+     282
+    ],
+    [
+     "rgb(119, 119, 119)",
+     224
+    ],
+    [
+     "rgb(238, 238, 238)",
+     195
+    ],
+    [
+     "rgb(221, 221, 221)",
+     158
+    ],
+    [
+     "rgb(38, 61, 144)",
+     63
+    ]
+   ],
+   "bgColors": [
+    [
+     "rgb(255, 255, 255)",
+     5318016
+    ],
+    [
+     "rgb(238, 238, 238)",
+     2662200
+    ],
+    [
+     "rgb(204, 204, 204)",
+     946426
+    ],
+    [
+     "rgb(63, 57, 57)",
+     491040
+    ],
+    [
+     "rgb(247, 247, 247)",
+     74880
+    ],
+    [
+     "rgb(85, 85, 85)",
+     32400
+    ],
+    [
+     "rgb(252, 252, 252)",
+     25800
+    ],
+    [
+     "rgb(221, 221, 221)",
+     6520
+    ]
+   ],
+   "bodyBg": "rgb(204, 204, 204)",
+   "htmlBg": "rgba(0, 0, 0, 0)",
+   "maxWidths": [
+    [
+     "1440px",
+     4
+    ],
+    [
+     "300px",
+     3
+    ],
+    [
+     "1000px",
+     2
+    ],
+    [
+     "400px",
+     2
+    ],
+    [
+     "800px",
+     1
+    ],
+    [
+     "900px",
+     1
+    ],
+    [
+     "1024px",
+     1
+    ],
+    [
+     "640px",
+     1
+    ]
+   ],
+   "firstParaWidth": 840,
+   "paraCharsPerLine": 70,
+   "sectionSpacing": [
+    [
+     "30px",
+     4
+    ]
+   ],
+   "radii": [
+    [
+     "img:0px",
+     30
+    ],
+    [
+     "card/other:0px",
+     21
+    ],
+    [
+     "btn:0px",
+     4
+    ]
+   ],
+   "interactiveTransitions": [
+    [
+     "all 0.1s ease",
+     21
+    ],
+    [
+     "all 0.2s ease-in-out",
+     3
+    ],
+    [
+     "all 0.4s ease",
+     1
+    ]
+   ],
+   "mediaQueries": [
+    "(max-width: 1440px)",
+    "(max-width: 1099px)",
+    "(max-width: 959px)",
+    "(max-width: 799px)",
+    "(max-width: 699px)",
+    "(max-width: 599px)",
+    "(max-width: 479px)",
+    "(max-width: 399px)",
+    "(max-width: 499px)",
+    "(max-width: 359px)",
+    "(max-width: 600px)",
+    "(min-width: 800px)",
+    "(max-width: 999px)",
+    "(max-width: 639px)",
+    "(max-width: 360px)",
+    "(min-width: 782px)",
+    "(max-width: 781px)",
+    "(min-width: 600px)",
+    "screen and (max-width: 600px)"
+   ],
+   "cssDurations": [
+    [
+     "0.1s",
+     4
+    ],
+    [
+     "0.2s",
+     2
+    ],
+    [
+     "0.05s",
+     2
+    ],
+    [
+     "0s",
+     2
+    ],
+    [
+     "400ms",
+     1
+    ],
+    [
+     "3s",
+     1
+    ],
+    [
+     "0.3s",
+     1
+    ],
+    [
+     "0.4s",
+     1
+    ],
+    [
+     "100ms",
+     1
+    ]
+   ],
+   "cssEasings": [
+    [
+     "ease-in-out",
+     2
+    ],
+    [
+     "ease",
+     1
+    ],
+    [
+     "linear",
+     1
+    ],
+    [
+     "ease-out",
+     1
+    ]
+   ],
+   "keyframes": 3,
+   "inaccessibleSheets": 1,
+   "breakpoints": [
+    "359px",
+    "360px",
+    "399px",
+    "479px",
+    "499px",
+    "599px",
+    "600px",
+    "639px",
+    "699px",
+    "781px",
+    "782px",
+    "799px",
+    "800px",
+    "959px",
+    "999px",
+    "1099px",
+    "1440px"
+   ],
+   "rootVars": [
+    "--wp--preset--font-size--normal: 16px",
+    "--wp--preset--font-size--huge: 42px"
+   ],
+   "title": "Alliance for Self-Directed Education | Home Page",
+   "docWidth": 1440
+  }
+ }
+}

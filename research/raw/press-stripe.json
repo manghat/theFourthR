@@ -1,0 +1,760 @@
+{
+ "url": "https://press.stripe.com",
+ "widths": {
+  "390": {
+   "type": {
+    "h1": [
+     {
+      "family": "\"Ivar Headline\"",
+      "weight": "600",
+      "size": "17.6px",
+      "lh": "17.6px",
+      "ls": "0.32px",
+      "color": "rgb(255, 255, 255)",
+      "tt": "none",
+      "sample": "Stripe Press",
+      "count": 1
+     }
+    ],
+    "h2": [
+     {
+      "family": "\"Ivar Headline\"",
+      "weight": "400",
+      "size": "16px",
+      "lh": "16px",
+      "ls": "0.32px",
+      "color": "rgb(219, 200, 149)",
+      "tt": "none",
+      "sample": "Built to Grow",
+      "count": 20
+     },
+     {
+      "family": "\"Ivar Headline\"",
+      "weight": "400",
+      "size": "21px",
+      "lh": "21px",
+      "ls": "0.32px",
+      "color": "rgb(255, 255, 255)",
+      "tt": "none",
+      "sample": "We Are As Gods",
+      "count": 2
+     },
+     {
+      "family": "\"Ivar Headline\"",
+      "weight": "600",
+      "size": "16px",
+      "lh": "20.8px",
+      "ls": "0.32px",
+      "color": "rgb(255, 255, 255)",
+      "tt": "none",
+      "sample": "Ideas for progress",
+      "count": 1
+     }
+    ],
+    "h3": [
+     {
+      "family": "\"Ivar Headline\"",
+      "weight": "400",
+      "size": "16px",
+      "lh": "16px",
+      "ls": "0.32px",
+      "color": "rgb(219, 200, 149)",
+      "tt": "none",
+      "sample": "Stephanie Friedman",
+      "count": 21
+     },
+     {
+      "family": "\"Ivar Text\"",
+      "weight": "400",
+      "size": "17px",
+      "lh": "17px",
+      "ls": "0.32px",
+      "color": "rgb(255, 255, 255)",
+      "tt": "none",
+      "sample": "A Stripe Press podcast about infrastructure",
+      "count": 1
+     }
+    ],
+    "p": [
+     {
+      "family": "\"Ivar Text\", Georgia",
+      "weight": "500",
+      "size": "14px",
+      "lh": "19.6px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "You can unsubscribe at any time. Read our Privacy ",
+      "count": 4
+     },
+     {
+      "family": "\"Ivar Text\", Georgia",
+      "weight": "500",
+      "size": "21px",
+      "lh": "31.5px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Stripe partners with millions of the world’s most ",
+      "count": 2
+     },
+     {
+      "family": "\"Ivar Text\", Georgia",
+      "weight": "500",
+      "size": "18px",
+      "lh": "27px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Sign up for our newsletter to receive updates from",
+      "count": 1
+     }
+    ],
+    "nav": [],
+    "button": [
+     {
+      "family": "\"Ivar Headline\"",
+      "weight": "600",
+      "size": "16px",
+      "lh": "24px",
+      "ls": "0.32px",
+      "color": "rgb(219, 200, 149)",
+      "tt": "none",
+      "sample": "Built to Grow\n      \n    \n    Stephanie Friedman",
+      "count": 20
+     },
+     {
+      "family": "\"Ivar Headline\"",
+      "weight": "600",
+      "size": "17px",
+      "lh": "normal",
+      "ls": "0.32px",
+      "color": "rgb(255, 255, 255)",
+      "tt": "none",
+      "sample": "We Are As Gods\n    A film about the many sides of ",
+      "count": 3
+     }
+    ],
+    "small": [
+     {
+      "family": "\"Ivar Text\", Georgia",
+      "weight": "500",
+      "size": "14px",
+      "lh": "19.6px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "You can unsubscribe at any time. Read our Privacy ",
+      "count": 4
+     },
+     {
+      "family": "\"Ivar Text\", Georgia",
+      "weight": "500",
+      "size": "21px",
+      "lh": "31.5px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Stripe partners with millions of the world’s most ",
+      "count": 2
+     },
+     {
+      "family": "\"Ivar Text\", Georgia",
+      "weight": "500",
+      "size": "18px",
+      "lh": "27px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Sign up for our newsletter to receive updates from",
+      "count": 1
+     }
+    ]
+   },
+   "textColors": [
+    [
+     "rgb(0, 0, 0)",
+     946
+    ],
+    [
+     "rgb(255, 255, 255)",
+     172
+    ],
+    [
+     "rgb(34, 34, 34)",
+     81
+    ],
+    [
+     "rgb(69, 33, 33)",
+     70
+    ],
+    [
+     "rgb(249, 195, 80)",
+     65
+    ],
+    [
+     "rgb(24, 24, 94)",
+     56
+    ],
+    [
+     "rgb(239, 158, 64)",
+     51
+    ],
+    [
+     "rgb(208, 209, 212)",
+     44
+    ]
+   ],
+   "bgColors": [
+    [
+     "rgb(32, 24, 25)",
+     831029
+    ],
+    [
+     "rgb(255, 255, 255)",
+     533136
+    ],
+    [
+     "rgb(34, 34, 34)",
+     109742
+    ],
+    [
+     "rgb(41, 36, 50)",
+     105989
+    ],
+    [
+     "rgb(193, 182, 118)",
+     105989
+    ],
+    [
+     "rgb(110, 102, 91)",
+     105989
+    ],
+    [
+     "rgb(13, 18, 31)",
+     105989
+    ],
+    [
+     "rgb(226, 226, 226)",
+     105989
+    ]
+   ],
+   "bodyBg": "rgb(32, 24, 25)",
+   "htmlBg": "rgba(0, 0, 0, 0)",
+   "maxWidths": [
+    [
+     "380px",
+     48
+    ],
+    [
+     "1280px",
+     41
+    ],
+    [
+     "480px",
+     6
+    ],
+    [
+     "470px",
+     5
+    ],
+    [
+     "755px",
+     4
+    ],
+    [
+     "390px",
+     2
+    ],
+    [
+     "400px",
+     2
+    ],
+    [
+     "1262px",
+     2
+    ]
+   ],
+   "firstParaWidth": 0,
+   "paraCharsPerLine": 0,
+   "sectionSpacing": [
+    [
+     "84.4px",
+     21
+    ],
+    [
+     "auto",
+     2
+    ],
+    [
+     "12.9px",
+     1
+    ],
+    [
+     "118.16px",
+     1
+    ],
+    [
+     "100px",
+     1
+    ],
+    [
+     "80px",
+     1
+    ],
+    [
+     "160px",
+     1
+    ],
+    [
+     "13.9px",
+     1
+    ]
+   ],
+   "radii": [
+    [
+     "btn:0px",
+     62
+    ],
+    [
+     "img:0px",
+     31
+    ],
+    [
+     "card/other:3px",
+     15
+    ],
+    [
+     "btn:50%",
+     3
+    ],
+    [
+     "card/other:0px",
+     2
+    ],
+    [
+     "btn:3px",
+     1
+    ]
+   ],
+   "interactiveTransitions": [
+    [
+     "background 0.1s ease",
+     72
+    ],
+    [
+     "opacity 0.2s ease",
+     23
+    ],
+    [
+     "transform 0.3s ease",
+     20
+    ],
+    [
+     "opacity 0.3s ease",
+     3
+    ],
+    [
+     "opacity 0.5s ease",
+     1
+    ],
+    [
+     "color, background 0.2s, 0.2s ease, ease",
+     1
+    ]
+   ],
+   "mediaQueries": [],
+   "cssDurations": [],
+   "cssEasings": [],
+   "keyframes": 0,
+   "inaccessibleSheets": 34,
+   "breakpoints": [],
+   "rootVars": [],
+   "title": "Stripe Press — Ideas for progress",
+   "docWidth": 390
+  },
+  "1440": {
+   "type": {
+    "h1": [
+     {
+      "family": "\"Ivar Headline\"",
+      "weight": "600",
+      "size": "17.6px",
+      "lh": "17.6px",
+      "ls": "0.32px",
+      "color": "rgb(255, 255, 255)",
+      "tt": "none",
+      "sample": "Stripe Press",
+      "count": 1
+     }
+    ],
+    "h2": [
+     {
+      "family": "\"Ivar Headline\"",
+      "weight": "400",
+      "size": "16px",
+      "lh": "16px",
+      "ls": "0.32px",
+      "color": "rgb(219, 200, 149)",
+      "tt": "none",
+      "sample": "Built to Grow",
+      "count": 20
+     },
+     {
+      "family": "\"Ivar Headline\"",
+      "weight": "400",
+      "size": "21px",
+      "lh": "21px",
+      "ls": "0.32px",
+      "color": "rgb(255, 255, 255)",
+      "tt": "none",
+      "sample": "We Are As Gods",
+      "count": 2
+     },
+     {
+      "family": "\"Ivar Headline\"",
+      "weight": "600",
+      "size": "16px",
+      "lh": "20.8px",
+      "ls": "0.32px",
+      "color": "rgb(255, 255, 255)",
+      "tt": "none",
+      "sample": "Ideas for progress",
+      "count": 1
+     }
+    ],
+    "h3": [
+     {
+      "family": "\"Ivar Headline\"",
+      "weight": "400",
+      "size": "16px",
+      "lh": "16px",
+      "ls": "0.32px",
+      "color": "rgb(219, 200, 149)",
+      "tt": "none",
+      "sample": "Stephanie Friedman",
+      "count": 21
+     },
+     {
+      "family": "\"Ivar Text\"",
+      "weight": "400",
+      "size": "17px",
+      "lh": "17px",
+      "ls": "0.32px",
+      "color": "rgb(255, 255, 255)",
+      "tt": "none",
+      "sample": "A Stripe Press podcast about infrastructure",
+      "count": 1
+     }
+    ],
+    "p": [
+     {
+      "family": "\"Ivar Text\", Georgia",
+      "weight": "500",
+      "size": "14px",
+      "lh": "19.6px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "You can unsubscribe at any time. Read our Privacy ",
+      "count": 4
+     },
+     {
+      "family": "\"Ivar Text\", Georgia",
+      "weight": "500",
+      "size": "25px",
+      "lh": "37.5px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Stripe partners with millions of the world’s most ",
+      "count": 2
+     },
+     {
+      "family": "\"Ivar Text\", Georgia",
+      "weight": "500",
+      "size": "18px",
+      "lh": "27px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Sign up for our newsletter to receive updates from",
+      "count": 1
+     }
+    ],
+    "nav": [],
+    "button": [
+     {
+      "family": "\"Ivar Headline\"",
+      "weight": "600",
+      "size": "17px",
+      "lh": "normal",
+      "ls": "0.32px",
+      "color": "rgb(255, 255, 255)",
+      "tt": "none",
+      "sample": "We Are As Gods\n    A film about the many sides of ",
+      "count": 24
+     },
+     {
+      "family": "\"Ivar Headline\"",
+      "weight": "600",
+      "size": "16px",
+      "lh": "24px",
+      "ls": "0.32px",
+      "color": "rgb(219, 200, 149)",
+      "tt": "none",
+      "sample": "Built to Grow\n      \n    \n    Stephanie Friedman",
+      "count": 20
+     },
+     {
+      "family": "\"Ivar Headline\"",
+      "weight": "600",
+      "size": "15px",
+      "lh": "normal",
+      "ls": "0.32px",
+      "color": "rgb(255, 255, 255)",
+      "tt": "none",
+      "sample": "We Are As Gods",
+      "count": 2
+     }
+    ],
+    "small": [
+     {
+      "family": "\"Ivar Text\", Georgia",
+      "weight": "500",
+      "size": "14px",
+      "lh": "19.6px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "You can unsubscribe at any time. Read our Privacy ",
+      "count": 4
+     },
+     {
+      "family": "\"Ivar Text\", Georgia",
+      "weight": "500",
+      "size": "25px",
+      "lh": "37.5px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Stripe partners with millions of the world’s most ",
+      "count": 2
+     },
+     {
+      "family": "\"Ivar Text\", Georgia",
+      "weight": "500",
+      "size": "18px",
+      "lh": "27px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Sign up for our newsletter to receive updates from",
+      "count": 1
+     }
+    ]
+   },
+   "textColors": [
+    [
+     "rgb(0, 0, 0)",
+     946
+    ],
+    [
+     "rgb(255, 255, 255)",
+     172
+    ],
+    [
+     "rgb(34, 34, 34)",
+     81
+    ],
+    [
+     "rgb(69, 33, 33)",
+     70
+    ],
+    [
+     "rgb(249, 195, 80)",
+     65
+    ],
+    [
+     "rgb(24, 24, 94)",
+     56
+    ],
+    [
+     "rgb(239, 158, 64)",
+     51
+    ],
+    [
+     "rgb(208, 209, 212)",
+     44
+    ]
+   ],
+   "bgColors": [
+    [
+     "rgb(32, 24, 25)",
+     3613500
+    ],
+    [
+     "rgb(255, 255, 255)",
+     1613108
+    ],
+    [
+     "rgb(34, 34, 34)",
+     258191
+    ],
+    [
+     "rgb(41, 36, 50)",
+     251865
+    ],
+    [
+     "rgb(193, 182, 118)",
+     251865
+    ],
+    [
+     "rgb(110, 102, 91)",
+     251865
+    ],
+    [
+     "rgb(13, 18, 31)",
+     251865
+    ],
+    [
+     "rgb(226, 226, 226)",
+     251865
+    ]
+   ],
+   "bodyBg": "rgb(32, 24, 25)",
+   "htmlBg": "rgba(0, 0, 0, 0)",
+   "maxWidths": [
+    [
+     "380px",
+     56
+    ],
+    [
+     "1280px",
+     44
+    ],
+    [
+     "480px",
+     6
+    ],
+    [
+     "470px",
+     5
+    ],
+    [
+     "755px",
+     4
+    ],
+    [
+     "1440px",
+     2
+    ],
+    [
+     "400px",
+     2
+    ],
+    [
+     "1262px",
+     2
+    ]
+   ],
+   "firstParaWidth": 0,
+   "paraCharsPerLine": 0,
+   "sectionSpacing": [
+    [
+     "225px",
+     21
+    ],
+    [
+     "200px",
+     2
+    ],
+    [
+     "auto",
+     2
+    ],
+    [
+     "30px",
+     2
+    ],
+    [
+     "23.4px",
+     1
+    ],
+    [
+     "242.063px",
+     1
+    ],
+    [
+     "130px",
+     1
+    ],
+    [
+     "24.4px",
+     1
+    ]
+   ],
+   "radii": [
+    [
+     "btn:0px",
+     62
+    ],
+    [
+     "img:0px",
+     31
+    ],
+    [
+     "card/other:3px",
+     15
+    ],
+    [
+     "btn:50%",
+     3
+    ],
+    [
+     "card/other:0px",
+     2
+    ],
+    [
+     "btn:3px",
+     1
+    ]
+   ],
+   "interactiveTransitions": [
+    [
+     "background 0.1s ease",
+     72
+    ],
+    [
+     "opacity 0.2s ease",
+     23
+    ],
+    [
+     "transform 0.3s ease",
+     20
+    ],
+    [
+     "opacity 0.3s ease",
+     3
+    ],
+    [
+     "opacity 0.5s ease",
+     1
+    ],
+    [
+     "color, background 0.2s, 0.2s ease, ease",
+     1
+    ]
+   ],
+   "mediaQueries": [],
+   "cssDurations": [],
+   "cssEasings": [],
+   "keyframes": 0,
+   "inaccessibleSheets": 34,
+   "breakpoints": [],
+   "rootVars": [],
+   "title": "Stripe Press — Ideas for progress",
+   "docWidth": 1440
+  }
+ }
+}

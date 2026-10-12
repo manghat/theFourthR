@@ -1,0 +1,976 @@
+{
+ "url": "https://xqsuperschool.org/",
+ "widths": {
+  "390": {
+   "type": {
+    "h1": [
+     {
+      "family": "Roobert, sans-serif",
+      "weight": "600",
+      "size": "48px",
+      "lh": "52.8px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "High School is The Future of Everything™",
+      "count": 1
+     }
+    ],
+    "h2": [
+     {
+      "family": "Roobert, sans-serif",
+      "weight": "600",
+      "size": "32px",
+      "lh": "36.8px",
+      "ls": "normal",
+      "color": "rgb(51, 51, 51)",
+      "tt": "none",
+      "sample": "The world is changing.\n\t\t\t\t\n\t\t\t\t\tHigh schools \n\t\t\t",
+      "count": 2
+     },
+     {
+      "family": "Teodor, sans-serif",
+      "weight": "600",
+      "size": "25.6px",
+      "lh": "30.72px",
+      "ls": "normal",
+      "color": "rgb(21, 87, 87)",
+      "tt": "none",
+      "sample": "XQ has been working with communities to reimagine ",
+      "count": 2
+     },
+     {
+      "family": "Teodor, sans-serif",
+      "weight": "400",
+      "size": "28px",
+      "lh": "28px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Before Murder 101 became an Amazon series, it was ",
+      "count": 1
+     },
+     {
+      "family": "Roobert, sans-serif",
+      "weight": "500",
+      "size": "38px",
+      "lh": "38px",
+      "ls": "normal",
+      "color": "rgb(255, 255, 255)",
+      "tt": "none",
+      "sample": "Stay in touch!",
+      "count": 1
+     }
+    ],
+    "h3": [
+     {
+      "family": "Teodor, sans-serif",
+      "weight": "600",
+      "size": "25.6px",
+      "lh": "30.72px",
+      "ls": "normal",
+      "color": "rgb(21, 87, 87)",
+      "tt": "none",
+      "sample": "Too many young people are leaving high school unde",
+      "count": 2
+     }
+    ],
+    "p": [
+     {
+      "family": "Roobert, sans-serif",
+      "weight": "400",
+      "size": "20px",
+      "lh": "28px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Picture a high school classroom.",
+      "count": 14
+     },
+     {
+      "family": "-apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "weight": "400",
+      "size": "14px",
+      "lh": "24px",
+      "ls": "normal",
+      "color": "rgb(33, 33, 33)",
+      "tt": "none",
+      "sample": "By clicking \"Accept,\" you agree to the use of cook",
+      "count": 8
+     },
+     {
+      "family": "-apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "weight": "700",
+      "size": "18px",
+      "lh": "24px",
+      "ls": "normal",
+      "color": "rgb(33, 33, 33)",
+      "tt": "none",
+      "sample": "We value your privacy",
+      "count": 1
+     },
+     {
+      "family": "Roobert, sans-serif",
+      "weight": "400",
+      "size": "16px",
+      "lh": "26px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Elizabethton High School didn’t just crack open a ",
+      "count": 1
+     }
+    ],
+    "nav": [
+     {
+      "family": "Roobert, sans-serif",
+      "weight": "600",
+      "size": "18px",
+      "lh": "20px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "About",
+      "count": 5
+     },
+     {
+      "family": "Roboto, sans-serif",
+      "weight": "500",
+      "size": "16px",
+      "lh": "16px",
+      "ls": "normal",
+      "color": "rgb(255, 255, 255)",
+      "tt": "none",
+      "sample": "See how",
+      "count": 1
+     }
+    ],
+    "button": [
+     {
+      "family": "-apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "weight": "500",
+      "size": "14px",
+      "lh": "24px",
+      "ls": "normal",
+      "color": "rgb(71, 159, 85)",
+      "tt": "none",
+      "sample": "Customize",
+      "count": 6
+     },
+     {
+      "family": "-apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "weight": "700",
+      "size": "16px",
+      "lh": "24px",
+      "ls": "normal",
+      "color": "rgb(33, 33, 33)",
+      "tt": "none",
+      "sample": "Necessary",
+      "count": 5
+     },
+     {
+      "family": "Roobert, sans-serif",
+      "weight": "700",
+      "size": "16px",
+      "lh": "16px",
+      "ls": "normal",
+      "color": "rgb(21, 87, 87)",
+      "tt": "none",
+      "sample": "Privacy Policy",
+      "count": 4
+     },
+     {
+      "family": "Roobert, sans-serif",
+      "weight": "500",
+      "size": "16px",
+      "lh": "16px",
+      "ls": "normal",
+      "color": "rgb(255, 255, 255)",
+      "tt": "none",
+      "sample": "Watch Now",
+      "count": 2
+     }
+    ],
+    "small": [
+     {
+      "family": "Roobert, sans-serif",
+      "weight": "500",
+      "size": "18px",
+      "lh": "27px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Follow us to #RethinkHighSchool",
+      "count": 1
+     }
+    ]
+   },
+   "textColors": [
+    [
+     "rgb(0, 0, 0)",
+     2498
+    ],
+    [
+     "rgb(33, 33, 33)",
+     1459
+    ],
+    [
+     "rgb(21, 87, 87)",
+     416
+    ],
+    [
+     "rgb(255, 255, 255)",
+     119
+    ],
+    [
+     "rgb(71, 159, 85)",
+     29
+    ],
+    [
+     "rgb(24, 99, 220)",
+     28
+    ],
+    [
+     "rgb(0, 128, 0)",
+     13
+    ],
+    [
+     "rgb(41, 60, 91)",
+     11
+    ]
+   ],
+   "bgColors": [
+    [
+     "rgb(255, 255, 255)",
+     1757577
+    ],
+    [
+     "rgb(228, 255, 239)",
+     822218
+    ],
+    [
+     "rgb(0, 0, 0)",
+     374368
+    ],
+    [
+     "rgb(247, 243, 237)",
+     350104
+    ],
+    [
+     "rgb(21, 87, 87)",
+     332926
+    ],
+    [
+     "rgba(0, 0, 0, 0.7)",
+     332451
+    ],
+    [
+     "rgba(0, 0, 0, 0.8)",
+     329160
+    ],
+    [
+     "rgb(71, 159, 85)",
+     32120
+    ]
+   ],
+   "bodyBg": "rgb(255, 255, 255)",
+   "htmlBg": "rgba(0, 0, 0, 0)",
+   "maxWidths": [
+    [
+     "767px",
+     1
+    ]
+   ],
+   "firstParaWidth": 388,
+   "paraCharsPerLine": 43,
+   "sectionSpacing": [],
+   "radii": [
+    [
+     "btn:3px",
+     16
+    ],
+    [
+     "btn:30px",
+     7
+    ],
+    [
+     "btn:2px",
+     6
+    ],
+    [
+     "img:0px",
+     5
+    ],
+    [
+     "card/other:50px",
+     1
+    ],
+    [
+     "card/other:3px",
+     1
+    ],
+    [
+     "img:30px",
+     1
+    ]
+   ],
+   "interactiveTransitions": [
+    [
+     "all 0.3s ease",
+     34
+    ],
+    [
+     "all 0.4s ease",
+     10
+    ]
+   ],
+   "mediaQueries": [
+    "(max-width: 640px)",
+    "(max-width: 480px)",
+    "(max-width: 767px)",
+    "(max-width: 991px)",
+    "(max-width: 575px)",
+    "(min-width: 768px)",
+    "(min-width: 576px)",
+    "(min-width: 992px)",
+    "(min-width: 1200px)",
+    "(max-width: 576px)",
+    "(min-width: 576px) and (max-width: 767px)",
+    "(max-width: 992px)",
+    "(max-width: 1024px)",
+    "(min-width:-1)",
+    "(max-width:-1)",
+    "(max-width: 479px)",
+    "(min-width: 768px) and (max-width: 1024px)",
+    "(min-width: 1025px) and (max-width:-1)",
+    "(min-width:-1) and (max-width:-1)",
+    "(min-width:-1) and (max-width: 1024px)",
+    "(min-width: 768px) and (max-width:-1)",
+    "(min-width: 1025px)",
+    "screen and (max-width: 1024px)",
+    "screen and (max-width: 767px)",
+    "(min-width: 1025px) and (max-width: 99999px)",
+    "(max-width: 1024px) and (min-width: 768px)",
+    "screen and (max-width: 768px)",
+    "screen and (min-width: 1024px)",
+    "(min-width: 640px)",
+    "(min-width: 782px)",
+    "(min-width: 1024px)",
+    "(min-width: 1280px)",
+    "(max-width: 440px)",
+    "(max-width: 352px)",
+    "(min-width: 576px) and (max-height: 660px)",
+    "(max-width: 845px)",
+    "(max-width: 425px)",
+    "(max-width: 768px)"
+   ],
+   "cssDurations": [
+    [
+     "0.3s",
+     39
+    ],
+    [
+     "0s",
+     30
+    ],
+    [
+     ".3s",
+     11
+    ],
+    [
+     "0.4s",
+     11
+    ],
+    [
+     "0.1s",
+     10
+    ],
+    [
+     "0.2s",
+     9
+    ],
+    [
+     "0.6s",
+     8
+    ],
+    [
+     "1s",
+     6
+    ],
+    [
+     "2s",
+     5
+    ],
+    [
+     "0.5s",
+     3
+    ]
+   ],
+   "cssEasings": [
+    [
+     "ease",
+     20
+    ],
+    [
+     "linear",
+     8
+    ],
+    [
+     "ease-in-out",
+     4
+    ],
+    [
+     "ease-in",
+     2
+    ],
+    [
+     "cubic-bezier(0.58, 0.3, 0.005, 1)",
+     1
+    ],
+    [
+     "ease-out",
+     1
+    ]
+   ],
+   "keyframes": 34,
+   "inaccessibleSheets": 0,
+   "breakpoints": [
+    "352px",
+    "425px",
+    "440px",
+    "479px",
+    "480px",
+    "575px",
+    "576px",
+    "640px",
+    "660px",
+    "767px",
+    "768px",
+    "782px",
+    "845px",
+    "991px",
+    "992px",
+    "1024px",
+    "1025px",
+    "1200px",
+    "1280px",
+    "99999px"
+   ],
+   "rootVars": [
+    "--wp--preset--color--black: #000000",
+    "--wp--preset--color--cyan-bluish-gray: #abb8c3",
+    "--wp--preset--color--white: #ffffff",
+    "--wp--preset--color--pale-pink: #f78da7",
+    "--wp--preset--color--vivid-red: #cf2e2e",
+    "--wp--preset--color--luminous-vivid-orange: #ff6900",
+    "--wp--preset--color--luminous-vivid-amber: #fcb900",
+    "--wp--preset--color--light-green-cyan: #7bdcb5",
+    "--wp--preset--color--vivid-green-cyan: #00d084",
+    "--wp--preset--color--pale-cyan-blue: #8ed1fc",
+    "--wp--preset--color--vivid-cyan-blue: #0693e3",
+    "--wp--preset--color--vivid-purple: #9b51e0",
+    "--wp--preset--font-size--small: 13px",
+    "--wp--preset--font-size--medium: 20px",
+    "--wp--preset--font-size--large: 36px",
+    "--wp--preset--font-size--x-large: 42px",
+    "--wp--style--global--content-size: 800px",
+    "--wp--style--global--wide-size: 1200px"
+   ],
+   "title": "XQ Institute | Rethink and Transform High School Education",
+   "docWidth": 390
+  },
+  "1440": {
+   "type": {
+    "h1": [
+     {
+      "family": "\"Teodor XQ Light\", sans-serif",
+      "weight": "400",
+      "size": "150px",
+      "lh": "150px",
+      "ls": "normal",
+      "color": "rgb(255, 255, 255)",
+      "tt": "none",
+      "sample": "High School is The Future of Everything™",
+      "count": 1
+     }
+    ],
+    "h2": [
+     {
+      "family": "Roobert, sans-serif",
+      "weight": "600",
+      "size": "58px",
+      "lh": "69.6px",
+      "ls": "normal",
+      "color": "rgb(51, 51, 51)",
+      "tt": "none",
+      "sample": "The world is changing.\n\t\t\t\t\n\t\t\t\t\tHigh schools \n\t\t\t",
+      "count": 2
+     },
+     {
+      "family": "Teodor, sans-serif",
+      "weight": "600",
+      "size": "38px",
+      "lh": "45.6px",
+      "ls": "normal",
+      "color": "rgb(21, 87, 87)",
+      "tt": "none",
+      "sample": "XQ has been working with communities to reimagine ",
+      "count": 2
+     },
+     {
+      "family": "Teodor, sans-serif",
+      "weight": "400",
+      "size": "52px",
+      "lh": "52px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Before Murder 101 became an Amazon series, it was ",
+      "count": 1
+     },
+     {
+      "family": "Roobert, sans-serif",
+      "weight": "500",
+      "size": "38px",
+      "lh": "38px",
+      "ls": "normal",
+      "color": "rgb(255, 255, 255)",
+      "tt": "none",
+      "sample": "Stay in touch!",
+      "count": 1
+     }
+    ],
+    "h3": [
+     {
+      "family": "Teodor, sans-serif",
+      "weight": "600",
+      "size": "38px",
+      "lh": "45.6px",
+      "ls": "normal",
+      "color": "rgb(21, 87, 87)",
+      "tt": "none",
+      "sample": "Too many young people are leaving high school unde",
+      "count": 2
+     }
+    ],
+    "p": [
+     {
+      "family": "Roobert, sans-serif",
+      "weight": "400",
+      "size": "20px",
+      "lh": "28px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Picture a high school classroom.",
+      "count": 14
+     },
+     {
+      "family": "-apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "weight": "400",
+      "size": "14px",
+      "lh": "24px",
+      "ls": "normal",
+      "color": "rgb(33, 33, 33)",
+      "tt": "none",
+      "sample": "By clicking \"Accept,\" you agree to the use of cook",
+      "count": 8
+     },
+     {
+      "family": "-apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "weight": "700",
+      "size": "18px",
+      "lh": "24px",
+      "ls": "normal",
+      "color": "rgb(33, 33, 33)",
+      "tt": "none",
+      "sample": "We value your privacy",
+      "count": 1
+     },
+     {
+      "family": "Roobert, sans-serif",
+      "weight": "400",
+      "size": "21px",
+      "lh": "26px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Elizabethton High School didn’t just crack open a ",
+      "count": 1
+     }
+    ],
+    "nav": [
+     {
+      "family": "Roobert, sans-serif",
+      "weight": "600",
+      "size": "16px",
+      "lh": "20px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "About",
+      "count": 5
+     },
+     {
+      "family": "Roobert, sans-serif",
+      "weight": "700",
+      "size": "16px",
+      "lh": "20px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "About",
+      "count": 5
+     },
+     {
+      "family": "Roboto, sans-serif",
+      "weight": "500",
+      "size": "16px",
+      "lh": "16px",
+      "ls": "normal",
+      "color": "rgb(255, 255, 255)",
+      "tt": "none",
+      "sample": "See how",
+      "count": 1
+     }
+    ],
+    "button": [
+     {
+      "family": "-apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "weight": "500",
+      "size": "14px",
+      "lh": "24px",
+      "ls": "normal",
+      "color": "rgb(71, 159, 85)",
+      "tt": "none",
+      "sample": "Customize",
+      "count": 6
+     },
+     {
+      "family": "-apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "weight": "700",
+      "size": "16px",
+      "lh": "24px",
+      "ls": "normal",
+      "color": "rgb(33, 33, 33)",
+      "tt": "none",
+      "sample": "Necessary",
+      "count": 5
+     },
+     {
+      "family": "Roobert, sans-serif",
+      "weight": "600",
+      "size": "16px",
+      "lh": "16px",
+      "ls": "normal",
+      "color": "rgb(21, 87, 87)",
+      "tt": "none",
+      "sample": "Privacy Policy",
+      "count": 4
+     },
+     {
+      "family": "Roobert, sans-serif",
+      "weight": "500",
+      "size": "16px",
+      "lh": "16px",
+      "ls": "normal",
+      "color": "rgb(255, 255, 255)",
+      "tt": "none",
+      "sample": "Watch now",
+      "count": 2
+     }
+    ],
+    "small": [
+     {
+      "family": "Roobert, sans-serif",
+      "weight": "500",
+      "size": "18px",
+      "lh": "27px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Follow us to #RethinkHighSchool",
+      "count": 1
+     }
+    ]
+   },
+   "textColors": [
+    [
+     "rgb(0, 0, 0)",
+     2520
+    ],
+    [
+     "rgb(33, 33, 33)",
+     1459
+    ],
+    [
+     "rgb(21, 87, 87)",
+     416
+    ],
+    [
+     "rgb(255, 255, 255)",
+     165
+    ],
+    [
+     "rgb(71, 159, 85)",
+     29
+    ],
+    [
+     "rgb(24, 99, 220)",
+     28
+    ],
+    [
+     "rgb(0, 128, 0)",
+     13
+    ],
+    [
+     "rgb(41, 60, 91)",
+     11
+    ]
+   ],
+   "bgColors": [
+    [
+     "rgb(255, 255, 255)",
+     4104228
+    ],
+    [
+     "rgb(228, 255, 239)",
+     2407950
+    ],
+    [
+     "rgb(0, 0, 0)",
+     1842084
+    ],
+    [
+     "rgba(0, 0, 0, 0.7)",
+     1308960
+    ],
+    [
+     "rgba(0, 0, 0, 0.8)",
+     1296000
+    ],
+    [
+     "rgb(247, 243, 237)",
+     726998
+    ],
+    [
+     "rgb(21, 87, 87)",
+     725502
+    ],
+    [
+     "rgb(237, 237, 237)",
+     30420
+    ]
+   ],
+   "bodyBg": "rgb(255, 255, 255)",
+   "htmlBg": "rgba(0, 0, 0, 0)",
+   "maxWidths": [
+    [
+     "1440px",
+     5
+    ],
+    [
+     "1140px",
+     1
+    ]
+   ],
+   "firstParaWidth": 386,
+   "paraCharsPerLine": 43,
+   "sectionSpacing": [],
+   "radii": [
+    [
+     "btn:3px",
+     16
+    ],
+    [
+     "btn:30px",
+     7
+    ],
+    [
+     "btn:2px",
+     6
+    ],
+    [
+     "img:0px",
+     5
+    ],
+    [
+     "card/other:50px",
+     1
+    ],
+    [
+     "card/other:3px",
+     1
+    ],
+    [
+     "img:30px",
+     1
+    ]
+   ],
+   "interactiveTransitions": [
+    [
+     "all 0.3s ease",
+     34
+    ],
+    [
+     "all 0.4s ease",
+     10
+    ]
+   ],
+   "mediaQueries": [
+    "(max-width: 640px)",
+    "(max-width: 480px)",
+    "(max-width: 767px)",
+    "(max-width: 991px)",
+    "(max-width: 575px)",
+    "(min-width: 768px)",
+    "(min-width: 576px)",
+    "(min-width: 992px)",
+    "(min-width: 1200px)",
+    "(max-width: 576px)",
+    "(min-width: 576px) and (max-width: 767px)",
+    "(max-width: 992px)",
+    "(max-width: 1024px)",
+    "(min-width:-1)",
+    "(max-width:-1)",
+    "(max-width: 479px)",
+    "(min-width: 768px) and (max-width: 1024px)",
+    "(min-width: 1025px) and (max-width:-1)",
+    "(min-width:-1) and (max-width:-1)",
+    "(min-width:-1) and (max-width: 1024px)",
+    "(min-width: 768px) and (max-width:-1)",
+    "(min-width: 1025px)",
+    "screen and (max-width: 1024px)",
+    "screen and (max-width: 767px)",
+    "(min-width: 1025px) and (max-width: 99999px)",
+    "(max-width: 1024px) and (min-width: 768px)",
+    "screen and (max-width: 768px)",
+    "screen and (min-width: 1024px)",
+    "(min-width: 640px)",
+    "(min-width: 782px)",
+    "(min-width: 1024px)",
+    "(min-width: 1280px)",
+    "(max-width: 440px)",
+    "(max-width: 352px)",
+    "(min-width: 576px) and (max-height: 660px)",
+    "(max-width: 845px)",
+    "(max-width: 425px)",
+    "(max-width: 768px)"
+   ],
+   "cssDurations": [
+    [
+     "0.3s",
+     39
+    ],
+    [
+     "0s",
+     30
+    ],
+    [
+     ".3s",
+     11
+    ],
+    [
+     "0.4s",
+     11
+    ],
+    [
+     "0.1s",
+     10
+    ],
+    [
+     "0.2s",
+     9
+    ],
+    [
+     "0.6s",
+     8
+    ],
+    [
+     "1s",
+     6
+    ],
+    [
+     "2s",
+     5
+    ],
+    [
+     "0.5s",
+     3
+    ]
+   ],
+   "cssEasings": [
+    [
+     "ease",
+     20
+    ],
+    [
+     "linear",
+     8
+    ],
+    [
+     "ease-in-out",
+     4
+    ],
+    [
+     "ease-in",
+     2
+    ],
+    [
+     "cubic-bezier(0.58, 0.3, 0.005, 1)",
+     1
+    ],
+    [
+     "ease-out",
+     1
+    ]
+   ],
+   "keyframes": 34,
+   "inaccessibleSheets": 0,
+   "breakpoints": [
+    "352px",
+    "425px",
+    "440px",
+    "479px",
+    "480px",
+    "575px",
+    "576px",
+    "640px",
+    "660px",
+    "767px",
+    "768px",
+    "782px",
+    "845px",
+    "991px",
+    "992px",
+    "1024px",
+    "1025px",
+    "1200px",
+    "1280px",
+    "99999px"
+   ],
+   "rootVars": [
+    "--wp--preset--color--black: #000000",
+    "--wp--preset--color--cyan-bluish-gray: #abb8c3",
+    "--wp--preset--color--white: #ffffff",
+    "--wp--preset--color--pale-pink: #f78da7",
+    "--wp--preset--color--vivid-red: #cf2e2e",
+    "--wp--preset--color--luminous-vivid-orange: #ff6900",
+    "--wp--preset--color--luminous-vivid-amber: #fcb900",
+    "--wp--preset--color--light-green-cyan: #7bdcb5",
+    "--wp--preset--color--vivid-green-cyan: #00d084",
+    "--wp--preset--color--pale-cyan-blue: #8ed1fc",
+    "--wp--preset--color--vivid-cyan-blue: #0693e3",
+    "--wp--preset--color--vivid-purple: #9b51e0",
+    "--wp--preset--font-size--small: 13px",
+    "--wp--preset--font-size--medium: 20px",
+    "--wp--preset--font-size--large: 36px",
+    "--wp--preset--font-size--x-large: 42px",
+    "--wp--style--global--content-size: 800px",
+    "--wp--style--global--wide-size: 1200px"
+   ],
+   "title": "XQ Institute | Rethink and Transform High School Education",
+   "docWidth": 1440
+  }
+ }
+}

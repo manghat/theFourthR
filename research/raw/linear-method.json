@@ -1,0 +1,545 @@
+{
+ "url": "https://linear.app/method",
+ "widths": {
+  "390": {
+   "type": {
+    "h1": [
+     {
+      "family": "\"Tiempos Headline\", ui-serif, Georgia, Cambria, \"Times New Roman\", Times, serif",
+      "weight": "400",
+      "size": "48px",
+      "lh": "48px",
+      "ls": "normal",
+      "color": "rgb(247, 248, 248)",
+      "tt": "none",
+      "sample": "Practices for building",
+      "count": 1
+     }
+    ],
+    "h2": [],
+    "h3": [
+     {
+      "family": "\"Inter Variable\", \"SF Pro Display\", -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+      "weight": "510",
+      "size": "13px",
+      "lh": "19.5px",
+      "ls": "-0.13px",
+      "color": "rgb(247, 248, 248)",
+      "tt": "none",
+      "sample": "Product",
+      "count": 6
+     }
+    ],
+    "p": [
+     {
+      "family": "\"Inter Variable\", \"SF Pro Display\", -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+      "weight": "400",
+      "size": "17px",
+      "lh": "27.2px",
+      "ls": "normal",
+      "color": "rgb(138, 143, 152)",
+      "tt": "none",
+      "sample": "There is a lost art of building true quality softw",
+      "count": 1
+     }
+    ],
+    "nav": [
+     {
+      "family": "\"Inter Variable\", \"SF Pro Display\", -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+      "weight": "400",
+      "size": "13px",
+      "lh": "19.5px",
+      "ls": "normal",
+      "color": "rgb(138, 143, 152)",
+      "tt": "none",
+      "sample": "Log in",
+      "count": 1
+     },
+     {
+      "family": "\"Inter Variable\", \"SF Pro Display\", -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+      "weight": "510",
+      "size": "13px",
+      "lh": "32px",
+      "ls": "normal",
+      "color": "rgb(8, 9, 10)",
+      "tt": "none",
+      "sample": "Sign up",
+      "count": 1
+     }
+    ],
+    "button": [],
+    "small": []
+   },
+   "textColors": [
+    [
+     "rgb(138, 143, 152)",
+     728
+    ],
+    [
+     "rgb(247, 248, 248)",
+     94
+    ],
+    [
+     "rgb(255, 255, 255)",
+     17
+    ],
+    [
+     "rgb(8, 9, 10)",
+     7
+    ]
+   ],
+   "bgColors": [
+    [
+     "rgb(8, 9, 10)",
+     1373288
+    ],
+    [
+     "rgb(94, 106, 210)",
+     12480
+    ],
+    [
+     "rgb(229, 229, 230)",
+     2334
+    ]
+   ],
+   "bodyBg": "rgb(8, 9, 10)",
+   "htmlBg": "rgb(8, 9, 10)",
+   "maxWidths": [
+    [
+     "1376px",
+     2
+    ],
+    [
+     "620px",
+     1
+    ],
+    [
+     "736px",
+     1
+    ],
+    [
+     "410px",
+     1
+    ]
+   ],
+   "firstParaWidth": 342,
+   "paraCharsPerLine": 40,
+   "sectionSpacing": [
+    [
+     "64px",
+     2
+    ]
+   ],
+   "radii": [
+    [
+     "btn:9999px",
+     2
+    ],
+    [
+     "card/other:9999px",
+     1
+    ],
+    [
+     "btn:0px",
+     1
+    ]
+   ],
+   "interactiveTransitions": [
+    [
+     "color 0.1s ease",
+     49
+    ],
+    [
+     "color, background 0.1s cubic-bezier(0.25, 0.46, 0.45, 0.94)",
+     8
+    ],
+    [
+     "border, background-color, color, box-sha 0.16s cubic-bezier(0.25, 0.46, 0.45, 0.94)",
+     2
+    ]
+   ],
+   "mediaQueries": [
+    "(max-width: 600px)",
+    "(max-width: 640px)",
+    "(max-width: 1280px)",
+    "(max-width: 1024px)",
+    "(max-width: 1439px)",
+    "(max-width: 768px)",
+    "(min-width: 1281px) and (max-width: 1440px)",
+    "(max-width: 1140px)",
+    "(max-width: 928px)"
+   ],
+   "cssDurations": [
+    [
+     ".16s",
+     40
+    ],
+    [
+     "0.2s",
+     14
+    ],
+    [
+     "0s",
+     14
+    ],
+    [
+     "0.4s",
+     8
+    ],
+    [
+     "0.12s",
+     8
+    ],
+    [
+     "0.18s",
+     6
+    ],
+    [
+     "0.16s",
+     4
+    ],
+    [
+     "0.5s",
+     3
+    ],
+    [
+     ".12s",
+     3
+    ],
+    [
+     ".2s",
+     3
+    ]
+   ],
+   "cssEasings": [
+    [
+     "ease-out",
+     64
+    ],
+    [
+     "ease",
+     11
+    ],
+    [
+     "linear",
+     6
+    ],
+    [
+     "cubic-bezier(0.32, 0.72, 0, 1)",
+     2
+    ],
+    [
+     "ease-in-out",
+     2
+    ],
+    [
+     "ease-in",
+     1
+    ],
+    [
+     "cubic-bezier(0.66, 0, 0, 1)",
+     1
+    ]
+   ],
+   "keyframes": 38,
+   "inaccessibleSheets": 33,
+   "breakpoints": [
+    "600px",
+    "640px",
+    "768px",
+    "928px",
+    "1024px",
+    "1140px",
+    "1280px",
+    "1281px",
+    "1439px",
+    "1440px"
+   ],
+   "rootVars": [],
+   "title": "Linear Method – Practices for building",
+   "docWidth": 390
+  },
+  "1440": {
+   "type": {
+    "h1": [
+     {
+      "family": "\"Tiempos Headline\", ui-serif, Georgia, Cambria, \"Times New Roman\", Times, serif",
+      "weight": "400",
+      "size": "128px",
+      "lh": "128px",
+      "ls": "normal",
+      "color": "rgb(247, 248, 248)",
+      "tt": "none",
+      "sample": "Practices for building",
+      "count": 1
+     }
+    ],
+    "h2": [],
+    "h3": [
+     {
+      "family": "\"Inter Variable\", \"SF Pro Display\", -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+      "weight": "510",
+      "size": "13px",
+      "lh": "19.5px",
+      "ls": "-0.13px",
+      "color": "rgb(247, 248, 248)",
+      "tt": "none",
+      "sample": "Product",
+      "count": 5
+     }
+    ],
+    "p": [
+     {
+      "family": "\"Inter Variable\", \"SF Pro Display\", -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+      "weight": "400",
+      "size": "17px",
+      "lh": "27.2px",
+      "ls": "normal",
+      "color": "rgb(138, 143, 152)",
+      "tt": "none",
+      "sample": "There is a lost art of building true quality softw",
+      "count": 1
+     }
+    ],
+    "nav": [
+     {
+      "family": "\"Inter Variable\", \"SF Pro Display\", -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+      "weight": "400",
+      "size": "13px",
+      "lh": "19.5px",
+      "ls": "normal",
+      "color": "rgb(138, 143, 152)",
+      "tt": "none",
+      "sample": "Customers",
+      "count": 5
+     },
+     {
+      "family": "\"Inter Variable\", \"SF Pro Display\", -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+      "weight": "510",
+      "size": "13px",
+      "lh": "32px",
+      "ls": "normal",
+      "color": "rgb(8, 9, 10)",
+      "tt": "none",
+      "sample": "Sign up",
+      "count": 1
+     }
+    ],
+    "button": [
+     {
+      "family": "\"Inter Variable\", \"SF Pro Display\", -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+      "weight": "400",
+      "size": "13px",
+      "lh": "19.5px",
+      "ls": "normal",
+      "color": "rgb(138, 143, 152)",
+      "tt": "none",
+      "sample": "Product",
+      "count": 2
+     }
+    ],
+    "small": []
+   },
+   "textColors": [
+    [
+     "rgb(138, 143, 152)",
+     761
+    ],
+    [
+     "rgb(247, 248, 248)",
+     89
+    ],
+    [
+     "rgb(98, 102, 109)",
+     18
+    ],
+    [
+     "rgb(255, 255, 255)",
+     17
+    ],
+    [
+     "rgb(8, 9, 10)",
+     7
+    ]
+   ],
+   "bgColors": [
+    [
+     "rgb(8, 9, 10)",
+     4600890
+    ],
+    [
+     "rgb(94, 106, 210)",
+     46080
+    ],
+    [
+     "rgb(229, 229, 230)",
+     2334
+    ],
+    [
+     "rgb(35, 37, 42)",
+     16
+    ]
+   ],
+   "bodyBg": "rgb(8, 9, 10)",
+   "htmlBg": "rgb(8, 9, 10)",
+   "maxWidths": [
+    [
+     "1436px",
+     2
+    ],
+    [
+     "620px",
+     1
+    ],
+    [
+     "736px",
+     1
+    ],
+    [
+     "410px",
+     1
+    ]
+   ],
+   "firstParaWidth": 410,
+   "paraCharsPerLine": 48,
+   "sectionSpacing": [
+    [
+     "64px",
+     2
+    ]
+   ],
+   "radii": [
+    [
+     "btn:9999px",
+     2
+    ],
+    [
+     "card/other:9999px",
+     1
+    ],
+    [
+     "btn:0px",
+     1
+    ]
+   ],
+   "interactiveTransitions": [
+    [
+     "color 0.1s ease",
+     49
+    ],
+    [
+     "color, background 0.1s cubic-bezier(0.25, 0.46, 0.45, 0.94)",
+     8
+    ],
+    [
+     "border, background-color, color, box-sha 0.16s cubic-bezier(0.25, 0.46, 0.45, 0.94)",
+     2
+    ]
+   ],
+   "mediaQueries": [
+    "(max-width: 600px)",
+    "(max-width: 640px)",
+    "(max-width: 1024px)",
+    "(max-width: 768px)",
+    "(max-width: 1280px)",
+    "(max-width: 1439px)",
+    "(min-width: 1281px) and (max-width: 1440px)",
+    "(max-width: 1140px)",
+    "(max-width: 928px)"
+   ],
+   "cssDurations": [
+    [
+     ".16s",
+     38
+    ],
+    [
+     "0s",
+     15
+    ],
+    [
+     "0.4s",
+     9
+    ],
+    [
+     "0.2s",
+     9
+    ],
+    [
+     ".12s",
+     6
+    ],
+    [
+     ".2s",
+     5
+    ],
+    [
+     "0.18s",
+     4
+    ],
+    [
+     "0.5s",
+     3
+    ],
+    [
+     "2s",
+     3
+    ],
+    [
+     "0.1s",
+     2
+    ]
+   ],
+   "cssEasings": [
+    [
+     "ease-out",
+     65
+    ],
+    [
+     "ease",
+     13
+    ],
+    [
+     "linear",
+     6
+    ],
+    [
+     "cubic-bezier(0.32, 0.72, 0, 1)",
+     2
+    ],
+    [
+     "cubic-bezier(0.16, 1, 0.3, 1)",
+     1
+    ],
+    [
+     "ease-in-out",
+     1
+    ],
+    [
+     "ease-in",
+     1
+    ],
+    [
+     "cubic-bezier(0.66, 0, 0, 1)",
+     1
+    ]
+   ],
+   "keyframes": 37,
+   "inaccessibleSheets": 33,
+   "breakpoints": [
+    "600px",
+    "640px",
+    "768px",
+    "928px",
+    "1024px",
+    "1140px",
+    "1280px",
+    "1281px",
+    "1439px",
+    "1440px"
+   ],
+   "rootVars": [],
+   "title": "Linear Method – Practices for building",
+   "docWidth": 1440
+  }
+ }
+}

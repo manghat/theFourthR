@@ -1,12 +1,11 @@
-import { desc, eq, sql } from "drizzle-orm";
+import { and, desc, eq, sql } from "drizzle-orm";
 
-import { PIECES } from "@/content/join";
-import type { PieceId } from "@/content/problems";
-import { getDb } from "./index";
-import { signups } from "./schema";
+import { PROBLEMS } from "@/content/problems";
 import { firstNameOf } from "@/lib/phrases";
 import type { RosterEntry } from "@/lib/types";
-import type { JoinPayload } from "@/lib/validate";
+import type { SignPayload, TakePayload } from "@/lib/validate";
+import { getDb } from "./index";
+import { signups, takes } from "./schema";
 
 export type { RosterEntry };
 
@@ -16,86 +15,135 @@ export type RequestMeta = {
 };
 
 /**
- * Upsert on email. Signing twice updates your answer rather than erroring —
- * the record should reflect what a person currently says they'd bring.
+ * Step 1. Insert-only: a second signature with the same email does NOT
+ * overwrite the first. Otherwise anyone who knows an address could rename a
+ * stranger's signature or flip them onto the public list.
  */
-export async function saveSignup(payload: JoinPayload, meta: RequestMeta) {
+export async function createSignup(
+  payload: SignPayload,
+  meta: RequestMeta,
+): Promise<{ id: string; created: boolean }> {
   const db = getDb();
   if (!db) throw new Error("DATABASE_URL is not configured");
 
-  const row = {
-    name: payload.name,
-    email: payload.email,
-    pieces: payload.pieces,
-    subPieces: payload.subPieces,
-    elseText: payload.elseText,
-    bringText: payload.bringText,
-    workLinks: payload.workLinks,
-    location: payload.location,
-    fundInterest: payload.fundInterest,
-    publicOptIn: payload.publicOptIn,
-    consent: payload.consent,
-    referrer: meta.referrer,
-    utm: meta.utm,
-  };
-
-  const [saved] = await db
+  const inserted = await db
     .insert(signups)
-    .values(row)
-    .onConflictDoUpdate({
-      target: signups.email,
-      set: { ...row, createdAt: sql`now()` },
+    .values({
+      name: payload.name,
+      email: payload.email,
+      location: payload.location,
+      publicOptIn: payload.publicOptIn,
+      consent: payload.consent,
+      referrer: meta.referrer,
+      utm: meta.utm,
     })
+    .onConflictDoNothing({ target: signups.email })
     .returning({ id: signups.id });
 
-  return saved;
+  if (inserted[0]) return { id: inserted[0].id, created: true };
+
+  const [existing] = await db
+    .select({ id: signups.id })
+    .from(signups)
+    .where(eq(signups.email, payload.email))
+    .limit(1);
+  return { id: existing!.id, created: false };
+}
+
+/**
+ * Taking a problem. Append-only. When `signupId` is given the caller has
+ * already verified the sign token for it; the email is then taken from the
+ * signature, never from the request.
+ */
+export async function createTake(
+  payload: TakePayload,
+  signupId: string | null,
+  meta: RequestMeta,
+): Promise<boolean> {
+  const db = getDb();
+  if (!db) throw new Error("DATABASE_URL is not configured");
+
+  let email = payload.email;
+  if (signupId) {
+    const [row] = await db
+      .select({ email: signups.email })
+      .from(signups)
+      .where(eq(signups.id, signupId))
+      .limit(1);
+    if (!row) return false;
+    email = row.email;
+  }
+  if (!email) return false;
+
+  await db.insert(takes).values({
+    signupId,
+    email,
+    handle: payload.handle,
+    problems: payload.problems,
+    account: payload.account,
+    link: payload.link,
+    hours: payload.hours,
+    handWritten: payload.handWritten,
+    // Only meaningful for a linked, public signature; stored as asked.
+    showOnList: signupId ? payload.showOnList : false,
+    // Signing already gave permission to write; standalone asks for it.
+    consent: signupId ? true : payload.consent === true,
+    referrer: meta.referrer,
+    utm: meta.utm,
+  });
+  return true;
 }
 
 /** Withdraw email consent. Reached from the unsubscribe link. */
 export async function withdrawConsent(email: string): Promise<boolean> {
   const db = getDb();
   if (!db) return false;
+  const address = email.trim().toLowerCase();
   const rows = await db
     .update(signups)
     .set({ consent: false })
-    .where(eq(signups.email, email.trim().toLowerCase()))
+    .where(eq(signups.email, address))
     .returning({ id: signups.id });
-  return rows.length > 0;
+  const taken = await db
+    .update(takes)
+    .set({ consent: false })
+    .where(eq(takes.email, address))
+    .returning({ id: takes.id });
+  return rows.length + taken.length > 0;
 }
 
 /* -------------------------------------------------------------------------- */
 /* The public roster                                                          */
 /* -------------------------------------------------------------------------- */
 
-const PIECE_LABEL = new Map(PIECES.map((p) => [p.id, p.label]));
+const PROBLEM_NAME = new Map<string, string>(PROBLEMS.map((p) => [p.id, p.name]));
 
-/** COPY.md §4: "first name, piece, and city only. Never your email." */
 function cityOf(location: string | null): string | null {
-  if (!location) return null;
-  const city = location.split("/")[0]?.trim();
-  return city && city.length > 0 ? city : null;
-}
-
-function primaryPiece(pieces: string[]): string {
-  for (const piece of PIECES) {
-    if (pieces.includes(piece.id)) return PIECE_LABEL.get(piece.id as PieceId)!;
-  }
-  return "";
+  const city = location?.split(/[,/]/)[0]?.trim();
+  return city ? city : null;
 }
 
 /**
- * Only opted-in signers, and only the three fields they agreed to show.
+ * Only opted-in signers, and only what they agreed to show: first name, city,
+ * and — if they also ticked "show what I'm working on" — the name of the
+ * problem they most recently took. Nothing else from `takes` ever leaves.
  * Nothing is fabricated: if three people have signed, this returns three.
  */
-export async function listRoster(limit = 200): Promise<RosterEntry[]> {
+export async function listRoster(limit = 500): Promise<RosterEntry[]> {
   const db = getDb();
   if (!db) return [];
+
+  const working = sql<string[] | null>`(
+    select ${takes.problems} from ${takes}
+    where ${and(eq(takes.signupId, signups.id), eq(takes.showOnList, true))}
+    order by ${takes.createdAt} desc limit 1
+  )`;
 
   const rows = await db
     .select({
       name: signups.name,
-      pieces: signups.pieces,
       location: signups.location,
+      working,
     })
     .from(signups)
     .where(eq(signups.publicOptIn, true))
@@ -104,7 +152,7 @@ export async function listRoster(limit = 200): Promise<RosterEntry[]> {
 
   return rows.map((row) => ({
     firstName: firstNameOf(row.name),
-    piece: primaryPiece(row.pieces),
+    workingOn: PROBLEM_NAME.get(row.working?.[0] ?? "") ?? null,
     city: cityOf(row.location),
   }));
 }

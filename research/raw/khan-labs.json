@@ -1,0 +1,748 @@
+{
+ "url": "https://www.khanacademy.org/khan-labs",
+ "widths": {
+  "390": {
+   "type": {
+    "h1": [
+     {
+      "family": "Lato, sans-serif",
+      "weight": "400",
+      "size": "28px",
+      "lh": "32px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Khanmigo is your always-available",
+      "count": 2
+     }
+    ],
+    "h2": [
+     {
+      "family": "Lato, sans-serif",
+      "weight": "400",
+      "size": "28px",
+      "lh": "32px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "On-demand AI-powered support for education.",
+      "count": 5
+     },
+     {
+      "family": "\"Plus Jakarta Sans\", \"Noto Sans\", sans-serif",
+      "weight": "600",
+      "size": "16px",
+      "lh": "18px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Use of cookies",
+      "count": 1
+     }
+    ],
+    "h3": [
+     {
+      "family": "Lato, sans-serif",
+      "weight": "400",
+      "size": "18px",
+      "lh": "20px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "What is Khanmigo? How is it different from ChatGPT",
+      "count": 6
+     },
+     {
+      "family": "Lato, sans-serif",
+      "weight": "400",
+      "size": "24px",
+      "lh": "28px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Experience the best AI for teachers.",
+      "count": 3
+     }
+    ],
+    "p": [
+     {
+      "family": "Lato, sans-serif",
+      "weight": "400",
+      "size": "16px",
+      "lh": "26px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Knock something off your to-do list in minutes",
+      "count": 6
+     },
+     {
+      "family": "Lato, sans-serif",
+      "weight": "700",
+      "size": "20px",
+      "lh": "28px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "For teachers",
+      "count": 3
+     }
+    ],
+    "nav": [],
+    "button": [
+     {
+      "family": "Lato, sans-serif",
+      "weight": "700",
+      "size": "15px",
+      "lh": "26px",
+      "ls": "normal",
+      "color": "rgb(255, 255, 255)",
+      "tt": "none",
+      "sample": "Get Khanmigo",
+      "count": 6
+     },
+     {
+      "family": "Arial, sans-serif",
+      "weight": "400",
+      "size": "14px",
+      "lh": "20px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "What is Khanmigo? How is it different from ChatGPT",
+      "count": 6
+     },
+     {
+      "family": "Lato, sans-serif",
+      "weight": "700",
+      "size": "14px",
+      "lh": "26px",
+      "ls": "normal",
+      "color": "rgb(255, 255, 255)",
+      "tt": "none",
+      "sample": "Sign up for free",
+      "count": 3
+     },
+     {
+      "family": "\"Plus Jakarta Sans\", \"Noto Sans\", sans-serif",
+      "weight": "600",
+      "size": "16px",
+      "lh": "18px",
+      "ls": "normal",
+      "color": "rgb(74, 76, 83)",
+      "tt": "none",
+      "sample": "Accept All Cookies",
+      "count": 3
+     }
+    ],
+    "small": []
+   },
+   "textColors": [
+    [
+     "rgb(0, 0, 0)",
+     2338
+    ],
+    [
+     "rgb(51, 51, 51)",
+     333
+    ],
+    [
+     "rgb(255, 255, 255)",
+     138
+    ],
+    [
+     "rgba(255, 255, 255, 0.48)",
+     80
+    ],
+    [
+     "rgb(24, 101, 242)",
+     68
+    ],
+    [
+     "rgba(33, 36, 44, 0.48)",
+     59
+    ],
+    [
+     "rgb(74, 76, 83)",
+     57
+    ],
+    [
+     "rgb(87, 83, 250)",
+     13
+    ]
+   ],
+   "bgColors": [
+    [
+     "rgb(255, 255, 255)",
+     1852521
+    ],
+    [
+     "rgb(224, 214, 244)",
+     369769
+    ],
+    [
+     "rgb(244, 238, 226)",
+     233220
+    ],
+    [
+     "rgb(25, 20, 16)",
+     192930
+    ],
+    [
+     "rgb(254, 231, 173)",
+     110888
+    ],
+    [
+     "rgb(212, 242, 255)",
+     78402
+    ],
+    [
+     "rgb(24, 101, 242)",
+     32433
+    ],
+    [
+     "rgba(255, 255, 255, 0)",
+     4608
+    ]
+   ],
+   "bodyBg": "rgb(255, 255, 255)",
+   "htmlBg": "rgba(0, 0, 0, 0)",
+   "maxWidths": [
+    [
+     "20px",
+     12
+    ],
+    [
+     "991px",
+     6
+    ],
+    [
+     "800px",
+     4
+    ],
+    [
+     "1120px",
+     3
+    ],
+    [
+     "600px",
+     2
+    ],
+    [
+     "290px",
+     1
+    ],
+    [
+     "300px",
+     1
+    ],
+    [
+     "900px",
+     1
+    ]
+   ],
+   "firstParaWidth": 342,
+   "paraCharsPerLine": 34,
+   "sectionSpacing": [],
+   "radii": [
+    [
+     "img:0px",
+     34
+    ],
+    [
+     "btn:6px",
+     10
+    ],
+    [
+     "card/other:0px",
+     9
+    ],
+    [
+     "card/other:100%",
+     5
+    ],
+    [
+     "btn:8px",
+     5
+    ],
+    [
+     "btn:28px",
+     2
+    ],
+    [
+     "btn:0px",
+     1
+    ],
+    [
+     "img:60px",
+     1
+    ]
+   ],
+   "interactiveTransitions": [
+    [
+     "background-color 0.3s ease",
+     6
+    ],
+    [
+     "box-shadow, color, background, border-ra 0.15s, 0.15s, 0.15s, 0.15s ease, ease, ease, ease",
+     5
+    ],
+    [
+     "background-color, color 0.1s, 0.1s ease, ease",
+     3
+    ]
+   ],
+   "mediaQueries": [
+    "screen and (max-width: 991px)",
+    "screen and (max-width: 767px)",
+    "screen and (max-width: 479px)",
+    "(min-width: 768px)",
+    "screen and (min-width: 1280px)",
+    "(max-width: 768px)",
+    "only screen and (min-width: 768px)",
+    "only screen and (max-width: 768px)",
+    "only screen and (min-width: 426px) and (max-width: 896px)",
+    "only screen and (min-width: 543px) and (max-width: 767px)",
+    "only screen and (max-width: 375px)"
+   ],
+   "cssDurations": [
+    [
+     "0.15s",
+     5
+    ],
+    [
+     "0.1s",
+     2
+    ],
+    [
+     "0.3s",
+     2
+    ],
+    [
+     "300ms",
+     2
+    ],
+    [
+     "0.8s",
+     1
+    ],
+    [
+     "0s",
+     1
+    ]
+   ],
+   "cssEasings": [
+    [
+     "ease-in",
+     2
+    ],
+    [
+     "linear",
+     1
+    ],
+    [
+     "ease-in-out",
+     1
+    ]
+   ],
+   "keyframes": 1,
+   "inaccessibleSheets": 4,
+   "breakpoints": [
+    "375px",
+    "426px",
+    "479px",
+    "543px",
+    "767px",
+    "768px",
+    "896px",
+    "991px",
+    "1280px"
+   ],
+   "rootVars": [
+    "--tc-bg-color: #ffffff",
+    "--tc-btn-shadow-color: #00000033",
+    "--tc-gradient-hover-color: linear-gradient(360deg, #2025a7 -4.26%, #000579 97.87%)",
+    "--tc-link-color: rgba(29, 78, 216, 1)",
+    "--tc-main-color: #000579",
+    "--tc-repop-bg-color: #e9e9ff",
+    "--tc-repop-color: #5C2F88",
+    "--tc-text-color: #1e293b",
+    "--tc-link-color: #5753FA"
+   ],
+   "title": "Meet Khanmigo: Khan Academy's AI-powered teaching assistant & tutor",
+   "docWidth": 405
+  },
+  "1440": {
+   "type": {
+    "h1": [
+     {
+      "family": "Lato, sans-serif",
+      "weight": "400",
+      "size": "48px",
+      "lh": "52px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Khanmigo is your always-available",
+      "count": 2
+     }
+    ],
+    "h2": [
+     {
+      "family": "Lato, sans-serif",
+      "weight": "400",
+      "size": "44px",
+      "lh": "46px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "On-demand AI-powered support for education.",
+      "count": 5
+     },
+     {
+      "family": "\"Plus Jakarta Sans\", \"Noto Sans\", sans-serif",
+      "weight": "600",
+      "size": "16px",
+      "lh": "18px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Use of cookies",
+      "count": 1
+     }
+    ],
+    "h3": [
+     {
+      "family": "Lato, sans-serif",
+      "weight": "400",
+      "size": "22px",
+      "lh": "24px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "What is Khanmigo? How is it different from ChatGPT",
+      "count": 6
+     },
+     {
+      "family": "Lato, sans-serif",
+      "weight": "400",
+      "size": "38px",
+      "lh": "44px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Experience the best AI for teachers.",
+      "count": 3
+     }
+    ],
+    "p": [
+     {
+      "family": "Lato, sans-serif",
+      "weight": "400",
+      "size": "20px",
+      "lh": "32px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Knock something off your to-do list in minutes",
+      "count": 6
+     },
+     {
+      "family": "Lato, sans-serif",
+      "weight": "700",
+      "size": "24px",
+      "lh": "28px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "For teachers",
+      "count": 3
+     }
+    ],
+    "nav": [
+     {
+      "family": "Lato, sans-serif",
+      "weight": "700",
+      "size": "18px",
+      "lh": "20px",
+      "ls": "normal",
+      "color": "rgb(33, 36, 44)",
+      "tt": "none",
+      "sample": "Learners",
+      "count": 4
+     }
+    ],
+    "button": [
+     {
+      "family": "Lato, sans-serif",
+      "weight": "700",
+      "size": "16px",
+      "lh": "20px",
+      "ls": "normal",
+      "color": "rgb(255, 255, 255)",
+      "tt": "none",
+      "sample": "Get Khanmigo",
+      "count": 9
+     },
+     {
+      "family": "Arial, sans-serif",
+      "weight": "400",
+      "size": "14px",
+      "lh": "20px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "What is Khanmigo? How is it different from ChatGPT",
+      "count": 6
+     },
+     {
+      "family": "\"Plus Jakarta Sans\", \"Noto Sans\", sans-serif",
+      "weight": "600",
+      "size": "16px",
+      "lh": "18px",
+      "ls": "normal",
+      "color": "rgb(74, 76, 83)",
+      "tt": "none",
+      "sample": "Accept All Cookies",
+      "count": 3
+     }
+    ],
+    "small": []
+   },
+   "textColors": [
+    [
+     "rgb(0, 0, 0)",
+     2338
+    ],
+    [
+     "rgb(51, 51, 51)",
+     333
+    ],
+    [
+     "rgb(255, 255, 255)",
+     141
+    ],
+    [
+     "rgba(255, 255, 255, 0.48)",
+     80
+    ],
+    [
+     "rgb(24, 101, 242)",
+     68
+    ],
+    [
+     "rgba(33, 36, 44, 0.48)",
+     59
+    ],
+    [
+     "rgb(74, 76, 83)",
+     57
+    ],
+    [
+     "rgb(33, 36, 44)",
+     37
+    ]
+   ],
+   "bgColors": [
+    [
+     "rgb(255, 255, 255)",
+     5853666
+    ],
+    [
+     "rgb(224, 214, 244)",
+     1427262
+    ],
+    [
+     "rgb(244, 238, 226)",
+     1159200
+    ],
+    [
+     "rgb(25, 20, 16)",
+     727200
+    ],
+    [
+     "rgb(212, 242, 255)",
+     456960
+    ],
+    [
+     "rgb(254, 231, 173)",
+     192192
+    ],
+    [
+     "rgb(24, 101, 242)",
+     37416
+    ],
+    [
+     "rgba(95, 30, 92, 0)",
+     15360
+    ]
+   ],
+   "bodyBg": "rgb(255, 255, 255)",
+   "htmlBg": "rgba(0, 0, 0, 0)",
+   "maxWidths": [
+    [
+     "100px",
+     12
+    ],
+    [
+     "1120px",
+     9
+    ],
+    [
+     "800px",
+     5
+    ],
+    [
+     "730px",
+     1
+    ],
+    [
+     "900px",
+     1
+    ],
+    [
+     "600px",
+     1
+    ],
+    [
+     "1280px",
+     1
+    ],
+    [
+     "1152px",
+     1
+    ]
+   ],
+   "firstParaWidth": 252,
+   "paraCharsPerLine": 21,
+   "sectionSpacing": [],
+   "radii": [
+    [
+     "img:0px",
+     34
+    ],
+    [
+     "btn:6px",
+     10
+    ],
+    [
+     "card/other:0px",
+     9
+    ],
+    [
+     "card/other:100%",
+     5
+    ],
+    [
+     "btn:8px",
+     5
+    ],
+    [
+     "btn:28px",
+     2
+    ],
+    [
+     "btn:0px",
+     1
+    ],
+    [
+     "img:60px",
+     1
+    ]
+   ],
+   "interactiveTransitions": [
+    [
+     "background-color 0.3s ease",
+     6
+    ],
+    [
+     "box-shadow, color, background, border-ra 0.15s, 0.15s, 0.15s, 0.15s ease, ease, ease, ease",
+     5
+    ],
+    [
+     "background-color, color 0.1s, 0.1s ease, ease",
+     3
+    ]
+   ],
+   "mediaQueries": [
+    "screen and (max-width: 991px)",
+    "screen and (max-width: 767px)",
+    "screen and (max-width: 479px)",
+    "(min-width: 768px)",
+    "screen and (min-width: 1280px)",
+    "(max-width: 768px)",
+    "only screen and (min-width: 768px)",
+    "only screen and (max-width: 768px)",
+    "only screen and (min-width: 426px) and (max-width: 896px)",
+    "only screen and (min-width: 543px) and (max-width: 767px)",
+    "only screen and (max-width: 375px)"
+   ],
+   "cssDurations": [
+    [
+     "0.15s",
+     5
+    ],
+    [
+     "0.1s",
+     2
+    ],
+    [
+     "0.3s",
+     2
+    ],
+    [
+     "300ms",
+     2
+    ],
+    [
+     "0.8s",
+     1
+    ],
+    [
+     "0s",
+     1
+    ]
+   ],
+   "cssEasings": [
+    [
+     "ease-in",
+     2
+    ],
+    [
+     "linear",
+     1
+    ],
+    [
+     "ease-in-out",
+     1
+    ]
+   ],
+   "keyframes": 1,
+   "inaccessibleSheets": 4,
+   "breakpoints": [
+    "375px",
+    "426px",
+    "479px",
+    "543px",
+    "767px",
+    "768px",
+    "896px",
+    "991px",
+    "1280px"
+   ],
+   "rootVars": [
+    "--tc-bg-color: #ffffff",
+    "--tc-btn-shadow-color: #00000033",
+    "--tc-gradient-hover-color: linear-gradient(360deg, #2025a7 -4.26%, #000579 97.87%)",
+    "--tc-link-color: rgba(29, 78, 216, 1)",
+    "--tc-main-color: #000579",
+    "--tc-repop-bg-color: #e9e9ff",
+    "--tc-repop-color: #5C2F88",
+    "--tc-text-color: #1e293b",
+    "--tc-link-color: #5753FA"
+   ],
+   "title": "Meet Khanmigo: Khan Academy's AI-powered teaching assistant & tutor",
+   "docWidth": 1440
+  }
+ }
+}

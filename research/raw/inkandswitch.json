@@ -1,0 +1,501 @@
+{
+ "url": "https://www.inkandswitch.com/",
+ "widths": {
+  "390": {
+   "type": {
+    "h1": [
+     {
+      "family": "\"Merriweather Sans\", sans-serif",
+      "weight": "300",
+      "size": "24px",
+      "lh": "36px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Research Areas",
+      "count": 5
+     },
+     {
+      "family": "Merriweather, serif",
+      "weight": "300",
+      "size": "21px",
+      "lh": "31.5px",
+      "ls": "0.21px",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "An independent research lab exploring the future o",
+      "count": 1
+     }
+    ],
+    "h2": [
+     {
+      "family": "\"Merriweather Sans\", sans-serif",
+      "weight": "600",
+      "size": "14px",
+      "lh": "24px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "uppercase",
+      "sample": "Local-first Software",
+      "count": 9
+     }
+    ],
+    "h3": [
+     {
+      "family": "\"Merriweather Sans\", sans-serif",
+      "weight": "350",
+      "size": "16px",
+      "lh": "24px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Malleable Software",
+      "count": 8
+     },
+     {
+      "family": "\"Merriweather Sans\", sans-serif",
+      "weight": "300",
+      "size": "16px",
+      "lh": "24px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "2026JUL12-14",
+      "count": 2
+     }
+    ],
+    "p": [
+     {
+      "family": "\"Merriweather Sans\"",
+      "weight": "400",
+      "size": "14px",
+      "lh": "22px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Restoring user agency in a world of locked-down ap",
+      "count": 8
+     },
+     {
+      "family": "\"Merriweather Sans\", sans-serif",
+      "weight": "400",
+      "size": "13px",
+      "lh": "24px",
+      "ls": "normal",
+      "color": "rgb(255, 255, 255)",
+      "tt": "none",
+      "sample": "Ink & Switch is ten this year.",
+      "count": 6
+     },
+     {
+      "family": "Merriweather, serif",
+      "weight": "400",
+      "size": "16px",
+      "lh": "24px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "We envision a new computer that amplifies human in",
+      "count": 6
+     },
+     {
+      "family": "\"Merriweather Sans\"",
+      "weight": "400",
+      "size": "14px",
+      "lh": "24px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "A digital workspace where users can brainstorm, or",
+      "count": 5
+     }
+    ],
+    "nav": [],
+    "button": [],
+    "small": [
+     {
+      "family": "\"Merriweather Sans\", sans-serif",
+      "weight": "400",
+      "size": "13px",
+      "lh": "24px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Keep up-to-date with the lab's latest findings, ap",
+      "count": 1
+     }
+    ]
+   },
+   "textColors": [
+    [
+     "rgb(0, 0, 0)",
+     4593
+    ],
+    [
+     "rgb(153, 153, 153)",
+     428
+    ],
+    [
+     "rgb(255, 255, 255)",
+     406
+    ]
+   ],
+   "bgColors": [
+    [
+     "rgb(0, 0, 0)",
+     505292
+    ],
+    [
+     "rgb(252, 252, 252)",
+     1155
+    ]
+   ],
+   "bodyBg": "rgba(0, 0, 0, 0)",
+   "htmlBg": "rgb(252, 252, 252)",
+   "maxWidths": [
+    [
+     "688px",
+     38
+    ],
+    [
+     "528px",
+     8
+    ],
+    [
+     "539px",
+     4
+    ],
+    [
+     "608px",
+     3
+    ],
+    [
+     "752px",
+     1
+    ],
+    [
+     "992px",
+     1
+    ],
+    [
+     "720px",
+     1
+    ],
+    [
+     "448px",
+     1
+    ]
+   ],
+   "firstParaWidth": 326,
+   "paraCharsPerLine": 50,
+   "sectionSpacing": [
+    [
+     "48px",
+     5
+    ],
+    [
+     "32px",
+     1
+    ],
+    [
+     "53.12px",
+     1
+    ],
+    [
+     "16px",
+     1
+    ],
+    [
+     "80px",
+     1
+    ]
+   ],
+   "radii": [
+    [
+     "card/other:0px",
+     95
+    ],
+    [
+     "img:0px",
+     23
+    ],
+    [
+     "btn:0px",
+     2
+    ]
+   ],
+   "interactiveTransitions": [],
+   "mediaQueries": [
+    "(min-width: 46rem)",
+    "(max-width: 1200px)",
+    "(max-width: 46rem)",
+    "(width < 1000px)"
+   ],
+   "cssDurations": [],
+   "cssEasings": [],
+   "keyframes": 0,
+   "inaccessibleSheets": 0,
+   "breakpoints": [
+    "46rem",
+    "1000px",
+    "1200px"
+   ],
+   "rootVars": [
+    "--text-color: black",
+    "--link-color: #f7505e",
+    "--bg-color: #fcfcfc",
+    "--page-width: 62rem"
+   ],
+   "title": "Ink & Switch",
+   "docWidth": 390
+  },
+  "1440": {
+   "type": {
+    "h1": [
+     {
+      "family": "\"Merriweather Sans\", sans-serif",
+      "weight": "300",
+      "size": "24px",
+      "lh": "36px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Research Areas",
+      "count": 5
+     },
+     {
+      "family": "Merriweather, serif",
+      "weight": "300",
+      "size": "32px",
+      "lh": "48px",
+      "ls": "0.32px",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "An independent research lab exploring the future o",
+      "count": 1
+     }
+    ],
+    "h2": [
+     {
+      "family": "\"Merriweather Sans\", sans-serif",
+      "weight": "600",
+      "size": "14px",
+      "lh": "24px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "uppercase",
+      "sample": "Local-first Software",
+      "count": 9
+     }
+    ],
+    "h3": [
+     {
+      "family": "\"Merriweather Sans\", sans-serif",
+      "weight": "350",
+      "size": "16px",
+      "lh": "24px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Malleable Software",
+      "count": 8
+     },
+     {
+      "family": "\"Merriweather Sans\", sans-serif",
+      "weight": "300",
+      "size": "16px",
+      "lh": "24px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "2026JUL12-14",
+      "count": 2
+     }
+    ],
+    "p": [
+     {
+      "family": "\"Merriweather Sans\"",
+      "weight": "400",
+      "size": "14px",
+      "lh": "22px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Restoring user agency in a world of locked-down ap",
+      "count": 8
+     },
+     {
+      "family": "\"Merriweather Sans\", sans-serif",
+      "weight": "400",
+      "size": "13px",
+      "lh": "24px",
+      "ls": "normal",
+      "color": "rgb(255, 255, 255)",
+      "tt": "none",
+      "sample": "Ink & Switch is ten this year.",
+      "count": 6
+     },
+     {
+      "family": "Merriweather, serif",
+      "weight": "400",
+      "size": "16px",
+      "lh": "24px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "We envision a new computer that amplifies human in",
+      "count": 6
+     },
+     {
+      "family": "\"Merriweather Sans\"",
+      "weight": "400",
+      "size": "14px",
+      "lh": "24px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "A digital workspace where users can brainstorm, or",
+      "count": 5
+     }
+    ],
+    "nav": [],
+    "button": [],
+    "small": [
+     {
+      "family": "\"Merriweather Sans\", sans-serif",
+      "weight": "400",
+      "size": "13px",
+      "lh": "24px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Keep up-to-date with the lab's latest findings, ap",
+      "count": 1
+     }
+    ]
+   },
+   "textColors": [
+    [
+     "rgb(0, 0, 0)",
+     4593
+    ],
+    [
+     "rgb(153, 153, 153)",
+     428
+    ],
+    [
+     "rgb(255, 255, 255)",
+     406
+    ]
+   ],
+   "bgColors": [
+    [
+     "rgb(0, 0, 0)",
+     1949875
+    ],
+    [
+     "rgb(252, 252, 252)",
+     1155
+    ]
+   ],
+   "bodyBg": "rgba(0, 0, 0, 0)",
+   "htmlBg": "rgb(252, 252, 252)",
+   "maxWidths": [
+    [
+     "688px",
+     38
+    ],
+    [
+     "528px",
+     8
+    ],
+    [
+     "539px",
+     4
+    ],
+    [
+     "608px",
+     3
+    ],
+    [
+     "752px",
+     1
+    ],
+    [
+     "224px",
+     1
+    ],
+    [
+     "992px",
+     1
+    ],
+    [
+     "720px",
+     1
+    ]
+   ],
+   "firstParaWidth": 224,
+   "paraCharsPerLine": 34,
+   "sectionSpacing": [
+    [
+     "48px",
+     5
+    ],
+    [
+     "32px",
+     1
+    ],
+    [
+     "79.68px",
+     1
+    ],
+    [
+     "16px",
+     1
+    ],
+    [
+     "80px",
+     1
+    ]
+   ],
+   "radii": [
+    [
+     "card/other:0px",
+     95
+    ],
+    [
+     "img:0px",
+     23
+    ],
+    [
+     "btn:0px",
+     2
+    ]
+   ],
+   "interactiveTransitions": [],
+   "mediaQueries": [
+    "(min-width: 46rem)",
+    "(max-width: 1200px)",
+    "(max-width: 46rem)",
+    "(width < 1000px)"
+   ],
+   "cssDurations": [],
+   "cssEasings": [],
+   "keyframes": 0,
+   "inaccessibleSheets": 0,
+   "breakpoints": [
+    "46rem",
+    "1000px",
+    "1200px"
+   ],
+   "rootVars": [
+    "--text-color: black",
+    "--link-color: #f7505e",
+    "--bg-color: #fcfcfc",
+    "--page-width: 62rem"
+   ],
+   "title": "Ink & Switch",
+   "docWidth": 1440
+  }
+ }
+}

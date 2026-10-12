@@ -1,0 +1,421 @@
+{
+ "url": "https://thebrowser.company/",
+ "widths": {
+  "390": {
+   "type": {
+    "h1": [
+     {
+      "family": "\"EB Garamond\", serif",
+      "weight": "400",
+      "size": "28px",
+      "lh": "33.6px",
+      "ls": "normal",
+      "color": "rgba(0, 0, 0, 0.85)",
+      "tt": "none",
+      "sample": "We're building better ways to use the internet wit",
+      "count": 1
+     }
+    ],
+    "h2": [],
+    "h3": [],
+    "p": [
+     {
+      "family": "\"EB Garamond\", serif",
+      "weight": "400",
+      "size": "28px",
+      "lh": "33.6px",
+      "ls": "normal",
+      "color": "rgba(0, 0, 0, 0.85)",
+      "tt": "none",
+      "sample": "We're building better ways to use the internet wit",
+      "count": 1
+     }
+    ],
+    "nav": [
+     {
+      "family": "ABCDiatypeMono, monospace",
+      "weight": "400",
+      "size": "14px",
+      "lh": "normal",
+      "ls": "2.1px",
+      "color": "rgb(238, 238, 231)",
+      "tt": "uppercase",
+      "sample": "Home",
+      "count": 11
+     }
+    ],
+    "button": [
+     {
+      "family": "ABCDiatypeMono, monospace",
+      "weight": "400",
+      "size": "14px",
+      "lh": "normal",
+      "ls": "2.1px",
+      "color": "rgba(0, 0, 0, 0.85)",
+      "tt": "uppercase",
+      "sample": "Dia Browser",
+      "count": 2
+     }
+    ],
+    "small": []
+   },
+   "textColors": [
+    [
+     "rgba(0, 0, 0, 0.85)",
+     135
+    ],
+    [
+     "rgb(238, 238, 231)",
+     78
+    ]
+   ],
+   "bgColors": [
+    [
+     "rgb(12, 80, 255)",
+     329160
+    ]
+   ],
+   "bodyBg": "rgb(238, 238, 231)",
+   "htmlBg": "rgba(0, 0, 0, 0)",
+   "maxWidths": [
+    [
+     "282.24px",
+     1
+    ],
+    [
+     "720px",
+     1
+    ],
+    [
+     "740px",
+     1
+    ]
+   ],
+   "firstParaWidth": 282,
+   "paraCharsPerLine": 20,
+   "sectionSpacing": [
+    [
+     "50px",
+     2
+    ]
+   ],
+   "radii": [
+    [
+     "btn:0px",
+     3
+    ]
+   ],
+   "interactiveTransitions": [
+    [
+     "border 0.25s cubic-bezier(0.4, 0, 0.2, 1)",
+     2
+    ]
+   ],
+   "mediaQueries": [
+    "(min-width: 400px)",
+    "(min-width: 600px)",
+    "(min-width: 700px)",
+    "(min-width: 800px)",
+    "(min-width: 900px)",
+    "(min-width: 1000px)",
+    "(min-width: 1100px)",
+    "(min-width: 1200px)",
+    "(min-width: 1300px)",
+    "(min-width: 1400px)",
+    "(min-width: 1500px)",
+    "(min-width: 1600px)",
+    "(min-width: 1700px)",
+    "(min-width: 1800px)",
+    "(min-width: 1900px)",
+    "(min-width: 2000px)",
+    "(min-width: 768px)"
+   ],
+   "cssDurations": [
+    [
+     "0.2s",
+     6
+    ],
+    [
+     "0.25s",
+     3
+    ],
+    [
+     "0s",
+     2
+    ],
+    [
+     "1.25s",
+     1
+    ]
+   ],
+   "cssEasings": [
+    [
+     "cubic-bezier(0.5, 1, 0.9, 1)",
+     3
+    ],
+    [
+     "cubic-bezier(0.4, 0, 0.2, 1)",
+     3
+    ],
+    [
+     "ease",
+     1
+    ],
+    [
+     "cubic-bezier(0.215, 0.61, 0.355, 1)",
+     1
+    ],
+    [
+     "cubic-bezier(0.87, 0, 0.13, 1)",
+     1
+    ],
+    [
+     "ease-in-out",
+     1
+    ]
+   ],
+   "keyframes": 6,
+   "inaccessibleSheets": 0,
+   "breakpoints": [
+    "400px",
+    "600px",
+    "700px",
+    "768px",
+    "800px",
+    "900px",
+    "1000px",
+    "1100px",
+    "1200px",
+    "1300px",
+    "1400px",
+    "1500px",
+    "1600px",
+    "1700px",
+    "1800px",
+    "1900px",
+    "2000px"
+   ],
+   "rootVars": [],
+   "title": "The Browser Company",
+   "docWidth": 390
+  },
+  "1440": {
+   "type": {
+    "h1": [
+     {
+      "family": "\"EB Garamond\", serif",
+      "weight": "400",
+      "size": "28px",
+      "lh": "33.6px",
+      "ls": "normal",
+      "color": "rgba(0, 0, 0, 0.85)",
+      "tt": "none",
+      "sample": "We're building better ways to use the internet wit",
+      "count": 1
+     }
+    ],
+    "h2": [],
+    "h3": [],
+    "p": [
+     {
+      "family": "\"EB Garamond\", serif",
+      "weight": "400",
+      "size": "28px",
+      "lh": "33.6px",
+      "ls": "normal",
+      "color": "rgba(0, 0, 0, 0.85)",
+      "tt": "none",
+      "sample": "We're building better ways to use the internet wit",
+      "count": 1
+     }
+    ],
+    "nav": [
+     {
+      "family": "ABCDiatypeMono, monospace",
+      "weight": "400",
+      "size": "14px",
+      "lh": "normal",
+      "ls": "2.1px",
+      "color": "rgb(238, 238, 231)",
+      "tt": "uppercase",
+      "sample": "Home",
+      "count": 11
+     }
+    ],
+    "button": [
+     {
+      "family": "ABCDiatypeMono, monospace",
+      "weight": "400",
+      "size": "14px",
+      "lh": "normal",
+      "ls": "2.1px",
+      "color": "rgba(0, 0, 0, 0.85)",
+      "tt": "uppercase",
+      "sample": "Theme",
+      "count": 3
+     }
+    ],
+    "small": [
+     {
+      "family": "IvarText, \"EB Garamond\", serif",
+      "weight": "400",
+      "size": "8px",
+      "lh": "12px",
+      "ls": "normal",
+      "color": "rgba(0, 0, 0, 0.85)",
+      "tt": "none",
+      "sample": "Copyright 2026 The Browser Company",
+      "count": 1
+     }
+    ]
+   },
+   "textColors": [
+    [
+     "rgba(0, 0, 0, 0.85)",
+     174
+    ],
+    [
+     "rgb(238, 238, 231)",
+     78
+    ]
+   ],
+   "bgColors": [
+    [
+     "rgb(12, 80, 255)",
+     1296000
+    ],
+    [
+     "rgba(0, 0, 0, 0.85)",
+     100
+    ]
+   ],
+   "bodyBg": "rgb(238, 238, 231)",
+   "htmlBg": "rgba(0, 0, 0, 0)",
+   "maxWidths": [
+    [
+     "700px",
+     1
+    ],
+    [
+     "376.32px",
+     1
+    ],
+    [
+     "720px",
+     1
+    ]
+   ],
+   "firstParaWidth": 376,
+   "paraCharsPerLine": 27,
+   "sectionSpacing": [
+    [
+     "75px",
+     1
+    ],
+    [
+     "50px",
+     1
+    ]
+   ],
+   "radii": [
+    [
+     "btn:0px",
+     3
+    ]
+   ],
+   "interactiveTransitions": [
+    [
+     "border 0.25s cubic-bezier(0.4, 0, 0.2, 1)",
+     2
+    ]
+   ],
+   "mediaQueries": [
+    "(min-width: 400px)",
+    "(min-width: 600px)",
+    "(min-width: 700px)",
+    "(min-width: 800px)",
+    "(min-width: 900px)",
+    "(min-width: 1000px)",
+    "(min-width: 1100px)",
+    "(min-width: 1200px)",
+    "(min-width: 1300px)",
+    "(min-width: 1400px)",
+    "(min-width: 1500px)",
+    "(min-width: 1600px)",
+    "(min-width: 1700px)",
+    "(min-width: 1800px)",
+    "(min-width: 1900px)",
+    "(min-width: 2000px)",
+    "(min-width: 768px)"
+   ],
+   "cssDurations": [
+    [
+     "0.2s",
+     6
+    ],
+    [
+     "0.25s",
+     3
+    ],
+    [
+     "0s",
+     2
+    ],
+    [
+     "1.25s",
+     1
+    ]
+   ],
+   "cssEasings": [
+    [
+     "cubic-bezier(0.5, 1, 0.9, 1)",
+     3
+    ],
+    [
+     "cubic-bezier(0.4, 0, 0.2, 1)",
+     3
+    ],
+    [
+     "ease",
+     1
+    ],
+    [
+     "cubic-bezier(0.215, 0.61, 0.355, 1)",
+     1
+    ],
+    [
+     "cubic-bezier(0.87, 0, 0.13, 1)",
+     1
+    ],
+    [
+     "ease-in-out",
+     1
+    ]
+   ],
+   "keyframes": 6,
+   "inaccessibleSheets": 0,
+   "breakpoints": [
+    "400px",
+    "600px",
+    "700px",
+    "768px",
+    "800px",
+    "900px",
+    "1000px",
+    "1100px",
+    "1200px",
+    "1300px",
+    "1400px",
+    "1500px",
+    "1600px",
+    "1700px",
+    "1800px",
+    "1900px",
+    "2000px"
+   ],
+   "rootVars": [],
+   "title": "The Browser Company",
+   "docWidth": 1440
+  }
+ }
+}

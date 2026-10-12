@@ -1,0 +1,825 @@
+{
+ "url": "https://www.are.na/about",
+ "widths": {
+  "390": {
+   "type": {
+    "h1": [
+     {
+      "family": "areal, \"areal Fallback\", Arial, Helvetica, sans-serif, Arial, Helvetica, sans-serif",
+      "weight": "700",
+      "size": "19.2px",
+      "lh": "27.84px",
+      "ls": "normal",
+      "color": "rgb(51, 51, 51)",
+      "tt": "none",
+      "sample": "About",
+      "count": 1
+     },
+     {
+      "family": "areal, \"areal Fallback\", Arial, Helvetica, sans-serif, Arial, Helvetica, sans-serif",
+      "weight": "700",
+      "size": "16px",
+      "lh": "23.2px",
+      "ls": "normal",
+      "color": "rgb(51, 51, 51)",
+      "tt": "none",
+      "sample": "About",
+      "count": 1
+     }
+    ],
+    "h2": [
+     {
+      "family": "areal, \"areal Fallback\", Arial, Helvetica, sans-serif, Arial, Helvetica, sans-serif",
+      "weight": "700",
+      "size": "16px",
+      "lh": "23.2px",
+      "ls": "normal",
+      "color": "rgb(51, 51, 51)",
+      "tt": "none",
+      "sample": "Pricing & Features",
+      "count": 11
+     },
+     {
+      "family": "areal, \"areal Fallback\", Arial, Helvetica, sans-serif, Arial, Helvetica, sans-serif",
+      "weight": "400",
+      "size": "12.5px",
+      "lh": "16.875px",
+      "ls": "normal",
+      "color": "rgb(153, 153, 153)",
+      "tt": "none",
+      "sample": "Discover",
+      "count": 4
+     },
+     {
+      "family": "areal, \"areal Fallback\", Arial, Helvetica, sans-serif, Arial, Helvetica, sans-serif",
+      "weight": "700",
+      "size": "19.2px",
+      "lh": "27.84px",
+      "ls": "normal",
+      "color": "rgb(51, 51, 51)",
+      "tt": "none",
+      "sample": "How it works",
+      "count": 1
+     },
+     {
+      "family": "areal, \"areal Fallback\", Arial, Helvetica, sans-serif, Arial, Helvetica, sans-serif",
+      "weight": "400",
+      "size": "19.2px",
+      "lh": "27.84px",
+      "ls": "normal",
+      "color": "rgb(51, 51, 51)",
+      "tt": "none",
+      "sample": "Editorial",
+      "count": 1
+     }
+    ],
+    "h3": [
+     {
+      "family": "areal, \"areal Fallback\", Arial, Helvetica, sans-serif, Arial, Helvetica, sans-serif",
+      "weight": "700",
+      "size": "16px",
+      "lh": "23.2px",
+      "ls": "normal",
+      "color": "rgb(51, 51, 51)",
+      "tt": "none",
+      "sample": "Annual",
+      "count": 6
+     },
+     {
+      "family": "areal, \"areal Fallback\", Arial, Helvetica, sans-serif, Arial, Helvetica, sans-serif",
+      "weight": "400",
+      "size": "19.2px",
+      "lh": "23.04px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Capture",
+      "count": 5
+     }
+    ],
+    "p": [
+     {
+      "family": "areal, \"areal Fallback\", Arial, Helvetica, sans-serif, Arial, Helvetica, sans-serif",
+      "weight": "400",
+      "size": "12.5px",
+      "lh": "16.875px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Save photos, notes, files, webpages and anything e",
+      "count": 98
+     },
+     {
+      "family": "areal, \"areal Fallback\", Arial, Helvetica, sans-serif, Arial, Helvetica, sans-serif",
+      "weight": "400",
+      "size": "16px",
+      "lh": "23.2px",
+      "ls": "normal",
+      "color": "rgb(51, 51, 51)",
+      "tt": "none",
+      "sample": "Are.na is a place to save content, create collecti",
+      "count": 29
+     },
+     {
+      "family": "areal, \"areal Fallback\", Arial, Helvetica, sans-serif, Arial, Helvetica, sans-serif",
+      "weight": "400",
+      "size": "14.4px",
+      "lh": "20.88px",
+      "ls": "normal",
+      "color": "rgb(51, 51, 51)",
+      "tt": "none",
+      "sample": "OF INTEREST",
+      "count": 12
+     }
+    ],
+    "nav": [
+     {
+      "family": "areal, \"areal Fallback\", Arial, Helvetica, sans-serif, Arial, Helvetica, sans-serif",
+      "weight": "400",
+      "size": "12.5px",
+      "lh": "16.875px",
+      "ls": "normal",
+      "color": "rgb(255, 255, 255)",
+      "tt": "none",
+      "sample": "Explore",
+      "count": 26
+     },
+     {
+      "family": "areal, \"areal Fallback\", Arial, Helvetica, sans-serif, Arial, Helvetica, sans-serif",
+      "weight": "700",
+      "size": "19.2px",
+      "lh": "27.84px",
+      "ls": "normal",
+      "color": "rgb(105, 105, 105)",
+      "tt": "none",
+      "sample": "Are.na",
+      "count": 1
+     }
+    ],
+    "button": [
+     {
+      "family": "areal, \"areal Fallback\", Arial, Helvetica, sans-serif, Arial, Helvetica, sans-serif",
+      "weight": "700",
+      "size": "16px",
+      "lh": "23.2px",
+      "ls": "normal",
+      "color": "rgb(51, 51, 51)",
+      "tt": "none",
+      "sample": "What happens if I hit the block limit on the regul",
+      "count": 7
+     },
+     {
+      "family": "areal, \"areal Fallback\", Arial, Helvetica, sans-serif, Arial, Helvetica, sans-serif",
+      "weight": "400",
+      "size": "16px",
+      "lh": "16px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "CaptureSave photos, notes, files, webpages and any",
+      "count": 5
+     },
+     {
+      "family": "areal, \"areal Fallback\", Arial, Helvetica, sans-serif, Arial, Helvetica, sans-serif",
+      "weight": "400",
+      "size": "12.5px",
+      "lh": "16.875px",
+      "ls": "normal",
+      "color": "rgb(153, 153, 153)",
+      "tt": "none",
+      "sample": "System",
+      "count": 1
+     }
+    ],
+    "small": []
+   },
+   "textColors": [
+    [
+     "rgb(51, 51, 51)",
+     15410
+    ],
+    [
+     "rgb(105, 105, 105)",
+     2451
+    ],
+    [
+     "rgb(0, 0, 0)",
+     1025
+    ],
+    [
+     "rgb(153, 153, 153)",
+     633
+    ],
+    [
+     "rgba(0, 0, 0, 0)",
+     570
+    ],
+    [
+     "rgb(255, 255, 255)",
+     329
+    ],
+    [
+     "rgb(35, 128, 32)",
+     75
+    ]
+   ],
+   "bgColors": [
+    [
+     "rgb(247, 247, 247)",
+     1643197
+    ],
+    [
+     "rgb(255, 255, 255)",
+     773985
+    ],
+    [
+     "rgb(0, 7, 95)",
+     268474
+    ],
+    [
+     "rgb(237, 237, 237)",
+     161908
+    ],
+    [
+     "rgb(153, 153, 153)",
+     930
+    ],
+    [
+     "rgb(51, 51, 51)",
+     373
+    ],
+    [
+     "rgb(222, 222, 222)",
+     364
+    ],
+    [
+     "rgb(0, 0, 0)",
+     96
+    ]
+   ],
+   "bodyBg": "rgb(255, 255, 255)",
+   "htmlBg": "rgb(255, 255, 255)",
+   "maxWidths": [
+    [
+     "230px",
+     5
+    ],
+    [
+     "800px",
+     1
+    ],
+    [
+     "520px",
+     1
+    ],
+    [
+     "350px",
+     1
+    ],
+    [
+     "390px",
+     1
+    ]
+   ],
+   "firstParaWidth": 360,
+   "paraCharsPerLine": 45,
+   "sectionSpacing": [
+    [
+     "35px",
+     2
+    ],
+    [
+     "5px",
+     1
+    ]
+   ],
+   "radii": [
+    [
+     "img:0px",
+     17
+    ],
+    [
+     "btn:0px",
+     13
+    ],
+    [
+     "card/other:0px",
+     10
+    ],
+    [
+     "btn:3px",
+     3
+    ]
+   ],
+   "interactiveTransitions": [],
+   "mediaQueries": [
+    "(max-width: 520px)",
+    "(max-width: 900px)",
+    "(max-width: 1200px)",
+    "(max-width: 1800px)"
+   ],
+   "cssDurations": [
+    [
+     "150ms",
+     16
+    ],
+    [
+     "200ms",
+     8
+    ],
+    [
+     "0s",
+     6
+    ],
+    [
+     "250ms",
+     5
+    ],
+    [
+     "50ms",
+     5
+    ],
+    [
+     "240ms",
+     5
+    ],
+    [
+     "180ms",
+     4
+    ],
+    [
+     "125ms",
+     2
+    ],
+    [
+     "100ms",
+     2
+    ],
+    [
+     "120ms",
+     2
+    ]
+   ],
+   "cssEasings": [
+    [
+     "ease-out",
+     5
+    ],
+    [
+     "cubic-bezier(0.22, 1, 0.36, 1)",
+     5
+    ],
+    [
+     "ease",
+     4
+    ],
+    [
+     "cubic-bezier(0.16, 1, 0.3, 1)",
+     2
+    ],
+    [
+     "ease-in",
+     1
+    ],
+    [
+     "cubic-bezier(0, 1, 1, 1)",
+     1
+    ],
+    [
+     "linear",
+     1
+    ]
+   ],
+   "keyframes": 10,
+   "inaccessibleSheets": 0,
+   "breakpoints": [
+    "520px",
+    "900px",
+    "1200px",
+    "1800px"
+   ],
+   "rootVars": [],
+   "title": "About | Are.na",
+   "docWidth": 390
+  },
+  "1440": {
+   "type": {
+    "h1": [
+     {
+      "family": "areal, \"areal Fallback\", Arial, Helvetica, sans-serif, Arial, Helvetica, sans-serif",
+      "weight": "700",
+      "size": "16px",
+      "lh": "23.2px",
+      "ls": "normal",
+      "color": "rgb(51, 51, 51)",
+      "tt": "none",
+      "sample": "About",
+      "count": 2
+     }
+    ],
+    "h2": [
+     {
+      "family": "areal, \"areal Fallback\", Arial, Helvetica, sans-serif, Arial, Helvetica, sans-serif",
+      "weight": "700",
+      "size": "16px",
+      "lh": "23.2px",
+      "ls": "normal",
+      "color": "rgb(51, 51, 51)",
+      "tt": "none",
+      "sample": "Pricing & Features",
+      "count": 11
+     },
+     {
+      "family": "areal, \"areal Fallback\", Arial, Helvetica, sans-serif, Arial, Helvetica, sans-serif",
+      "weight": "400",
+      "size": "12.5px",
+      "lh": "16.875px",
+      "ls": "normal",
+      "color": "rgb(153, 153, 153)",
+      "tt": "none",
+      "sample": "Discover",
+      "count": 4
+     },
+     {
+      "family": "areal, \"areal Fallback\", Arial, Helvetica, sans-serif, Arial, Helvetica, sans-serif",
+      "weight": "700",
+      "size": "19.2px",
+      "lh": "27.84px",
+      "ls": "normal",
+      "color": "rgb(51, 51, 51)",
+      "tt": "none",
+      "sample": "How it works",
+      "count": 1
+     },
+     {
+      "family": "areal, \"areal Fallback\", Arial, Helvetica, sans-serif, Arial, Helvetica, sans-serif",
+      "weight": "400",
+      "size": "19.2px",
+      "lh": "27.84px",
+      "ls": "normal",
+      "color": "rgb(51, 51, 51)",
+      "tt": "none",
+      "sample": "Editorial",
+      "count": 1
+     }
+    ],
+    "h3": [
+     {
+      "family": "areal, \"areal Fallback\", Arial, Helvetica, sans-serif, Arial, Helvetica, sans-serif",
+      "weight": "700",
+      "size": "16px",
+      "lh": "23.2px",
+      "ls": "normal",
+      "color": "rgb(51, 51, 51)",
+      "tt": "none",
+      "sample": "Annual",
+      "count": 6
+     },
+     {
+      "family": "areal, \"areal Fallback\", Arial, Helvetica, sans-serif, Arial, Helvetica, sans-serif",
+      "weight": "400",
+      "size": "19.2px",
+      "lh": "23.04px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Capture",
+      "count": 5
+     }
+    ],
+    "p": [
+     {
+      "family": "areal, \"areal Fallback\", Arial, Helvetica, sans-serif, Arial, Helvetica, sans-serif",
+      "weight": "400",
+      "size": "12.5px",
+      "lh": "16.875px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Save photos, notes, files, webpages and anything e",
+      "count": 98
+     },
+     {
+      "family": "areal, \"areal Fallback\", Arial, Helvetica, sans-serif, Arial, Helvetica, sans-serif",
+      "weight": "400",
+      "size": "16px",
+      "lh": "23.2px",
+      "ls": "normal",
+      "color": "rgb(51, 51, 51)",
+      "tt": "none",
+      "sample": "Are.na is a place to save content, create collecti",
+      "count": 29
+     },
+     {
+      "family": "areal, \"areal Fallback\", Arial, Helvetica, sans-serif, Arial, Helvetica, sans-serif",
+      "weight": "400",
+      "size": "14.4px",
+      "lh": "20.88px",
+      "ls": "normal",
+      "color": "rgb(51, 51, 51)",
+      "tt": "none",
+      "sample": "OF INTEREST",
+      "count": 12
+     }
+    ],
+    "nav": [
+     {
+      "family": "areal, \"areal Fallback\", Arial, Helvetica, sans-serif, Arial, Helvetica, sans-serif",
+      "weight": "400",
+      "size": "12.5px",
+      "lh": "16.875px",
+      "ls": "normal",
+      "color": "rgb(255, 255, 255)",
+      "tt": "none",
+      "sample": "Explore",
+      "count": 26
+     },
+     {
+      "family": "areal, \"areal Fallback\", Arial, Helvetica, sans-serif, Arial, Helvetica, sans-serif",
+      "weight": "700",
+      "size": "12.5px",
+      "lh": "0px",
+      "ls": "normal",
+      "color": "rgb(51, 51, 51)",
+      "tt": "none",
+      "sample": "Log in",
+      "count": 2
+     },
+     {
+      "family": "areal, \"areal Fallback\", Arial, Helvetica, sans-serif, Arial, Helvetica, sans-serif",
+      "weight": "400",
+      "size": "16px",
+      "lh": "16px",
+      "ls": "normal",
+      "color": "rgb(105, 105, 105)",
+      "tt": "none",
+      "sample": "Are.na",
+      "count": 1
+     },
+     {
+      "family": "areal, \"areal Fallback\", Arial, Helvetica, sans-serif, Arial, Helvetica, sans-serif",
+      "weight": "700",
+      "size": "16px",
+      "lh": "23.2px",
+      "ls": "normal",
+      "color": "rgb(105, 105, 105)",
+      "tt": "none",
+      "sample": "Are.na",
+      "count": 1
+     }
+    ],
+    "button": [
+     {
+      "family": "areal, \"areal Fallback\", Arial, Helvetica, sans-serif, Arial, Helvetica, sans-serif",
+      "weight": "700",
+      "size": "16px",
+      "lh": "23.2px",
+      "ls": "normal",
+      "color": "rgb(51, 51, 51)",
+      "tt": "none",
+      "sample": "What happens if I hit the block limit on the regul",
+      "count": 7
+     },
+     {
+      "family": "areal, \"areal Fallback\", Arial, Helvetica, sans-serif, Arial, Helvetica, sans-serif",
+      "weight": "400",
+      "size": "16px",
+      "lh": "16px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "CaptureSave photos, notes, files, webpages and any",
+      "count": 5
+     },
+     {
+      "family": "areal, \"areal Fallback\", Arial, Helvetica, sans-serif, Arial, Helvetica, sans-serif",
+      "weight": "700",
+      "size": "12.5px",
+      "lh": "0px",
+      "ls": "normal",
+      "color": "rgb(51, 51, 51)",
+      "tt": "none",
+      "sample": "Options",
+      "count": 2
+     },
+     {
+      "family": "areal, \"areal Fallback\", Arial, Helvetica, sans-serif, Arial, Helvetica, sans-serif",
+      "weight": "400",
+      "size": "16px",
+      "lh": "23.2px",
+      "ls": "normal",
+      "color": "rgb(105, 105, 105)",
+      "tt": "none",
+      "sample": "Search Are.na/",
+      "count": 1
+     }
+    ],
+    "small": []
+   },
+   "textColors": [
+    [
+     "rgb(51, 51, 51)",
+     15430
+    ],
+    [
+     "rgb(105, 105, 105)",
+     2466
+    ],
+    [
+     "rgb(0, 0, 0)",
+     1012
+    ],
+    [
+     "rgb(153, 153, 153)",
+     633
+    ],
+    [
+     "rgba(0, 0, 0, 0)",
+     570
+    ],
+    [
+     "rgb(255, 255, 255)",
+     336
+    ],
+    [
+     "rgb(35, 128, 32)",
+     75
+    ]
+   ],
+   "bgColors": [
+    [
+     "rgb(247, 247, 247)",
+     2710442
+    ],
+    [
+     "rgb(255, 255, 255)",
+     1981753
+    ],
+    [
+     "rgb(0, 7, 95)",
+     520904
+    ],
+    [
+     "rgb(237, 237, 237)",
+     169096
+    ],
+    [
+     "rgb(153, 153, 153)",
+     2987
+    ],
+    [
+     "rgb(51, 51, 51)",
+     1323
+    ],
+    [
+     "rgba(255, 255, 255, 0.95)",
+     1152
+    ],
+    [
+     "rgb(222, 222, 222)",
+     364
+    ]
+   ],
+   "bodyBg": "rgb(255, 255, 255)",
+   "htmlBg": "rgb(255, 255, 255)",
+   "maxWidths": [
+    [
+     "230px",
+     5
+    ],
+    [
+     "1510px",
+     1
+    ],
+    [
+     "350px",
+     1
+    ],
+    [
+     "1440px",
+     1
+    ]
+   ],
+   "firstParaWidth": 648,
+   "paraCharsPerLine": 81,
+   "sectionSpacing": [
+    [
+     "65px",
+     2
+    ],
+    [
+     "5px",
+     1
+    ]
+   ],
+   "radii": [
+    [
+     "img:0px",
+     17
+    ],
+    [
+     "btn:0px",
+     12
+    ],
+    [
+     "card/other:0px",
+     10
+    ],
+    [
+     "btn:3px",
+     4
+    ]
+   ],
+   "interactiveTransitions": [],
+   "mediaQueries": [
+    "(max-width: 520px)",
+    "(max-width: 900px)",
+    "(max-width: 1200px)",
+    "(max-width: 1800px)"
+   ],
+   "cssDurations": [
+    [
+     "150ms",
+     16
+    ],
+    [
+     "200ms",
+     8
+    ],
+    [
+     "0s",
+     6
+    ],
+    [
+     "250ms",
+     5
+    ],
+    [
+     "50ms",
+     5
+    ],
+    [
+     "240ms",
+     5
+    ],
+    [
+     "180ms",
+     4
+    ],
+    [
+     "125ms",
+     2
+    ],
+    [
+     "100ms",
+     2
+    ],
+    [
+     "120ms",
+     2
+    ]
+   ],
+   "cssEasings": [
+    [
+     "ease-out",
+     5
+    ],
+    [
+     "cubic-bezier(0.22, 1, 0.36, 1)",
+     5
+    ],
+    [
+     "ease",
+     4
+    ],
+    [
+     "cubic-bezier(0.16, 1, 0.3, 1)",
+     2
+    ],
+    [
+     "ease-in",
+     1
+    ],
+    [
+     "cubic-bezier(0, 1, 1, 1)",
+     1
+    ],
+    [
+     "linear",
+     1
+    ]
+   ],
+   "keyframes": 10,
+   "inaccessibleSheets": 0,
+   "breakpoints": [
+    "520px",
+    "900px",
+    "1200px",
+    "1800px"
+   ],
+   "rootVars": [],
+   "title": "About | Are.na",
+   "docWidth": 1440
+  }
+ }
+}

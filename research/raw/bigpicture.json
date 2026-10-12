@@ -1,0 +1,781 @@
+{
+ "url": "https://www.bigpicture.org/",
+ "widths": {
+  "390": {
+   "type": {
+    "h1": [],
+    "h2": [],
+    "h3": [
+     {
+      "family": "futura-lt-w01-book, sans-serif",
+      "weight": "700",
+      "size": "21px",
+      "lh": "normal",
+      "ls": "normal",
+      "color": "rgb(255, 255, 255)",
+      "tt": "none",
+      "sample": "January 24-26, 2022",
+      "count": 1
+     }
+    ],
+    "p": [
+     {
+      "family": "futura-lt-w01-light, sans-serif",
+      "weight": "400",
+      "size": "18px",
+      "lh": "28.8px",
+      "ls": "normal",
+      "color": "rgb(157, 177, 191)",
+      "tt": "none",
+      "sample": "Explore the collective journeys of a handful of BP",
+      "count": 11
+     },
+     {
+      "family": "futura-lt-w01-light, sans-serif",
+      "weight": "400",
+      "size": "20px",
+      "lh": "32px",
+      "ls": "normal",
+      "color": "rgb(157, 177, 191)",
+      "tt": "none",
+      "sample": "THE BPL NETWORK",
+      "count": 8
+     },
+     {
+      "family": "futura-lt-w01-light, sans-serif",
+      "weight": "400",
+      "size": "16px",
+      "lh": "25.6px",
+      "ls": "normal",
+      "color": "rgb(157, 177, 191)",
+      "tt": "none",
+      "sample": "Big Picture Learning puts on two widely attended c",
+      "count": 6
+     },
+     {
+      "family": "poppins-semibold, poppins, sans-serif",
+      "weight": "700",
+      "size": "16px",
+      "lh": "50px",
+      "ls": "normal",
+      "color": "rgb(15, 111, 18)",
+      "tt": "none",
+      "sample": "What We're About",
+      "count": 4
+     }
+    ],
+    "nav": [
+     {
+      "family": "poppins-semibold, poppins, sans-serif",
+      "weight": "700",
+      "size": "16px",
+      "lh": "22.4px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 238)",
+      "tt": "none",
+      "sample": "What We're About",
+      "count": 4
+     }
+    ],
+    "button": [
+     {
+      "family": "Arial, Helvetica, sans-serif",
+      "weight": "400",
+      "size": "10px",
+      "lh": "normal",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Visit the BPL Events Website",
+      "count": 1
+     },
+     {
+      "family": "Arial",
+      "weight": "400",
+      "size": "13.3333px",
+      "lh": "normal",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Subscribe",
+      "count": 1
+     }
+    ],
+    "small": [
+     {
+      "family": "futura-lt-w01-light, sans-serif",
+      "weight": "400",
+      "size": "18px",
+      "lh": "28.8px",
+      "ls": "normal",
+      "color": "rgb(157, 177, 191)",
+      "tt": "none",
+      "sample": "Who We Are",
+      "count": 9
+     },
+     {
+      "family": "futura-lt-w01-light, sans-serif",
+      "weight": "400",
+      "size": "18px",
+      "lh": "21.6px",
+      "ls": "normal",
+      "color": "rgb(157, 177, 191)",
+      "tt": "none",
+      "sample": "Visit the BPL T-Shirt Store!",
+      "count": 1
+     },
+     {
+      "family": "futura-lt-w01-light, sans-serif",
+      "weight": "400",
+      "size": "18px",
+      "lh": "25.2px",
+      "ls": "normal",
+      "color": "rgb(157, 177, 191)",
+      "tt": "none",
+      "sample": "​",
+      "count": 1
+     }
+    ]
+   },
+   "textColors": [
+    [
+     "rgb(43, 48, 50)",
+     2025
+    ],
+    [
+     "rgb(14, 46, 71)",
+     611
+    ],
+    [
+     "rgb(255, 255, 255)",
+     217
+    ],
+    [
+     "rgb(23, 166, 27)",
+     128
+    ],
+    [
+     "rgb(13, 33, 48)",
+     49
+    ],
+    [
+     "rgb(0, 0, 0)",
+     36
+    ],
+    [
+     "rgb(15, 111, 18)",
+     16
+    ],
+    [
+     "rgb(61, 155, 233)",
+     13
+    ]
+   ],
+   "bgColors": [
+    [
+     "rgb(255, 255, 255)",
+     5028528
+    ],
+    [
+     "rgb(161, 225, 162)",
+     1105710
+    ],
+    [
+     "rgba(255, 255, 255, 0.94)",
+     288120
+    ],
+    [
+     "rgba(255, 255, 255, 0)",
+     288120
+    ],
+    [
+     "rgb(43, 48, 50)",
+     288120
+    ],
+    [
+     "rgb(217, 27, 93)",
+     13905
+    ],
+    [
+     "rgb(15, 111, 18)",
+     1440
+    ]
+   ],
+   "bodyBg": "rgba(0, 0, 0, 0)",
+   "htmlBg": "rgba(0, 0, 0, 0)",
+   "maxWidths": [],
+   "firstParaWidth": 169,
+   "paraCharsPerLine": 21,
+   "sectionSpacing": [
+    [
+     "1px",
+     1
+    ]
+   ],
+   "radii": [
+    [
+     "img:0px",
+     16
+    ],
+    [
+     "btn:0px",
+     6
+    ],
+    [
+     "card/other:0px",
+     3
+    ],
+    [
+     "btn:24px",
+     1
+    ],
+    [
+     "btn:50px",
+     1
+    ],
+    [
+     "img:3px",
+     1
+    ],
+    [
+     "card/other:60px",
+     1
+    ],
+    [
+     "btn:60px",
+     1
+    ]
+   ],
+   "interactiveTransitions": [
+    [
+     "all, visibility 0.2s, 0s ease, ease",
+     1
+    ],
+    [
+     "border-color, background-color 0.4s, 0.4s ease, ease",
+     1
+    ]
+   ],
+   "mediaQueries": [],
+   "cssDurations": [
+    [
+     "0.2s",
+     42
+    ],
+    [
+     "500ms",
+     41
+    ],
+    [
+     "400ms",
+     41
+    ],
+    [
+     "0s",
+     32
+    ],
+    [
+     "0.8s",
+     9
+    ],
+    [
+     ".4s",
+     8
+    ],
+    [
+     "1s",
+     5
+    ],
+    [
+     "0.6s",
+     4
+    ],
+    [
+     "0.5s",
+     4
+    ],
+    [
+     "1.6s",
+     4
+    ]
+   ],
+   "cssEasings": [
+    [
+     "cubic-bezier(0.445, 0.05, 0.55, 0.95)",
+     41
+    ],
+    [
+     "cubic-bezier(.87, 0, .13, 1)",
+     16
+    ],
+    [
+     "ease",
+     14
+    ],
+    [
+     "ease-in",
+     13
+    ],
+    [
+     "linear",
+     7
+    ],
+    [
+     "cubic-bezier(0.83, 0, 0.17, 1)",
+     4
+    ],
+    [
+     "cubic-bezier(.37, 0, .63, 1)",
+     4
+    ],
+    [
+     "ease-out",
+     4
+    ],
+    [
+     "cubic-bezier(0, 0, 0.2, 1)",
+     4
+    ],
+    [
+     "cubic-bezier(0.12, 0, 0.39, 0)",
+     3
+    ]
+   ],
+   "keyframes": 16,
+   "inaccessibleSheets": 0,
+   "breakpoints": [],
+   "rootVars": [
+    "--section-max-width: 9999px",
+    "--wst-button-color-fill-primary: rgb(var(--color_48))",
+    "--wst-button-color-border-primary: rgb(var(--color_49))",
+    "--wst-button-color-text-primary: rgb(var(--color_50))",
+    "--wst-button-color-fill-primary-hover: rgb(var(--color_51))",
+    "--wst-button-color-border-primary-hover: rgb(var(--color_52))",
+    "--wst-button-color-text-primary-hover: rgb(var(--color_53))",
+    "--wst-button-color-fill-primary-disabled: rgb(var(--color_54))",
+    "--wst-button-color-border-primary-disabled: rgb(var(--color_55))",
+    "--wst-button-color-text-primary-disabled: rgb(var(--color_56))",
+    "--wst-button-color-fill-secondary: rgb(var(--color_57))",
+    "--wst-button-color-border-secondary: rgb(var(--color_58))",
+    "--wst-button-color-text-secondary: rgb(var(--color_59))",
+    "--wst-button-color-fill-secondary-hover: rgb(var(--color_60))",
+    "--wst-button-color-border-secondary-hover: rgb(var(--color_61))",
+    "--wst-button-color-text-secondary-hover: rgb(var(--color_62))",
+    "--wst-button-color-fill-secondary-disabled: rgb(var(--color_63))",
+    "--wst-button-color-border-secondary-disabled: rgb(var(--color_64))",
+    "--wst-button-color-text-secondary-disabled: rgb(var(--color_65))",
+    "--wst-color-fill-base-1: rgb(var(--color_36))",
+    "--wst-color-fill-base-2: rgb(var(--color_37))",
+    "--wst-color-fill-base-shade-1: rgb(var(--color_38))",
+    "--wst-color-fill-base-shade-2: rgb(var(--color_39))",
+    "--wst-color-fill-base-shade-3: rgb(var(--color_40))",
+    "--wst-color-fill-accent-1: rgb(var(--color_41))",
+    "--wst-color-fill-accent-2: rgb(var(--color_42))",
+    "--wst-color-fill-accent-3: rgb(var(--color_43))",
+    "--wst-color-fill-accent-4: rgb(var(--color_44))",
+    "--wst-color-fill-background-primary: rgb(var(--color_11))",
+    "--wst-color-fill-background-secondary: rgb(var(--color_12))",
+    "--wst-color-text-primary: rgb(var(--color_15))",
+    "--wst-color-text-secondary: rgb(var(--color_14))",
+    "--wst-color-action: rgb(var(--color_18))",
+    "--wst-color-disabled: rgb(var(--color_39))",
+    "--wst-color-title: rgb(var(--color_45))",
+    "--wst-color-subtitle: rgb(var(--color_46))",
+    "--wst-color-line: rgb(var(--color_47))",
+    "--wst-font-style-h2: var(--font_2)",
+    "--wst-font-style-h3: var(--font_3)",
+    "--wst-font-style-h4: var(--font_4)"
+   ],
+   "title": "Big Picture Learning | One Student at a Time",
+   "docWidth": 980
+  },
+  "1440": {
+   "type": {
+    "h1": [],
+    "h2": [],
+    "h3": [
+     {
+      "family": "futura-lt-w01-book, sans-serif",
+      "weight": "700",
+      "size": "21px",
+      "lh": "normal",
+      "ls": "normal",
+      "color": "rgb(255, 255, 255)",
+      "tt": "none",
+      "sample": "January 24-26, 2022",
+      "count": 1
+     }
+    ],
+    "p": [
+     {
+      "family": "futura-lt-w01-light, sans-serif",
+      "weight": "400",
+      "size": "18px",
+      "lh": "28.8px",
+      "ls": "normal",
+      "color": "rgb(157, 177, 191)",
+      "tt": "none",
+      "sample": "Explore the collective journeys of a handful of BP",
+      "count": 11
+     },
+     {
+      "family": "futura-lt-w01-light, sans-serif",
+      "weight": "400",
+      "size": "20px",
+      "lh": "32px",
+      "ls": "normal",
+      "color": "rgb(157, 177, 191)",
+      "tt": "none",
+      "sample": "THE BPL NETWORK",
+      "count": 8
+     },
+     {
+      "family": "futura-lt-w01-light, sans-serif",
+      "weight": "400",
+      "size": "16px",
+      "lh": "25.6px",
+      "ls": "normal",
+      "color": "rgb(157, 177, 191)",
+      "tt": "none",
+      "sample": "Big Picture Learning puts on two widely attended c",
+      "count": 6
+     },
+     {
+      "family": "poppins-semibold, poppins, sans-serif",
+      "weight": "700",
+      "size": "16px",
+      "lh": "50px",
+      "ls": "normal",
+      "color": "rgb(15, 111, 18)",
+      "tt": "none",
+      "sample": "What We're About",
+      "count": 4
+     }
+    ],
+    "nav": [
+     {
+      "family": "poppins-semibold, poppins, sans-serif",
+      "weight": "700",
+      "size": "16px",
+      "lh": "22.4px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 238)",
+      "tt": "none",
+      "sample": "What We're About",
+      "count": 4
+     }
+    ],
+    "button": [
+     {
+      "family": "Arial, Helvetica, sans-serif",
+      "weight": "400",
+      "size": "10px",
+      "lh": "normal",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Visit the BPL Events Website",
+      "count": 1
+     },
+     {
+      "family": "Arial",
+      "weight": "400",
+      "size": "13.3333px",
+      "lh": "normal",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Subscribe",
+      "count": 1
+     }
+    ],
+    "small": [
+     {
+      "family": "futura-lt-w01-light, sans-serif",
+      "weight": "400",
+      "size": "18px",
+      "lh": "28.8px",
+      "ls": "normal",
+      "color": "rgb(157, 177, 191)",
+      "tt": "none",
+      "sample": "Who We Are",
+      "count": 9
+     },
+     {
+      "family": "futura-lt-w01-light, sans-serif",
+      "weight": "400",
+      "size": "18px",
+      "lh": "21.6px",
+      "ls": "normal",
+      "color": "rgb(157, 177, 191)",
+      "tt": "none",
+      "sample": "Visit the BPL T-Shirt Store!",
+      "count": 1
+     },
+     {
+      "family": "futura-lt-w01-light, sans-serif",
+      "weight": "400",
+      "size": "18px",
+      "lh": "25.2px",
+      "ls": "normal",
+      "color": "rgb(157, 177, 191)",
+      "tt": "none",
+      "sample": "​",
+      "count": 1
+     }
+    ]
+   },
+   "textColors": [
+    [
+     "rgb(43, 48, 50)",
+     2025
+    ],
+    [
+     "rgb(14, 46, 71)",
+     611
+    ],
+    [
+     "rgb(255, 255, 255)",
+     217
+    ],
+    [
+     "rgb(23, 166, 27)",
+     128
+    ],
+    [
+     "rgb(13, 33, 48)",
+     49
+    ],
+    [
+     "rgb(0, 0, 0)",
+     36
+    ],
+    [
+     "rgb(15, 111, 18)",
+     16
+    ],
+    [
+     "rgb(61, 155, 233)",
+     13
+    ]
+   ],
+   "bgColors": [
+    [
+     "rgb(255, 255, 255)",
+     7162468
+    ],
+    [
+     "rgb(161, 225, 162)",
+     1596717
+    ],
+    [
+     "rgba(255, 255, 255, 0.94)",
+     423360
+    ],
+    [
+     "rgb(43, 48, 50)",
+     423360
+    ],
+    [
+     "rgba(255, 255, 255, 0)",
+     288120
+    ],
+    [
+     "rgb(217, 27, 93)",
+     13905
+    ],
+    [
+     "rgb(15, 111, 18)",
+     1440
+    ]
+   ],
+   "bodyBg": "rgba(0, 0, 0, 0)",
+   "htmlBg": "rgba(0, 0, 0, 0)",
+   "maxWidths": [],
+   "firstParaWidth": 169,
+   "paraCharsPerLine": 21,
+   "sectionSpacing": [
+    [
+     "1px",
+     1
+    ]
+   ],
+   "radii": [
+    [
+     "img:0px",
+     16
+    ],
+    [
+     "btn:0px",
+     6
+    ],
+    [
+     "card/other:0px",
+     3
+    ],
+    [
+     "btn:24px",
+     1
+    ],
+    [
+     "btn:50px",
+     1
+    ],
+    [
+     "img:3px",
+     1
+    ],
+    [
+     "card/other:60px",
+     1
+    ],
+    [
+     "btn:60px",
+     1
+    ]
+   ],
+   "interactiveTransitions": [
+    [
+     "all, visibility 0.2s, 0s ease, ease",
+     1
+    ],
+    [
+     "border-color, background-color 0.4s, 0.4s ease, ease",
+     1
+    ]
+   ],
+   "mediaQueries": [],
+   "cssDurations": [
+    [
+     "0.2s",
+     42
+    ],
+    [
+     "500ms",
+     41
+    ],
+    [
+     "400ms",
+     41
+    ],
+    [
+     "0s",
+     32
+    ],
+    [
+     "0.8s",
+     9
+    ],
+    [
+     ".4s",
+     8
+    ],
+    [
+     "1s",
+     5
+    ],
+    [
+     "0.6s",
+     4
+    ],
+    [
+     "0.5s",
+     4
+    ],
+    [
+     "1.6s",
+     4
+    ]
+   ],
+   "cssEasings": [
+    [
+     "cubic-bezier(0.445, 0.05, 0.55, 0.95)",
+     41
+    ],
+    [
+     "cubic-bezier(.87, 0, .13, 1)",
+     16
+    ],
+    [
+     "ease",
+     14
+    ],
+    [
+     "ease-in",
+     13
+    ],
+    [
+     "linear",
+     7
+    ],
+    [
+     "cubic-bezier(0.83, 0, 0.17, 1)",
+     4
+    ],
+    [
+     "cubic-bezier(.37, 0, .63, 1)",
+     4
+    ],
+    [
+     "ease-out",
+     4
+    ],
+    [
+     "cubic-bezier(0, 0, 0.2, 1)",
+     4
+    ],
+    [
+     "cubic-bezier(0.12, 0, 0.39, 0)",
+     3
+    ]
+   ],
+   "keyframes": 16,
+   "inaccessibleSheets": 0,
+   "breakpoints": [],
+   "rootVars": [
+    "--section-max-width: 9999px",
+    "--wst-button-color-fill-primary: rgb(var(--color_48))",
+    "--wst-button-color-border-primary: rgb(var(--color_49))",
+    "--wst-button-color-text-primary: rgb(var(--color_50))",
+    "--wst-button-color-fill-primary-hover: rgb(var(--color_51))",
+    "--wst-button-color-border-primary-hover: rgb(var(--color_52))",
+    "--wst-button-color-text-primary-hover: rgb(var(--color_53))",
+    "--wst-button-color-fill-primary-disabled: rgb(var(--color_54))",
+    "--wst-button-color-border-primary-disabled: rgb(var(--color_55))",
+    "--wst-button-color-text-primary-disabled: rgb(var(--color_56))",
+    "--wst-button-color-fill-secondary: rgb(var(--color_57))",
+    "--wst-button-color-border-secondary: rgb(var(--color_58))",
+    "--wst-button-color-text-secondary: rgb(var(--color_59))",
+    "--wst-button-color-fill-secondary-hover: rgb(var(--color_60))",
+    "--wst-button-color-border-secondary-hover: rgb(var(--color_61))",
+    "--wst-button-color-text-secondary-hover: rgb(var(--color_62))",
+    "--wst-button-color-fill-secondary-disabled: rgb(var(--color_63))",
+    "--wst-button-color-border-secondary-disabled: rgb(var(--color_64))",
+    "--wst-button-color-text-secondary-disabled: rgb(var(--color_65))",
+    "--wst-color-fill-base-1: rgb(var(--color_36))",
+    "--wst-color-fill-base-2: rgb(var(--color_37))",
+    "--wst-color-fill-base-shade-1: rgb(var(--color_38))",
+    "--wst-color-fill-base-shade-2: rgb(var(--color_39))",
+    "--wst-color-fill-base-shade-3: rgb(var(--color_40))",
+    "--wst-color-fill-accent-1: rgb(var(--color_41))",
+    "--wst-color-fill-accent-2: rgb(var(--color_42))",
+    "--wst-color-fill-accent-3: rgb(var(--color_43))",
+    "--wst-color-fill-accent-4: rgb(var(--color_44))",
+    "--wst-color-fill-background-primary: rgb(var(--color_11))",
+    "--wst-color-fill-background-secondary: rgb(var(--color_12))",
+    "--wst-color-text-primary: rgb(var(--color_15))",
+    "--wst-color-text-secondary: rgb(var(--color_14))",
+    "--wst-color-action: rgb(var(--color_18))",
+    "--wst-color-disabled: rgb(var(--color_39))",
+    "--wst-color-title: rgb(var(--color_45))",
+    "--wst-color-subtitle: rgb(var(--color_46))",
+    "--wst-color-line: rgb(var(--color_47))",
+    "--wst-font-style-h2: var(--font_2)",
+    "--wst-font-style-h3: var(--font_3)",
+    "--wst-font-style-h4: var(--font_4)"
+   ],
+   "title": "Big Picture Learning | One Student at a Time",
+   "docWidth": 1440
+  }
+ }
+}

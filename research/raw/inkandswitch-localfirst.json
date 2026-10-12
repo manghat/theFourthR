@@ -1,0 +1,487 @@
+{
+ "url": "https://www.inkandswitch.com/local-first/",
+ "widths": {
+  "390": {
+   "type": {
+    "h1": [
+     {
+      "family": "\"Merriweather Sans\", sans-serif",
+      "weight": "300",
+      "size": "32px",
+      "lh": "40px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Local-first software",
+      "count": 1
+     }
+    ],
+    "h2": [
+     {
+      "family": "\"Merriweather Sans\", sans-serif",
+      "weight": "400",
+      "size": "24px",
+      "lh": "32px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "You own your data, in spite of the cloud",
+      "count": 7
+     }
+    ],
+    "h3": [
+     {
+      "family": "\"Merriweather Sans\", sans-serif",
+      "weight": "400",
+      "size": "20px",
+      "lh": "28px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Motivation: collaboration and ownership",
+      "count": 18
+     }
+    ],
+    "p": [
+     {
+      "family": "Merriweather, serif",
+      "weight": "400",
+      "size": "16px",
+      "lh": "24px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Cloud apps like Google Docs and Trello are popular",
+      "count": 181
+     },
+     {
+      "family": "\"Merriweather Sans\", sans-serif",
+      "weight": "400",
+      "size": "13px",
+      "lh": "20px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "We will call these services “cloud apps,” but you ",
+      "count": 37
+     },
+     {
+      "family": "\"Merriweather Sans\", sans-serif",
+      "weight": "300",
+      "size": "16px",
+      "lh": "24px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Martin Kleppmann, Adam Wiggins, Peter van Hardenbe",
+      "count": 1
+     }
+    ],
+    "nav": [
+     {
+      "family": "\"Merriweather Sans\", sans-serif",
+      "weight": "400",
+      "size": "16px",
+      "lh": "24px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "1. No spinners: your work at your fingertips",
+      "count": 13
+     },
+     {
+      "family": "Merriweather, serif",
+      "weight": "400",
+      "size": "16px",
+      "lh": "24px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Ink & Switch",
+      "count": 5
+     },
+     {
+      "family": "\"Merriweather Sans\", sans-serif",
+      "weight": "400",
+      "size": "20px",
+      "lh": "28px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Motivation: collaboration and ownership",
+      "count": 5
+     },
+     {
+      "family": "\"Merriweather Sans\", sans-serif",
+      "weight": "400",
+      "size": "13px",
+      "lh": "24px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Martin Kleppmann",
+      "count": 4
+     }
+    ],
+    "button": [],
+    "small": [
+     {
+      "family": "\"Merriweather Sans\", sans-serif",
+      "weight": "400",
+      "size": "13px",
+      "lh": "20px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Server-to-server round-trip times between AWS data",
+      "count": 18
+     },
+     {
+      "family": "\"Merriweather Sans\", sans-serif",
+      "weight": "400",
+      "size": "13px",
+      "lh": "24px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "April 2019",
+      "count": 1
+     }
+    ]
+   },
+   "textColors": [
+    [
+     "rgb(0, 0, 0)",
+     78963
+    ],
+    [
+     "rgb(34, 170, 34)",
+     32
+    ],
+    [
+     "rgb(255, 136, 0)",
+     25
+    ],
+    [
+     "rgb(170, 34, 34)",
+     23
+    ]
+   ],
+   "bgColors": [
+    [
+     "rgb(242, 242, 242)",
+     2198790
+    ],
+    [
+     "rgb(252, 252, 252)",
+     241410
+    ],
+    [
+     "rgb(255, 255, 255)",
+     14972
+    ],
+    [
+     "rgba(0, 0, 0, 0.05)",
+     1114
+    ]
+   ],
+   "bodyBg": "rgb(252, 252, 252)",
+   "htmlBg": "rgba(0, 0, 0, 0)",
+   "maxWidths": [],
+   "firstParaWidth": 358,
+   "paraCharsPerLine": 45,
+   "sectionSpacing": [
+    [
+     "16px",
+     5
+    ],
+    [
+     "96px",
+     1
+    ]
+   ],
+   "radii": [
+    [
+     "img:4px",
+     18
+    ],
+    [
+     "card/other:4px",
+     10
+    ],
+    [
+     "img:0px",
+     1
+    ],
+    [
+     "card/other:0px",
+     1
+    ]
+   ],
+   "interactiveTransitions": [],
+   "mediaQueries": [
+    "only screen and (max-width: 40rem)",
+    "only screen and (max-width: 812px)",
+    "only screen and (max-width: 768px)",
+    "only screen and (max-width: 480px)",
+    "only screen and (min-width: 834px) and (max-height: 1194px) and (-webkit-min-device-pixel-ratio: 2)"
+   ],
+   "cssDurations": [],
+   "cssEasings": [],
+   "keyframes": 0,
+   "inaccessibleSheets": 0,
+   "breakpoints": [
+    "40rem",
+    "480px",
+    "768px",
+    "812px",
+    "834px",
+    "1194px"
+   ],
+   "rootVars": [],
+   "title": "Local-first software: You own your data, in spite of the cloud",
+   "docWidth": 390
+  },
+  "1440": {
+   "type": {
+    "h1": [
+     {
+      "family": "\"Merriweather Sans\", sans-serif",
+      "weight": "300",
+      "size": "32px",
+      "lh": "40px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Local-first software",
+      "count": 1
+     }
+    ],
+    "h2": [
+     {
+      "family": "\"Merriweather Sans\", sans-serif",
+      "weight": "400",
+      "size": "24px",
+      "lh": "32px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "You own your data, in spite of the cloud",
+      "count": 7
+     }
+    ],
+    "h3": [
+     {
+      "family": "\"Merriweather Sans\", sans-serif",
+      "weight": "400",
+      "size": "20px",
+      "lh": "28px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Motivation: collaboration and ownership",
+      "count": 18
+     }
+    ],
+    "p": [
+     {
+      "family": "Merriweather, serif",
+      "weight": "400",
+      "size": "16px",
+      "lh": "24px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Cloud apps like Google Docs and Trello are popular",
+      "count": 181
+     },
+     {
+      "family": "\"Merriweather Sans\", sans-serif",
+      "weight": "400",
+      "size": "13px",
+      "lh": "20px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "We will call these services “cloud apps,” but you ",
+      "count": 37
+     },
+     {
+      "family": "\"Merriweather Sans\", sans-serif",
+      "weight": "300",
+      "size": "16px",
+      "lh": "24px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Martin Kleppmann, Adam Wiggins, Peter van Hardenbe",
+      "count": 1
+     }
+    ],
+    "nav": [
+     {
+      "family": "\"Merriweather Sans\", sans-serif",
+      "weight": "400",
+      "size": "16px",
+      "lh": "24px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "1. No spinners: your work at your fingertips",
+      "count": 13
+     },
+     {
+      "family": "Merriweather, serif",
+      "weight": "400",
+      "size": "16px",
+      "lh": "24px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Ink & Switch",
+      "count": 5
+     },
+     {
+      "family": "\"Merriweather Sans\", sans-serif",
+      "weight": "400",
+      "size": "20px",
+      "lh": "28px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Motivation: collaboration and ownership",
+      "count": 5
+     },
+     {
+      "family": "\"Merriweather Sans\", sans-serif",
+      "weight": "400",
+      "size": "13px",
+      "lh": "24px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Martin Kleppmann",
+      "count": 4
+     }
+    ],
+    "button": [],
+    "small": [
+     {
+      "family": "\"Merriweather Sans\", sans-serif",
+      "weight": "400",
+      "size": "13px",
+      "lh": "20px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Server-to-server round-trip times between AWS data",
+      "count": 18
+     },
+     {
+      "family": "\"Merriweather Sans\", sans-serif",
+      "weight": "400",
+      "size": "13px",
+      "lh": "24px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "April 2019",
+      "count": 1
+     }
+    ]
+   },
+   "textColors": [
+    [
+     "rgb(0, 0, 0)",
+     78963
+    ],
+    [
+     "rgb(34, 170, 34)",
+     32
+    ],
+    [
+     "rgb(255, 136, 0)",
+     25
+    ],
+    [
+     "rgb(170, 34, 34)",
+     23
+    ]
+   ],
+   "bgColors": [
+    [
+     "rgb(242, 242, 242)",
+     1818074
+    ],
+    [
+     "rgb(252, 252, 252)",
+     551868
+    ],
+    [
+     "rgb(255, 255, 255)",
+     55283
+    ],
+    [
+     "rgba(0, 0, 0, 0.05)",
+     1114
+    ]
+   ],
+   "bodyBg": "rgb(252, 252, 252)",
+   "htmlBg": "rgba(0, 0, 0, 0)",
+   "maxWidths": [],
+   "firstParaWidth": 864,
+   "paraCharsPerLine": 108,
+   "sectionSpacing": [
+    [
+     "16px",
+     5
+    ],
+    [
+     "96px",
+     1
+    ]
+   ],
+   "radii": [
+    [
+     "img:4px",
+     18
+    ],
+    [
+     "card/other:4px",
+     10
+    ],
+    [
+     "img:0px",
+     1
+    ],
+    [
+     "card/other:0px",
+     1
+    ]
+   ],
+   "interactiveTransitions": [],
+   "mediaQueries": [
+    "only screen and (max-width: 40rem)",
+    "only screen and (max-width: 812px)",
+    "only screen and (max-width: 768px)",
+    "only screen and (max-width: 480px)",
+    "only screen and (min-width: 834px) and (max-height: 1194px) and (-webkit-min-device-pixel-ratio: 2)"
+   ],
+   "cssDurations": [],
+   "cssEasings": [],
+   "keyframes": 0,
+   "inaccessibleSheets": 0,
+   "breakpoints": [
+    "40rem",
+    "480px",
+    "768px",
+    "812px",
+    "834px",
+    "1194px"
+   ],
+   "rootVars": [],
+   "title": "Local-first software: You own your data, in spite of the cloud",
+   "docWidth": 1440
+  }
+ }
+}

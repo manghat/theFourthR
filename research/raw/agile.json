@@ -1,0 +1,139 @@
+{
+ "url": "https://agilemanifesto.org/",
+ "widths": {
+  "390": {
+   "type": {
+    "h1": [
+     {
+      "family": "Times",
+      "weight": "700",
+      "size": "32px",
+      "lh": "normal",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Manifesto for Agile Software Development",
+      "count": 1
+     }
+    ],
+    "h2": [],
+    "h3": [],
+    "p": [
+     {
+      "family": "Times",
+      "weight": "400",
+      "size": "16px",
+      "lh": "normal",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "We are uncovering better ways of developing\nsoftwa",
+      "count": 3
+     }
+    ],
+    "nav": [],
+    "button": [],
+    "small": []
+   },
+   "textColors": [
+    [
+     "rgb(0, 0, 0)",
+     703
+    ],
+    [
+     "rgb(0, 0, 238)",
+     618
+    ],
+    [
+     "rgb(128, 128, 128)",
+     176
+    ]
+   ],
+   "bgColors": [],
+   "bodyBg": "rgba(0, 0, 0, 0)",
+   "htmlBg": "rgba(0, 0, 0, 0)",
+   "maxWidths": [],
+   "firstParaWidth": 964,
+   "paraCharsPerLine": 121,
+   "sectionSpacing": [],
+   "radii": [],
+   "interactiveTransitions": [],
+   "mediaQueries": [],
+   "cssDurations": [],
+   "cssEasings": [],
+   "keyframes": 0,
+   "inaccessibleSheets": 0,
+   "breakpoints": [],
+   "rootVars": [],
+   "title": "Manifesto for Agile Software Development",
+   "docWidth": 980
+  },
+  "1440": {
+   "type": {
+    "h1": [
+     {
+      "family": "Times",
+      "weight": "700",
+      "size": "32px",
+      "lh": "normal",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Manifesto for Agile Software Development",
+      "count": 1
+     }
+    ],
+    "h2": [],
+    "h3": [],
+    "p": [
+     {
+      "family": "Times",
+      "weight": "400",
+      "size": "16px",
+      "lh": "normal",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "We are uncovering better ways of developing\nsoftwa",
+      "count": 3
+     }
+    ],
+    "nav": [],
+    "button": [],
+    "small": []
+   },
+   "textColors": [
+    [
+     "rgb(0, 0, 0)",
+     703
+    ],
+    [
+     "rgb(0, 0, 238)",
+     618
+    ],
+    [
+     "rgb(128, 128, 128)",
+     176
+    ]
+   ],
+   "bgColors": [],
+   "bodyBg": "rgba(0, 0, 0, 0)",
+   "htmlBg": "rgba(0, 0, 0, 0)",
+   "maxWidths": [],
+   "firstParaWidth": 1424,
+   "paraCharsPerLine": 178,
+   "sectionSpacing": [],
+   "radii": [],
+   "interactiveTransitions": [],
+   "mediaQueries": [],
+   "cssDurations": [],
+   "cssEasings": [],
+   "keyframes": 0,
+   "inaccessibleSheets": 0,
+   "breakpoints": [],
+   "rootVars": [],
+   "title": "Manifesto for Agile Software Development",
+   "docWidth": 1440
+  }
+ }
+}

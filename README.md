@@ -1,74 +1,78 @@
 # The Fourth R
 
-The manifesto site — *the R they left off the list: curiosity*.
+**Resist. Reform. Re-create. Reimagine.** A non-partisan manifesto for reimagining public
+institutions with the people who use them — starting with how we learn. Read it, sign it, pick a
+problem. Lives at `thefourthr.now`.
 
-Built to ticket 08 of the wayfinder map that lives in the separate `cocoroach` planning workspace
-(`.scratch/manifesto/`). **The words are not authored in this repo.** `COPY.md` over there is the
-authoritative source of every string this site ships — `src/content/*` is a transcription of it, not
-the original. If a word needs to change, change it in `COPY.md` first and note it in `JOURNAL.md`.
+The site is a document, not a landing page: a short manifesto with every factual claim sourced in
+the margin, fourteen open problems with prior art, and two ways to join: **sign** (public, if you
+choose — the stance) and **take a problem** (private — the work).
 
 ## Run it
 
 ```bash
-pnpm install
-cp .env.example .env.local     # fill in DATABASE_URL at minimum
-pnpm db:push                   # create the signups table
-pnpm dev
+pnpm install && pnpm dev        # http://localhost:3000
 ```
 
-Without `DATABASE_URL` the site still renders — `/signed` shows an empty roster and `/api/join`
-returns a clean 503 — so the manifesto is never blocked on infrastructure.
+Without a database the site still renders; signing returns a clear 503. To sign for real locally,
+copy `.env.example` to `.env.local` and fill it in, then `pnpm db:push` once to create the table.
 
-| Script | |
+| Command | What it does |
 |---|---|
-| `pnpm dev` | dev server |
-| `pnpm build` | placeholder check, then production build |
-| `pnpm typecheck` / `pnpm lint` | |
-| `pnpm db:generate` / `db:push` / `db:studio` | Drizzle |
+| `pnpm dev` | Dev server |
+| `pnpm build && pnpm start` | Production build + server |
+| `pnpm typecheck` / `pnpm lint` | Type and lint checks |
+| `pnpm db:push` | Create/update the `signups` table in `DATABASE_URL` |
+| `pnpm db:studio` | Browse signups |
 
-## Routes
+## Stack
 
-| Route | |
-|---|---|
-| `/` | manifesto (beats 1–8) + signature + inline join panel (`#join`) |
-| `/problems` | all fourteen problems, each with a stable anchor (`#tracing`, `#map-design`, …) |
-| `/signed` | the public roster — opted-in signers only |
-| `/privacy` | plain-language data page |
-| `/unsubscribe` | result page for the email unsubscribe link |
-| `/api/join` | POST — server-validated signup |
-| `/api/roster` | GET — public entries only, CDN-cached |
-| `/api/unsubscribe` | GET (link) and POST (RFC 8058 one-click) |
+Next.js 16 (App Router) · plain CSS with design tokens (`src/app/globals.css`, Tailwind only for
+its reset) · Drizzle + Neon Postgres · Resend (one transactional email) · Vercel Web Analytics
+(cookieless). Fonts are Newsreader and Public Sans, self-hosted by `next/font` (OFL). No animation
+libraries — all motion is CSS.
 
-## Things that are load-bearing, not incidental
+## Edit the words
 
-- **The hero is real, selectable HTML text.** The `<canvas>` behind it is decorative and
-  `aria-hidden`. A manifesto's job is to be read, quoted, screen-read and indexed — never put a word
-  of it in the canvas.
-- **Every control is a real `<input type="checkbox">`** behind a styled `<span>`. No click-handling
-  `div`s. The design prototype's consent tick had no form control, so a keyboard-only reader could
-  never submit; that is the bug this build exists to not repeat.
-- **The fund add-on and the `fund` piece are one piece of state**, not two kept in sync — the
-  checkbox reads and writes `pieces`, so they cannot drift apart. The server re-derives it too.
-- **Deselecting a piece clears its sub-selections**, on the client *and* in the schema transform, so
-  a hand-rolled POST cannot record a problem the signer never claimed.
-- **Nothing is fabricated.** No placeholder counts, no seeded names. If three people have signed,
-  the roster shows three.
-- **`referrer` and `utm_*` are disclosed on `/privacy`.** They are collected, so they are named.
-- **Only IBM Plex Mono skips preloading.** Measured: preloading it pushed LCP past 2.5s; dropping
-  Inter's preload made FCP worse (0.9s → 1.4s). Re-measure before changing either.
-- **The hero's `{" "}` separators are load-bearing** — without real spaces the three R-words have no
-  break opportunity and the line overflows below ~360px.
+Every string lives in `src/content/` — those files *are* the copy:
 
-## Before production
+- `manifesto.ts` — hero, the four clauses, principles, "what happens when you sign", and the
+  **numbered notes**. Inline markup: `*em*`, `**strong**`, and `[n]` for a note reference. If you add
+  a factual sentence, add a note with a source. That is the site's whole credibility.
+- `problems.ts` — the fourteen problems, their groups and prior-art links. Ids are stored in the
+  database; don't rename an existing id.
+- `join.ts` — the signing flow, errors, confirmation. `take.ts` — the "take a problem" form, its
+  "why we ask" lines, the AI note and the interview prompt. `email.ts` — the confirmation email.
+- `site.ts` — name, URL, signer, contact address, and `repoUrl` (set it when the work repo is
+  public; every "the work" link appears automatically).
 
-1. Fill `city` and `contactEmail` in `src/content/site.ts` — `pnpm build` refuses to build for
-   production (`VERCEL_ENV=production`) while any `[[PLACEHOLDER]]` remains.
-2. Provision Neon via the Vercel Marketplace → sets `DATABASE_URL`. Use the **pooled** URL.
-3. Resend: verify `thefourthr.now`, set `RESEND_API_KEY` and `EMAIL_FROM`. `SITE.contactEmail` is
-   the reply-to and must be monitored by a human — the page promises we'll email.
-4. `UNSUBSCRIBE_SECRET` — `openssl rand -base64 32`. Without it the confirmation email is skipped
-   rather than sent without a working unsubscribe.
-5. Point `thefourthr.now` at Vercel, `www` → apex, HTTPS enforced.
-6. Re-run Lighthouse against the deployed origin. Locally LCP measures **2.8s** on Lighthouse's
-   simulated 4G, above the 2.5s target; ~456ms of that is simulated TTFB against `next start`,
-   which edge-cached static HTML should cut.
+Design decisions and tokens: `DESIGN.md`. Every judgement call: `DECISIONS.md`. Open content
+questions: `CONTENT-GAPS.md`.
+
+## Deploy
+
+Vercel project `the-fourth-r` (`vercel.json` pins the Next.js preset).
+
+1. Environment variables (Production, and Preview if you want previews to sign):
+   `DATABASE_URL` (Neon pooled URL) · `UNSUBSCRIBE_SECRET` (`openssl rand -base64 32`) ·
+   `RESEND_API_KEY` + `EMAIL_FROM` (both, or the email is skipped — signing still works).
+2. `vercel deploy` for a preview; `vercel deploy --prod` for production.
+3. Domain: attach `thefourthr.now` in Vercel → Domains, then point DNS as Vercel instructs.
+4. Resend: verify the `thefourthr.now` sending domain (SPF/DKIM records), and make sure
+   `hello@thefourthr.now` actually receives mail — it's published on the page.
+5. Turn off Vercel Deployment Protection for Production, or strangers get a Vercel login wall.
+
+## How joining works
+
+1. `POST /api/sign` — name, email, city, public opt-in, consent. Insert-only: a second signature
+   with the same email never overwrites the first. Returns a signed token for step 2 and sends one
+   confirmation email.
+2. `POST /api/take` — one or two problems (or "other"), an account of relevant work, optional link,
+   hours a week, and whether it was hand-written. Two ways in: with the token from step 1 (linked to
+   the signature; email taken from it), or standalone from `/problems/take` with email + consent.
+   Rows go to the private `takes` table. Rows with `hand_written = true` must never be sent to an AI.
+3. `/api/unsubscribe` — signed one-click unsubscribe (RFC 8058); withdraws consent on both tables.
+
+Zod schemas in `src/lib/validate.ts` are shared by the routes; the forms use the zod-free
+`src/lib/limits.ts`. The public list (`/signed`) only ever shows first name, city and — if they
+ticked it — the name of the problem a public signer took. Never what anyone wrote.

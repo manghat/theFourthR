@@ -1,0 +1,735 @@
+{
+ "url": "https://hundred.org/",
+ "widths": {
+  "390": {
+   "type": {
+    "h1": [
+     {
+      "family": "\"Encode Sans\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "weight": "900",
+      "size": "40px",
+      "lh": "48px",
+      "ls": "0.4px",
+      "color": "rgb(255, 255, 255)",
+      "tt": "none",
+      "sample": "Working on an educational solution? Share your inn",
+      "count": 1
+     }
+    ],
+    "h2": [],
+    "h3": [
+     {
+      "family": "\"Encode Sans\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "weight": "900",
+      "size": "34px",
+      "lh": "40.8px",
+      "ls": "0.34px",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "890",
+      "count": 3
+     }
+    ],
+    "p": [
+     {
+      "family": "\"Encode Sans\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "weight": "400",
+      "size": "18px",
+      "lh": "27px",
+      "ls": "0.36px",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "HundrED is the world’s leading curator of impactfu",
+      "count": 10
+     },
+     {
+      "family": "\"Encode Sans\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "weight": "600",
+      "size": "18px",
+      "lh": "27px",
+      "ls": "0.36px",
+      "color": "rgb(255, 255, 255)",
+      "tt": "none",
+      "sample": "Open call Spotlight",
+      "count": 4
+     },
+     {
+      "family": "\"Encode Sans\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "weight": "900",
+      "size": "40px",
+      "lh": "48px",
+      "ls": "0.4px",
+      "color": "rgb(255, 255, 255)",
+      "tt": "none",
+      "sample": "Working on an educational solution? Share your inn",
+      "count": 1
+     },
+     {
+      "family": "\"Encode Sans\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "weight": "400",
+      "size": "14px",
+      "lh": "21px",
+      "ls": "0.36px",
+      "color": "rgb(255, 255, 255)",
+      "tt": "none",
+      "sample": "HundrED, a mission-driven organisation, transformi",
+      "count": 1
+     }
+    ],
+    "nav": [
+     {
+      "family": "\"Encode Sans\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "weight": "500",
+      "size": "16px",
+      "lh": "27px",
+      "ls": "0.36px",
+      "color": "rgb(255, 255, 255)",
+      "tt": "none",
+      "sample": "Login",
+      "count": 1
+     }
+    ],
+    "button": [
+     {
+      "family": "\"Encode Sans\", \"Helvetica Neue\", Arial, sans-serif",
+      "weight": "500",
+      "size": "16px",
+      "lh": "20.8px",
+      "ls": "0.32px",
+      "color": "rgb(255, 255, 255)",
+      "tt": "none",
+      "sample": "Apply for the 2028 Global Collection",
+      "count": 7
+     }
+    ],
+    "small": [
+     {
+      "family": "\"Encode Sans\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "weight": "400",
+      "size": "14px",
+      "lh": "21px",
+      "ls": "0.36px",
+      "color": "rgb(255, 255, 255)",
+      "tt": "none",
+      "sample": "HundrED, a mission-driven organisation, transformi",
+      "count": 1
+     }
+    ]
+   },
+   "textColors": [
+    [
+     "rgb(255, 255, 255)",
+     2396
+    ],
+    [
+     "rgb(0, 0, 0)",
+     2002
+    ]
+   ],
+   "bgColors": [
+    [
+     "rgb(0, 0, 0)",
+     1374179
+    ],
+    [
+     "rgb(241, 241, 241)",
+     805326
+    ],
+    [
+     "rgb(194, 194, 194)",
+     329612
+    ],
+    [
+     "rgba(0, 0, 0, 0.2)",
+     329160
+    ],
+    [
+     "rgba(0, 0, 0, 0.3)",
+     329160
+    ],
+    [
+     "rgb(17, 124, 150)",
+     186294
+    ],
+    [
+     "rgb(195, 47, 160)",
+     142973
+    ],
+    [
+     "rgb(255, 255, 255)",
+     7416
+    ]
+   ],
+   "bodyBg": "rgb(255, 255, 255)",
+   "htmlBg": "rgb(255, 255, 255)",
+   "maxWidths": [
+    [
+     "1440px",
+     13
+    ],
+    [
+     "520px",
+     2
+    ],
+    [
+     "700px",
+     1
+    ],
+    [
+     "864px",
+     1
+    ],
+    [
+     "820px",
+     1
+    ],
+    [
+     "500px",
+     1
+    ],
+    [
+     "150px",
+     1
+    ],
+    [
+     "300px",
+     1
+    ]
+   ],
+   "firstParaWidth": 318,
+   "paraCharsPerLine": 16,
+   "sectionSpacing": [
+    [
+     "32px",
+     10
+    ]
+   ],
+   "radii": [
+    [
+     "img:0px",
+     12
+    ],
+    [
+     "btn:6px",
+     9
+    ],
+    [
+     "card/other:4px",
+     9
+    ],
+    [
+     "card/other:0px",
+     5
+    ],
+    [
+     "btn:0px",
+     1
+    ]
+   ],
+   "interactiveTransitions": [
+    [
+     "opacity 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+     1
+    ]
+   ],
+   "mediaQueries": [
+    "(max-width: 1000px)",
+    "(max-width: 700px)",
+    "(max-width: 600px)",
+    "(max-width: 768px)",
+    "(min-width: 769px)",
+    "only screen and (min-width: 1001px)",
+    "screen and (max-width: 800px) and (orientation: landscape), screen and (max-height: 300px)",
+    "(max-width: 900px)",
+    "screen and (min-width: 0 \\0 )",
+    "only screen and (max-width: 1440px)",
+    "only screen and (max-width: 1000px)",
+    "only screen and (max-width: 600px)",
+    "only screen and (max-width: 700px)",
+    "(max-width: 344px), (max-width: 480px)",
+    "(max-width: 480px)",
+    "(max-width: 592px)",
+    "(min-width: 592px)",
+    "(max-width: 960px)",
+    "(max-width: 720px) and (max-width: 672px)",
+    "(max-width: 720px) and (min-width: 672px)",
+    "(max-width: 720px) and (max-height: 720px)",
+    "(max-width: 720px) and (min-height: 720px)",
+    "(max-width: 720px)",
+    "(max-width: 720px) and (max-height: 400px)",
+    "(min-width: 960px)"
+   ],
+   "cssDurations": [
+    [
+     "0s",
+     82
+    ],
+    [
+     "0.15s",
+     72
+    ],
+    [
+     "15ms",
+     28
+    ],
+    [
+     "75ms",
+     26
+    ],
+    [
+     "90ms",
+     21
+    ],
+    [
+     "0.12s",
+     21
+    ],
+    [
+     "0.25s",
+     15
+    ],
+    [
+     "225ms",
+     14
+    ],
+    [
+     "0.3s",
+     13
+    ],
+    [
+     "0.1s",
+     9
+    ]
+   ],
+   "cssEasings": [
+    [
+     "linear",
+     105
+    ],
+    [
+     "ease",
+     55
+    ],
+    [
+     "cubic-bezier(0.4, 0, 0.2, 1)",
+     35
+    ],
+    [
+     "cubic-bezier(0, 0, 0.2, 1)",
+     27
+    ],
+    [
+     "cubic-bezier(0.4, 0, 0.6, 1)",
+     17
+    ],
+    [
+     "ease-out",
+     9
+    ],
+    [
+     "ease-in-out",
+     6
+    ],
+    [
+     "cubic-bezier(0.4, 0, 1, 1)",
+     2
+    ],
+    [
+     "cubic-bezier(0.23, 1, 0.32, 1)",
+     1
+    ]
+   ],
+   "keyframes": 48,
+   "inaccessibleSheets": 0,
+   "breakpoints": [
+    "300px",
+    "344px",
+    "400px",
+    "480px",
+    "592px",
+    "600px",
+    "672px",
+    "700px",
+    "720px",
+    "768px",
+    "769px",
+    "800px",
+    "900px",
+    "960px",
+    "1000px",
+    "1001px",
+    "1440px"
+   ],
+   "rootVars": [],
+   "title": "HundrED",
+   "docWidth": 390
+  },
+  "1440": {
+   "type": {
+    "h1": [
+     {
+      "family": "\"Encode Sans\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "weight": "900",
+      "size": "50px",
+      "lh": "60px",
+      "ls": "0.5px",
+      "color": "rgb(255, 255, 255)",
+      "tt": "none",
+      "sample": "Working on an educational solution? Share your inn",
+      "count": 1
+     }
+    ],
+    "h2": [],
+    "h3": [
+     {
+      "family": "\"Encode Sans\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "weight": "900",
+      "size": "38px",
+      "lh": "45.6px",
+      "ls": "0.38px",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "890",
+      "count": 3
+     }
+    ],
+    "p": [
+     {
+      "family": "\"Encode Sans\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "weight": "400",
+      "size": "18px",
+      "lh": "27px",
+      "ls": "0.36px",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "HundrED is the world’s leading curator of impactfu",
+      "count": 10
+     },
+     {
+      "family": "\"Encode Sans\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "weight": "600",
+      "size": "18px",
+      "lh": "27px",
+      "ls": "0.36px",
+      "color": "rgb(255, 255, 255)",
+      "tt": "none",
+      "sample": "Open call Spotlight",
+      "count": 4
+     },
+     {
+      "family": "\"Encode Sans\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "weight": "900",
+      "size": "50px",
+      "lh": "60px",
+      "ls": "0.5px",
+      "color": "rgb(255, 255, 255)",
+      "tt": "none",
+      "sample": "Working on an educational solution? Share your inn",
+      "count": 1
+     },
+     {
+      "family": "\"Encode Sans\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "weight": "400",
+      "size": "14px",
+      "lh": "21px",
+      "ls": "0.36px",
+      "color": "rgb(255, 255, 255)",
+      "tt": "none",
+      "sample": "HundrED, a mission-driven organisation, transformi",
+      "count": 1
+     }
+    ],
+    "nav": [
+     {
+      "family": "\"Encode Sans\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "weight": "500",
+      "size": "16px",
+      "lh": "27px",
+      "ls": "0.36px",
+      "color": "rgb(255, 255, 255)",
+      "tt": "none",
+      "sample": "Foundation",
+      "count": 2
+     }
+    ],
+    "button": [
+     {
+      "family": "\"Encode Sans\", \"Helvetica Neue\", Arial, sans-serif",
+      "weight": "500",
+      "size": "16px",
+      "lh": "20.8px",
+      "ls": "0.32px",
+      "color": "rgb(255, 255, 255)",
+      "tt": "none",
+      "sample": "Apply for the 2028 Global Collection",
+      "count": 7
+     }
+    ],
+    "small": [
+     {
+      "family": "\"Encode Sans\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "weight": "400",
+      "size": "14px",
+      "lh": "21px",
+      "ls": "0.36px",
+      "color": "rgb(255, 255, 255)",
+      "tt": "none",
+      "sample": "HundrED, a mission-driven organisation, transformi",
+      "count": 1
+     }
+    ]
+   },
+   "textColors": [
+    [
+     "rgb(255, 255, 255)",
+     2451
+    ],
+    [
+     "rgb(0, 0, 0)",
+     2009
+    ]
+   ],
+   "bgColors": [
+    [
+     "rgb(0, 0, 0)",
+     2690217
+    ],
+    [
+     "rgb(241, 241, 241)",
+     2660500
+    ],
+    [
+     "rgba(0, 0, 0, 0.2)",
+     1296000
+    ],
+    [
+     "rgba(0, 0, 0, 0.3)",
+     1296000
+    ],
+    [
+     "rgb(194, 194, 194)",
+     590740
+    ],
+    [
+     "rgb(195, 47, 160)",
+     389566
+    ],
+    [
+     "rgb(17, 124, 150)",
+     389502
+    ],
+    [
+     "rgb(255, 255, 255)",
+     7416
+    ]
+   ],
+   "bodyBg": "rgb(255, 255, 255)",
+   "htmlBg": "rgb(255, 255, 255)",
+   "maxWidths": [
+    [
+     "1440px",
+     13
+    ],
+    [
+     "520px",
+     2
+    ],
+    [
+     "700px",
+     1
+    ],
+    [
+     "864px",
+     1
+    ],
+    [
+     "820px",
+     1
+    ],
+    [
+     "500px",
+     1
+    ],
+    [
+     "380px",
+     1
+    ],
+    [
+     "150px",
+     1
+    ]
+   ],
+   "firstParaWidth": 820,
+   "paraCharsPerLine": 33,
+   "sectionSpacing": [
+    [
+     "72px",
+     8
+    ],
+    [
+     "32px",
+     2
+    ]
+   ],
+   "radii": [
+    [
+     "img:0px",
+     12
+    ],
+    [
+     "card/other:4px",
+     10
+    ],
+    [
+     "btn:6px",
+     9
+    ],
+    [
+     "card/other:0px",
+     4
+    ],
+    [
+     "btn:0px",
+     1
+    ]
+   ],
+   "interactiveTransitions": [
+    [
+     "opacity 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+     1
+    ]
+   ],
+   "mediaQueries": [
+    "(max-width: 1000px)",
+    "(max-width: 700px)",
+    "(max-width: 600px)",
+    "(max-width: 768px)",
+    "(min-width: 769px)",
+    "only screen and (min-width: 1001px)",
+    "screen and (max-width: 800px) and (orientation: landscape), screen and (max-height: 300px)",
+    "(max-width: 900px)",
+    "screen and (min-width: 0 \\0 )",
+    "only screen and (max-width: 1440px)",
+    "only screen and (max-width: 1000px)",
+    "only screen and (max-width: 600px)",
+    "only screen and (max-width: 700px)",
+    "(max-width: 344px), (max-width: 480px)",
+    "(max-width: 480px)",
+    "(max-width: 592px)",
+    "(min-width: 592px)",
+    "(max-width: 960px)",
+    "(max-width: 720px) and (max-width: 672px)",
+    "(max-width: 720px) and (min-width: 672px)",
+    "(max-width: 720px) and (max-height: 720px)",
+    "(max-width: 720px) and (min-height: 720px)",
+    "(max-width: 720px)",
+    "(max-width: 720px) and (max-height: 400px)",
+    "(min-width: 960px)"
+   ],
+   "cssDurations": [
+    [
+     "0s",
+     82
+    ],
+    [
+     "0.15s",
+     72
+    ],
+    [
+     "15ms",
+     28
+    ],
+    [
+     "75ms",
+     26
+    ],
+    [
+     "90ms",
+     21
+    ],
+    [
+     "0.12s",
+     21
+    ],
+    [
+     "0.25s",
+     15
+    ],
+    [
+     "225ms",
+     14
+    ],
+    [
+     "0.3s",
+     13
+    ],
+    [
+     "0.1s",
+     9
+    ]
+   ],
+   "cssEasings": [
+    [
+     "linear",
+     105
+    ],
+    [
+     "ease",
+     55
+    ],
+    [
+     "cubic-bezier(0.4, 0, 0.2, 1)",
+     35
+    ],
+    [
+     "cubic-bezier(0, 0, 0.2, 1)",
+     27
+    ],
+    [
+     "cubic-bezier(0.4, 0, 0.6, 1)",
+     17
+    ],
+    [
+     "ease-out",
+     9
+    ],
+    [
+     "ease-in-out",
+     6
+    ],
+    [
+     "cubic-bezier(0.4, 0, 1, 1)",
+     2
+    ],
+    [
+     "cubic-bezier(0.23, 1, 0.32, 1)",
+     1
+    ]
+   ],
+   "keyframes": 48,
+   "inaccessibleSheets": 0,
+   "breakpoints": [
+    "300px",
+    "344px",
+    "400px",
+    "480px",
+    "592px",
+    "600px",
+    "672px",
+    "700px",
+    "720px",
+    "768px",
+    "769px",
+    "800px",
+    "900px",
+    "960px",
+    "1000px",
+    "1001px",
+    "1440px"
+   ],
+   "rootVars": [],
+   "title": "HundrED",
+   "docWidth": 1440
+  }
+ }
+}

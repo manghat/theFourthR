@@ -1,0 +1,903 @@
+{
+ "url": "https://teachforall.org/",
+ "widths": {
+  "390": {
+   "type": {
+    "h1": [],
+    "h2": [
+     {
+      "family": "Montserrat, sans-serif",
+      "weight": "700",
+      "size": "36px",
+      "lh": "44px",
+      "ls": "normal",
+      "color": "rgb(33, 37, 41)",
+      "tt": "none",
+      "sample": "Our Network",
+      "count": 2
+     }
+    ],
+    "h3": [
+     {
+      "family": "Montserrat, sans-serif",
+      "weight": "700",
+      "size": "26px",
+      "lh": "34px",
+      "ls": "normal",
+      "color": "rgb(255, 255, 255)",
+      "tt": "none",
+      "sample": "We envision a world where all children\nhave the ed",
+      "count": 2
+     }
+    ],
+    "p": [
+     {
+      "family": "Lato, Arial, system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "weight": "400",
+      "size": "18px",
+      "lh": "27px",
+      "ls": "normal",
+      "color": "rgb(33, 37, 41)",
+      "tt": "none",
+      "sample": "Teach For All’s global network spans six continent",
+      "count": 6
+     },
+     {
+      "family": "Montserrat, sans-serif",
+      "weight": "600",
+      "size": "20px",
+      "lh": "28px",
+      "ls": "normal",
+      "color": "rgb(33, 37, 41)",
+      "tt": "none",
+      "sample": "Our Purpose",
+      "count": 4
+     },
+     {
+      "family": "Lato, Arial, system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "weight": "400",
+      "size": "16px",
+      "lh": "24px",
+      "ls": "normal",
+      "color": "rgb(33, 37, 41)",
+      "tt": "none",
+      "sample": "The Teach For All network is developing collective",
+      "count": 4
+     },
+     {
+      "family": "Montserrat, sans-serif",
+      "weight": "700",
+      "size": "36px",
+      "lh": "44px",
+      "ls": "normal",
+      "color": "rgb(33, 37, 41)",
+      "tt": "none",
+      "sample": "Our Network",
+      "count": 2
+     }
+    ],
+    "nav": [],
+    "button": [
+     {
+      "family": "Montserrat, sans-serif",
+      "weight": "700",
+      "size": "18px",
+      "lh": "27px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "x",
+      "count": 65
+     },
+     {
+      "family": "Montserrat, sans-serif",
+      "weight": "700",
+      "size": "16px",
+      "lh": "24px",
+      "ls": "normal",
+      "color": "rgb(33, 37, 41)",
+      "tt": "none",
+      "sample": "Learn more",
+      "count": 7
+     },
+     {
+      "family": "Lato, Arial, system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "weight": "700",
+      "size": "18px",
+      "lh": "27px",
+      "ls": "normal",
+      "color": "rgb(33, 37, 41)",
+      "tt": "none",
+      "sample": "Learn more",
+      "count": 5
+     },
+     {
+      "family": "Lato, Arial, system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "weight": "700",
+      "size": "16px",
+      "lh": "24px",
+      "ls": "normal",
+      "color": "rgb(206, 70, 82)",
+      "tt": "none",
+      "sample": "Read our Privacy Policy to learn more.",
+      "count": 1
+     }
+    ],
+    "small": [
+     {
+      "family": "Lato, Arial, system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "weight": "400",
+      "size": "18px",
+      "lh": "27px",
+      "ls": "normal",
+      "color": "rgb(255, 255, 255)",
+      "tt": "none",
+      "sample": "We envision a world where all children\nhave the ed",
+      "count": 64
+     },
+     {
+      "family": "Lato, Arial, system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "weight": "400",
+      "size": "12.006px",
+      "lh": "18.009px",
+      "ls": "normal",
+      "color": "rgb(255, 255, 255)",
+      "tt": "none",
+      "sample": "© 2026 Teach For All - Privacy Policy  |  Financia",
+      "count": 1
+     }
+    ]
+   },
+   "textColors": [
+    [
+     "rgb(33, 37, 41)",
+     4435
+    ],
+    [
+     "rgb(35, 35, 35)",
+     2330
+    ],
+    [
+     "rgb(255, 255, 255)",
+     937
+    ],
+    [
+     "rgb(0, 0, 0)",
+     339
+    ],
+    [
+     "rgb(206, 70, 82)",
+     70
+    ],
+    [
+     "rgb(151, 194, 194)",
+     65
+    ],
+    [
+     "rgb(77, 77, 77)",
+     2
+    ]
+   ],
+   "bgColors": [
+    [
+     "rgb(255, 255, 255)",
+     9247892
+    ],
+    [
+     "rgb(230, 240, 241)",
+     755816
+    ],
+    [
+     "rgb(51, 51, 51)",
+     460718
+    ],
+    [
+     "rgb(151, 194, 194)",
+     163032
+    ],
+    [
+     "rgb(249, 237, 224)",
+     125241
+    ],
+    [
+     "rgb(246, 222, 224)",
+     116457
+    ],
+    [
+     "rgb(237, 237, 237)",
+     116457
+    ],
+    [
+     "rgb(36, 42, 51)",
+     79106
+    ]
+   ],
+   "bodyBg": "rgb(255, 255, 255)",
+   "htmlBg": "rgba(0, 0, 0, 0)",
+   "maxWidths": [
+    [
+     "78px",
+     4
+    ],
+    [
+     "40px",
+     1
+    ]
+   ],
+   "firstParaWidth": 318,
+   "paraCharsPerLine": 32,
+   "sectionSpacing": [
+    [
+     "24px",
+     2
+    ]
+   ],
+   "radii": [
+    [
+     "btn:48px",
+     80
+    ],
+    [
+     "img:0px",
+     80
+    ],
+    [
+     "card/other:0px",
+     42
+    ],
+    [
+     "btn:0px",
+     8
+    ],
+    [
+     "card/other:50%",
+     4
+    ],
+    [
+     "btn:24px",
+     2
+    ],
+    [
+     "card/other:30px",
+     1
+    ],
+    [
+     "btn:50%",
+     1
+    ],
+    [
+     "btn:80px",
+     1
+    ],
+    [
+     "btn:6px",
+     1
+    ]
+   ],
+   "interactiveTransitions": [
+    [
+     "color, background-color, border-color, b 0.15s, 0.15s, 0.15s, 0.15s ease-in-out, ease-in-out, ease-in-out, ease-in-out",
+     78
+    ],
+    [
+     "background-color 0.15s ease-in-out",
+     42
+    ],
+    [
+     "color, background-color, border-color 0.15s, 0.15s, 0.15s ease-in-out, ease-in-out, ease-in-out",
+     37
+    ],
+    [
+     "all 0.2s ease-in-out",
+     10
+    ],
+    [
+     "box-shadow 0.15s ease-in-out",
+     1
+    ],
+    [
+     "visibility, opacity 0s, 0.5s linear, linear",
+     1
+    ]
+   ],
+   "mediaQueries": [
+    "screen and (max-width: 600px)",
+    "screen and (max-width: 576px)",
+    "(min-width: 576px) and (max-width: 992px)",
+    "(min-width: 992px) and (max-width: 1200px)",
+    "(min-width: 1200px)",
+    "(min-width: 576px)",
+    "(min-width: 768px)",
+    "(min-width: 992px)",
+    "(min-width: 1400px)",
+    "(max-width: 575.98px)",
+    "(max-width: 767.98px)",
+    "(max-width: 991.98px)",
+    "(max-width: 1199.98px)",
+    "(max-width: 1399.98px)",
+    "(max-width: 575.98px) and (prefers-reduced-motion: reduce)",
+    "(max-width: 767.98px) and (prefers-reduced-motion: reduce)",
+    "(max-width: 991.98px) and (prefers-reduced-motion: reduce)",
+    "(max-width: 1199.98px) and (prefers-reduced-motion: reduce)",
+    "(max-width: 1399.98px) and (prefers-reduced-motion: reduce)",
+    "(min-width: 992px) and (min-width: 1200px)",
+    "(min-width: 992px) and (prefers-reduced-motion: reduce)",
+    "(min-width: 768px) and (max-width: 991.98px)"
+   ],
+   "cssDurations": [
+    [
+     "0.2s",
+     66
+    ],
+    [
+     "0.15s",
+     27
+    ],
+    [
+     "0s",
+     9
+    ],
+    [
+     "0.3s",
+     9
+    ],
+    [
+     "0.4s",
+     8
+    ],
+    [
+     "0.35s",
+     4
+    ],
+    [
+     "400ms",
+     4
+    ],
+    [
+     "0.5s",
+     3
+    ],
+    [
+     "0.6s",
+     3
+    ],
+    [
+     "1.2s",
+     2
+    ]
+   ],
+   "cssEasings": [
+    [
+     "ease-in-out",
+     104
+    ],
+    [
+     "linear",
+     9
+    ],
+    [
+     "ease-out",
+     3
+    ],
+    [
+     "ease",
+     2
+    ],
+    [
+     "cubic-bezier(0.76, 0, 0.24, 1)",
+     1
+    ]
+   ],
+   "keyframes": 19,
+   "inaccessibleSheets": 5,
+   "breakpoints": [
+    "575.98px",
+    "576px",
+    "600px",
+    "767.98px",
+    "768px",
+    "991.98px",
+    "992px",
+    "1199.98px",
+    "1200px",
+    "1399.98px",
+    "1400px"
+   ],
+   "rootVars": [
+    "--sk-size: 40px",
+    "--sk-color: #333",
+    "--bs-body-color-rgb: 33,37,41",
+    "--bs-font-sans-serif: \"Lato\",Arial,system-ui,-apple-system,\"Segoe UI\",Roboto,\"Helv",
+    "--bs-font-monospace: SFMono-Regular,Menlo,Monaco,Consolas,\"Liberation Mono\",\"Cour",
+    "--bs-body-font-family: var(--bs-font-sans-serif)",
+    "--bs-body-font-size: 1.125rem",
+    "--bs-body-font-weight: 400",
+    "--bs-body-color: #212529",
+    "--bs-border-width: 1px",
+    "--bs-border-color: #dee2e6",
+    "--bs-border-color-translucent: rgba(0,0,0,0.175)",
+    "--bs-border-radius: 0.375rem",
+    "--bs-border-radius-sm: 0.25rem",
+    "--bs-border-radius-lg: 0.5rem",
+    "--bs-border-radius-xl: 1rem",
+    "--bs-border-radius-2xl: 2rem",
+    "--bs-border-radius-pill: 50rem",
+    "--bs-link-color: #ce4652",
+    "--bs-link-hover-color: #a53842",
+    "--bs-code-color: #d63384"
+   ],
+   "title": "Teach For All",
+   "docWidth": 402
+  },
+  "1440": {
+   "type": {
+    "h1": [],
+    "h2": [
+     {
+      "family": "Montserrat, sans-serif",
+      "weight": "700",
+      "size": "36px",
+      "lh": "44px",
+      "ls": "normal",
+      "color": "rgb(33, 37, 41)",
+      "tt": "none",
+      "sample": "Utility Menu",
+      "count": 4
+     }
+    ],
+    "h3": [
+     {
+      "family": "Montserrat, sans-serif",
+      "weight": "700",
+      "size": "26px",
+      "lh": "44px",
+      "ls": "normal",
+      "color": "rgb(255, 255, 255)",
+      "tt": "none",
+      "sample": "We envision a world where all children\nhave the ed",
+      "count": 2
+     }
+    ],
+    "p": [
+     {
+      "family": "Lato, Arial, system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "weight": "400",
+      "size": "18px",
+      "lh": "27px",
+      "ls": "normal",
+      "color": "rgb(33, 37, 41)",
+      "tt": "none",
+      "sample": "Teach For All’s global network spans six continent",
+      "count": 6
+     },
+     {
+      "family": "Montserrat, sans-serif",
+      "weight": "600",
+      "size": "20px",
+      "lh": "28px",
+      "ls": "normal",
+      "color": "rgb(33, 37, 41)",
+      "tt": "none",
+      "sample": "Our Purpose",
+      "count": 4
+     },
+     {
+      "family": "Lato, Arial, system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "weight": "400",
+      "size": "16px",
+      "lh": "24px",
+      "ls": "normal",
+      "color": "rgb(33, 37, 41)",
+      "tt": "none",
+      "sample": "The Teach For All network is developing collective",
+      "count": 4
+     },
+     {
+      "family": "Montserrat, sans-serif",
+      "weight": "700",
+      "size": "36px",
+      "lh": "44px",
+      "ls": "normal",
+      "color": "rgb(33, 37, 41)",
+      "tt": "none",
+      "sample": "Our Network",
+      "count": 2
+     }
+    ],
+    "nav": [
+     {
+      "family": "Montserrat, sans-serif",
+      "weight": "500",
+      "size": "18px",
+      "lh": "27px",
+      "ls": "normal",
+      "color": "rgb(255, 255, 255)",
+      "tt": "none",
+      "sample": "Our Purpose",
+      "count": 5
+     },
+     {
+      "family": "Montserrat, sans-serif",
+      "weight": "700",
+      "size": "16.002px",
+      "lh": "20.0025px",
+      "ls": "normal",
+      "color": "rgb(33, 37, 41)",
+      "tt": "none",
+      "sample": "News & Press",
+      "count": 3
+     },
+     {
+      "family": "Lato, Arial, system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "weight": "500",
+      "size": "18px",
+      "lh": "27px",
+      "ls": "normal",
+      "color": "rgb(255, 255, 255)",
+      "tt": "none",
+      "sample": "Search",
+      "count": 1
+     }
+    ],
+    "button": [
+     {
+      "family": "Lato, Arial, system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "weight": "700",
+      "size": "18px",
+      "lh": "27px",
+      "ls": "normal",
+      "color": "rgb(33, 37, 41)",
+      "tt": "none",
+      "sample": "Learn more",
+      "count": 5
+     },
+     {
+      "family": "Montserrat, sans-serif",
+      "weight": "700",
+      "size": "16.002px",
+      "lh": "20.0025px",
+      "ls": "normal",
+      "color": "rgb(33, 37, 41)",
+      "tt": "none",
+      "sample": "News & Press",
+      "count": 3
+     },
+     {
+      "family": "Montserrat, sans-serif",
+      "weight": "700",
+      "size": "18px",
+      "lh": "27px",
+      "ls": "normal",
+      "color": "rgb(255, 255, 255)",
+      "tt": "none",
+      "sample": "See All",
+      "count": 2
+     },
+     {
+      "family": "Lato, Arial, system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "weight": "500",
+      "size": "18px",
+      "lh": "27px",
+      "ls": "normal",
+      "color": "rgb(255, 255, 255)",
+      "tt": "none",
+      "sample": "Search",
+      "count": 1
+     }
+    ],
+    "small": [
+     {
+      "family": "Lato, Arial, system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "weight": "400",
+      "size": "18px",
+      "lh": "27px",
+      "ls": "normal",
+      "color": "rgb(255, 255, 255)",
+      "tt": "none",
+      "sample": "We envision a world where all children\nhave the ed",
+      "count": 64
+     },
+     {
+      "family": "Lato, Arial, system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "weight": "400",
+      "size": "14px",
+      "lh": "21px",
+      "ls": "normal",
+      "color": "rgb(255, 255, 255)",
+      "tt": "none",
+      "sample": "© 2026 Teach For All - Privacy Policy  |  Financia",
+      "count": 1
+     }
+    ]
+   },
+   "textColors": [
+    [
+     "rgb(33, 37, 41)",
+     4475
+    ],
+    [
+     "rgb(35, 35, 35)",
+     2330
+    ],
+    [
+     "rgb(102, 102, 102)",
+     2028
+    ],
+    [
+     "rgb(255, 255, 255)",
+     1017
+    ],
+    [
+     "rgb(206, 70, 82)",
+     70
+    ],
+    [
+     "rgb(151, 194, 194)",
+     65
+    ],
+    [
+     "rgb(77, 77, 77)",
+     2
+    ]
+   ],
+   "bgColors": [
+    [
+     "rgb(255, 255, 255)",
+     12248544
+    ],
+    [
+     "rgb(230, 240, 241)",
+     2312130
+    ],
+    [
+     "rgb(51, 51, 51)",
+     675405
+    ],
+    [
+     "rgb(151, 194, 194)",
+     286065
+    ],
+    [
+     "rgb(234, 234, 234)",
+     202500
+    ],
+    [
+     "rgb(237, 237, 237)",
+     182955
+    ],
+    [
+     "rgb(36, 42, 51)",
+     133920
+    ],
+    [
+     "rgb(246, 222, 224)",
+     108075
+    ]
+   ],
+   "bodyBg": "rgb(255, 255, 255)",
+   "htmlBg": "rgba(0, 0, 0, 0)",
+   "maxWidths": [
+    [
+     "1320px",
+     12
+    ],
+    [
+     "78px",
+     3
+    ],
+    [
+     "600px",
+     2
+    ],
+    [
+     "40px",
+     1
+    ]
+   ],
+   "firstParaWidth": 258,
+   "paraCharsPerLine": 26,
+   "sectionSpacing": [
+    [
+     "48px",
+     2
+    ]
+   ],
+   "radii": [
+    [
+     "img:0px",
+     78
+    ],
+    [
+     "btn:48px",
+     76
+    ],
+    [
+     "card/other:0px",
+     36
+    ],
+    [
+     "btn:0px",
+     9
+    ],
+    [
+     "btn:24px",
+     2
+    ],
+    [
+     "card/other:30px",
+     1
+    ],
+    [
+     "btn:50%",
+     1
+    ],
+    [
+     "card/other:50%",
+     1
+    ],
+    [
+     "btn:80px",
+     1
+    ],
+    [
+     "btn:6px",
+     1
+    ]
+   ],
+   "interactiveTransitions": [
+    [
+     "color, background-color, border-color, b 0.15s, 0.15s, 0.15s, 0.15s ease-in-out, ease-in-out, ease-in-out, ease-in-out",
+     76
+    ],
+    [
+     "background-color 0.15s ease-in-out",
+     42
+    ],
+    [
+     "color, background-color, border-color 0.15s, 0.15s, 0.15s ease-in-out, ease-in-out, ease-in-out",
+     37
+    ],
+    [
+     "all 0.2s ease-in-out",
+     9
+    ],
+    [
+     "box-shadow 0.15s ease-in-out",
+     1
+    ],
+    [
+     "visibility, opacity 0s, 0.5s linear, linear",
+     1
+    ]
+   ],
+   "mediaQueries": [
+    "screen and (max-width: 600px)",
+    "screen and (max-width: 576px)",
+    "(min-width: 576px) and (max-width: 992px)",
+    "(min-width: 992px) and (max-width: 1200px)",
+    "(min-width: 1200px)",
+    "(min-width: 576px)",
+    "(min-width: 768px)",
+    "(min-width: 992px)",
+    "(min-width: 1400px)",
+    "(max-width: 575.98px)",
+    "(max-width: 767.98px)",
+    "(max-width: 991.98px)",
+    "(max-width: 1199.98px)",
+    "(max-width: 1399.98px)",
+    "(max-width: 575.98px) and (prefers-reduced-motion: reduce)",
+    "(max-width: 767.98px) and (prefers-reduced-motion: reduce)",
+    "(max-width: 991.98px) and (prefers-reduced-motion: reduce)",
+    "(max-width: 1199.98px) and (prefers-reduced-motion: reduce)",
+    "(max-width: 1399.98px) and (prefers-reduced-motion: reduce)",
+    "(min-width: 992px) and (min-width: 1200px)",
+    "(min-width: 992px) and (prefers-reduced-motion: reduce)",
+    "(min-width: 768px) and (max-width: 991.98px)"
+   ],
+   "cssDurations": [
+    [
+     "0.2s",
+     66
+    ],
+    [
+     "0.15s",
+     27
+    ],
+    [
+     "0s",
+     9
+    ],
+    [
+     "0.3s",
+     9
+    ],
+    [
+     "0.4s",
+     8
+    ],
+    [
+     "0.35s",
+     4
+    ],
+    [
+     "400ms",
+     4
+    ],
+    [
+     "0.5s",
+     3
+    ],
+    [
+     "0.6s",
+     3
+    ],
+    [
+     "1.2s",
+     2
+    ]
+   ],
+   "cssEasings": [
+    [
+     "ease-in-out",
+     104
+    ],
+    [
+     "linear",
+     9
+    ],
+    [
+     "ease-out",
+     3
+    ],
+    [
+     "ease",
+     2
+    ],
+    [
+     "cubic-bezier(0.76, 0, 0.24, 1)",
+     1
+    ]
+   ],
+   "keyframes": 19,
+   "inaccessibleSheets": 5,
+   "breakpoints": [
+    "575.98px",
+    "576px",
+    "600px",
+    "767.98px",
+    "768px",
+    "991.98px",
+    "992px",
+    "1199.98px",
+    "1200px",
+    "1399.98px",
+    "1400px"
+   ],
+   "rootVars": [
+    "--sk-size: 40px",
+    "--sk-color: #333",
+    "--bs-body-color-rgb: 33,37,41",
+    "--bs-font-sans-serif: \"Lato\",Arial,system-ui,-apple-system,\"Segoe UI\",Roboto,\"Helv",
+    "--bs-font-monospace: SFMono-Regular,Menlo,Monaco,Consolas,\"Liberation Mono\",\"Cour",
+    "--bs-body-font-family: var(--bs-font-sans-serif)",
+    "--bs-body-font-size: 1.125rem",
+    "--bs-body-font-weight: 400",
+    "--bs-body-color: #212529",
+    "--bs-border-width: 1px",
+    "--bs-border-color: #dee2e6",
+    "--bs-border-color-translucent: rgba(0,0,0,0.175)",
+    "--bs-border-radius: 0.375rem",
+    "--bs-border-radius-sm: 0.25rem",
+    "--bs-border-radius-lg: 0.5rem",
+    "--bs-border-radius-xl: 1rem",
+    "--bs-border-radius-2xl: 2rem",
+    "--bs-border-radius-pill: 50rem",
+    "--bs-link-color: #ce4652",
+    "--bs-link-hover-color: #a53842",
+    "--bs-code-color: #d63384"
+   ],
+   "title": "Teach For All",
+   "docWidth": 1440
+  }
+ }
+}

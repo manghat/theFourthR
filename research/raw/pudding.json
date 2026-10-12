@@ -1,0 +1,663 @@
+{
+ "url": "https://pudding.cool/",
+ "widths": {
+  "390": {
+   "type": {
+    "h1": [],
+    "h2": [],
+    "h3": [
+     {
+      "family": "\"Gooper SemiCondensed\", \"Iowan Old Style\", \"Times New Roman\", Times, serif",
+      "weight": "500",
+      "size": "24px",
+      "lh": "24px",
+      "ls": "-0.8px",
+      "color": "rgb(38, 38, 38)",
+      "tt": "none",
+      "sample": "life after death?",
+      "count": 27
+     }
+    ],
+    "p": [
+     {
+      "family": "\"Atlas Typewriter\", Menlo, Consolas, Monaco, monospace",
+      "weight": "400",
+      "size": "14px",
+      "lh": "19.6px",
+      "ls": "normal",
+      "color": "rgb(38, 38, 38)",
+      "tt": "uppercase",
+      "sample": "#225",
+      "count": 54
+     },
+     {
+      "family": "\"Atlas Grotesk\", -apple-system, \"system-ui\", Helvetica, Arial, sans-serif",
+      "weight": "400",
+      "size": "16px",
+      "lh": "22.4px",
+      "ls": "normal",
+      "color": "rgb(109, 109, 109)",
+      "tt": "none",
+      "sample": "A room of thousands of humans wrestling with what ",
+      "count": 27
+     },
+     {
+      "family": "\"Atlas Grotesk\", -apple-system, \"system-ui\", Helvetica, Arial, sans-serif",
+      "weight": "400",
+      "size": "14px",
+      "lh": "19.6px",
+      "ls": "normal",
+      "color": "rgb(38, 38, 38)",
+      "tt": "none",
+      "sample": "Support us on Patreon",
+      "count": 4
+     },
+     {
+      "family": "\"Gooper SemiCondensed\", \"Iowan Old Style\", \"Times New Roman\", Times, serif",
+      "weight": "700",
+      "size": "16px",
+      "lh": "16px",
+      "ls": "normal",
+      "color": "rgb(38, 38, 38)",
+      "tt": "none",
+      "sample": "Get The Pudding in your inbox:",
+      "count": 2
+     }
+    ],
+    "nav": [
+     {
+      "family": "\"Atlas Grotesk\", -apple-system, \"system-ui\", Helvetica, Arial, sans-serif",
+      "weight": "400",
+      "size": "16px",
+      "lh": "22.4px",
+      "ls": "normal",
+      "color": "rgb(255, 255, 255)",
+      "tt": "none",
+      "sample": "BlueSky",
+      "count": 9
+     }
+    ],
+    "button": [
+     {
+      "family": "\"Atlas Typewriter\", Menlo, Consolas, Monaco, monospace",
+      "weight": "400",
+      "size": "12px",
+      "lh": "13.8px",
+      "ls": "normal",
+      "color": "rgb(255, 255, 255)",
+      "tt": "uppercase",
+      "sample": "Load More Stories",
+      "count": 1
+     }
+    ],
+    "small": [
+     {
+      "family": "\"Atlas Grotesk\", -apple-system, \"system-ui\", Helvetica, Arial, sans-serif",
+      "weight": "400",
+      "size": "14px",
+      "lh": "19.6px",
+      "ls": "normal",
+      "color": "rgb(38, 38, 38)",
+      "tt": "none",
+      "sample": "Support us on Patreon",
+      "count": 4
+     },
+     {
+      "family": "\"Atlas Typewriter\", Menlo, Consolas, Monaco, monospace",
+      "weight": "400",
+      "size": "12px",
+      "lh": "16.8px",
+      "ls": "normal",
+      "color": "rgb(38, 38, 38)",
+      "tt": "uppercase",
+      "sample": "About Us",
+      "count": 2
+     }
+    ]
+   },
+   "textColors": [
+    [
+     "rgb(109, 109, 109)",
+     1785
+    ],
+    [
+     "rgb(38, 38, 38)",
+     1513
+    ],
+    [
+     "rgb(255, 255, 255)",
+     111
+    ],
+    [
+     "rgb(0, 0, 0)",
+     72
+    ]
+   ],
+   "bgColors": [
+    [
+     "rgb(38, 38, 38)",
+     326590
+    ],
+    [
+     "rgb(154, 76, 173)",
+     128164
+    ],
+    [
+     "rgb(251, 205, 81)",
+     128164
+    ],
+    [
+     "rgb(246, 147, 255)",
+     128164
+    ],
+    [
+     "rgb(230, 143, 51)",
+     128164
+    ],
+    [
+     "rgb(240, 228, 168)",
+     128164
+    ],
+    [
+     "rgb(76, 130, 184)",
+     128164
+    ],
+    [
+     "rgb(181, 22, 112)",
+     128164
+    ]
+   ],
+   "bodyBg": "rgb(255, 255, 255)",
+   "htmlBg": "rgba(0, 0, 0, 0)",
+   "maxWidths": [
+    [
+     "1280px",
+     4
+    ],
+    [
+     "150px",
+     2
+    ],
+    [
+     "160px",
+     2
+    ],
+    [
+     "180px",
+     2
+    ],
+    [
+     "256px",
+     1
+    ],
+    [
+     "100px",
+     1
+    ],
+    [
+     "360px",
+     1
+    ],
+    [
+     "120px",
+     1
+    ]
+   ],
+   "firstParaWidth": 0,
+   "paraCharsPerLine": 0,
+   "sectionSpacing": [
+    [
+     "16px",
+     2
+    ],
+    [
+     "32px",
+     1
+    ],
+    [
+     "60px",
+     1
+    ]
+   ],
+   "radii": [
+    [
+     "img:0px",
+     60
+    ],
+    [
+     "btn:2px",
+     9
+    ],
+    [
+     "card/other:6px",
+     3
+    ],
+    [
+     "card/other:3px",
+     2
+    ]
+   ],
+   "interactiveTransitions": [
+    [
+     "transform, -webkit-transform 0.25s, 0.25s ease, ease",
+     43
+    ],
+    [
+     "opacity 0.1s ease",
+     6
+    ],
+    [
+     "all 0.25s ease",
+     1
+    ]
+   ],
+   "mediaQueries": [
+    "only screen and (min-width: 600px)",
+    "only screen and (min-width: 960px)",
+    "only screen and (min-width: 400px)",
+    "only screen and (min-width: 720px)",
+    "(min-width: 960px)",
+    "(max-width: 960px)"
+   ],
+   "cssDurations": [
+    [
+     "1s",
+     38
+    ],
+    [
+     "0.1s",
+     1
+    ]
+   ],
+   "cssEasings": [
+    [
+     "ease-out",
+     1
+    ]
+   ],
+   "keyframes": 0,
+   "inaccessibleSheets": 0,
+   "breakpoints": [
+    "400px",
+    "600px",
+    "720px",
+    "960px"
+   ],
+   "rootVars": [
+    "--color-black: #000000",
+    "--color-white: #ffffff",
+    "--color-gray-50: rgb(247, 247, 247)",
+    "--color-gray-100: rgb(239, 239, 239)",
+    "--color-gray-200: rgb(223, 223, 223)",
+    "--color-gray-300: rgb(202, 202, 202)",
+    "--color-gray-400: rgb(168, 168, 168)",
+    "--color-gray-500: rgb(135, 135, 135)",
+    "--color-gray-600: rgb(109, 109, 109)",
+    "--color-gray-700: rgb(78, 78, 78)",
+    "--color-gray-800: rgb(55, 55, 55)",
+    "--color-gray-900: rgb(38, 38, 38)",
+    "--color-gray-1000: rgb(25, 25, 25)",
+    "--color-purple: #a239ca",
+    "--color-electric-green: #3AE660",
+    "--color-blue: #4717f6",
+    "--color-green: #3AE660",
+    "--color-red: #ff533d",
+    "--color-yellow: #e5e338",
+    "--border-radius: 3px",
+    "--font-body: var(--serif)",
+    "--font-form: var(--mono)",
+    "--color-bg: var(--color-white)",
+    "--color-fg: var(--color-gray-900)",
+    "--color-primary: var(--color-black)",
+    "--color-link: var(--color-black)",
+    "--color-secondary-gray: var(--color-gray-600)",
+    "--color-link-hover: var(--color-gray-600)",
+    "--color-focus: var(--color-electric-green)",
+    "--color-mark: var(--color-yellow)",
+    "--color-selection: var(--color-gray-300)",
+    "--color-border: var(--color-gray-300)",
+    "--color-button-bg: var(--color-gray-900)",
+    "--color-button-fg: var(--color-gray-100)",
+    "--color-button-hover: var(--color-gray-700)",
+    "--color-input-bg: var(--color-gray-50)",
+    "--color-input-fg: var(--color-gray-900)",
+    "--color-placeholder: var(--color-gray-500)",
+    "--color-default-story-bg: var(--color-gray-100)",
+    "--font-size-giant: clamp(3rem, 4vw, 5rem)"
+   ],
+   "title": "The Pudding",
+   "docWidth": 390
+  },
+  "1440": {
+   "type": {
+    "h1": [],
+    "h2": [],
+    "h3": [
+     {
+      "family": "\"Gooper SemiCondensed\", \"Iowan Old Style\", \"Times New Roman\", Times, serif",
+      "weight": "500",
+      "size": "32px",
+      "lh": "32px",
+      "ls": "-0.8px",
+      "color": "rgb(38, 38, 38)",
+      "tt": "none",
+      "sample": "life after death?",
+      "count": 27
+     }
+    ],
+    "p": [
+     {
+      "family": "\"Atlas Typewriter\", Menlo, Consolas, Monaco, monospace",
+      "weight": "400",
+      "size": "14px",
+      "lh": "19.6px",
+      "ls": "normal",
+      "color": "rgb(38, 38, 38)",
+      "tt": "uppercase",
+      "sample": "#225",
+      "count": 54
+     },
+     {
+      "family": "\"Atlas Grotesk\", -apple-system, \"system-ui\", Helvetica, Arial, sans-serif",
+      "weight": "400",
+      "size": "16px",
+      "lh": "22.4px",
+      "ls": "normal",
+      "color": "rgb(109, 109, 109)",
+      "tt": "none",
+      "sample": "A room of thousands of humans wrestling with what ",
+      "count": 31
+     },
+     {
+      "family": "\"Gooper SemiCondensed\", \"Iowan Old Style\", \"Times New Roman\", Times, serif",
+      "weight": "700",
+      "size": "24px",
+      "lh": "24px",
+      "ls": "normal",
+      "color": "rgb(38, 38, 38)",
+      "tt": "none",
+      "sample": "Get The Pudding in your inbox:",
+      "count": 2
+     },
+     {
+      "family": "\"Atlas Typewriter\", Menlo, Consolas, Monaco, monospace",
+      "weight": "400",
+      "size": "12.8px",
+      "lh": "17.92px",
+      "ls": "normal",
+      "color": "rgb(38, 38, 38)",
+      "tt": "uppercase",
+      "sample": "About Us",
+      "count": 2
+     }
+    ],
+    "nav": [
+     {
+      "family": "\"Atlas Grotesk\", -apple-system, \"system-ui\", Helvetica, Arial, sans-serif",
+      "weight": "400",
+      "size": "16px",
+      "lh": "22.4px",
+      "ls": "normal",
+      "color": "rgb(255, 255, 255)",
+      "tt": "none",
+      "sample": "BlueSky",
+      "count": 9
+     }
+    ],
+    "button": [
+     {
+      "family": "\"Atlas Typewriter\", Menlo, Consolas, Monaco, monospace",
+      "weight": "400",
+      "size": "12.8px",
+      "lh": "14.72px",
+      "ls": "normal",
+      "color": "rgb(255, 255, 255)",
+      "tt": "uppercase",
+      "sample": "Our Faves",
+      "count": 7
+     }
+    ],
+    "small": [
+     {
+      "family": "\"Atlas Grotesk\", -apple-system, \"system-ui\", Helvetica, Arial, sans-serif",
+      "weight": "400",
+      "size": "16px",
+      "lh": "22.4px",
+      "ls": "normal",
+      "color": "rgb(38, 38, 38)",
+      "tt": "none",
+      "sample": "Support us on Patreon",
+      "count": 4
+     },
+     {
+      "family": "\"Atlas Typewriter\", Menlo, Consolas, Monaco, monospace",
+      "weight": "400",
+      "size": "12.8px",
+      "lh": "17.92px",
+      "ls": "normal",
+      "color": "rgb(38, 38, 38)",
+      "tt": "uppercase",
+      "sample": "About Us",
+      "count": 2
+     }
+    ]
+   },
+   "textColors": [
+    [
+     "rgb(109, 109, 109)",
+     1785
+    ],
+    [
+     "rgb(38, 38, 38)",
+     1557
+    ],
+    [
+     "rgb(255, 255, 255)",
+     111
+    ],
+    [
+     "rgb(0, 0, 0)",
+     72
+    ]
+   ],
+   "bgColors": [
+    [
+     "rgb(38, 38, 38)",
+     347430
+    ],
+    [
+     "rgb(154, 76, 173)",
+     155421
+    ],
+    [
+     "rgb(251, 205, 81)",
+     155421
+    ],
+    [
+     "rgb(246, 147, 255)",
+     155421
+    ],
+    [
+     "rgb(230, 143, 51)",
+     155421
+    ],
+    [
+     "rgb(240, 228, 168)",
+     155421
+    ],
+    [
+     "rgb(76, 130, 184)",
+     155421
+    ],
+    [
+     "rgb(181, 22, 112)",
+     155421
+    ]
+   ],
+   "bodyBg": "rgb(255, 255, 255)",
+   "htmlBg": "rgba(0, 0, 0, 0)",
+   "maxWidths": [
+    [
+     "1280px",
+     4
+    ],
+    [
+     "300px",
+     3
+    ],
+    [
+     "150px",
+     2
+    ],
+    [
+     "256px",
+     1
+    ],
+    [
+     "360px",
+     1
+    ],
+    [
+     "260px",
+     1
+    ],
+    [
+     "1248px",
+     1
+    ],
+    [
+     "180px",
+     1
+    ]
+   ],
+   "firstParaWidth": 300,
+   "paraCharsPerLine": 43,
+   "sectionSpacing": [
+    [
+     "16px",
+     2
+    ],
+    [
+     "32px",
+     1
+    ],
+    [
+     "24px",
+     1
+    ],
+    [
+     "60px",
+     1
+    ]
+   ],
+   "radii": [
+    [
+     "img:0px",
+     60
+    ],
+    [
+     "btn:2px",
+     9
+    ],
+    [
+     "card/other:6px",
+     3
+    ],
+    [
+     "card/other:3px",
+     2
+    ]
+   ],
+   "interactiveTransitions": [
+    [
+     "transform, -webkit-transform 0.25s, 0.25s ease, ease",
+     43
+    ],
+    [
+     "opacity 0.1s ease",
+     6
+    ],
+    [
+     "all 0.25s ease",
+     1
+    ]
+   ],
+   "mediaQueries": [
+    "only screen and (min-width: 600px)",
+    "only screen and (min-width: 960px)",
+    "only screen and (min-width: 400px)",
+    "only screen and (min-width: 720px)",
+    "(min-width: 960px)",
+    "(max-width: 960px)"
+   ],
+   "cssDurations": [
+    [
+     "1s",
+     38
+    ],
+    [
+     "0.1s",
+     1
+    ]
+   ],
+   "cssEasings": [
+    [
+     "ease-out",
+     1
+    ]
+   ],
+   "keyframes": 0,
+   "inaccessibleSheets": 0,
+   "breakpoints": [
+    "400px",
+    "600px",
+    "720px",
+    "960px"
+   ],
+   "rootVars": [
+    "--color-black: #000000",
+    "--color-white: #ffffff",
+    "--color-gray-50: rgb(247, 247, 247)",
+    "--color-gray-100: rgb(239, 239, 239)",
+    "--color-gray-200: rgb(223, 223, 223)",
+    "--color-gray-300: rgb(202, 202, 202)",
+    "--color-gray-400: rgb(168, 168, 168)",
+    "--color-gray-500: rgb(135, 135, 135)",
+    "--color-gray-600: rgb(109, 109, 109)",
+    "--color-gray-700: rgb(78, 78, 78)",
+    "--color-gray-800: rgb(55, 55, 55)",
+    "--color-gray-900: rgb(38, 38, 38)",
+    "--color-gray-1000: rgb(25, 25, 25)",
+    "--color-purple: #a239ca",
+    "--color-electric-green: #3AE660",
+    "--color-blue: #4717f6",
+    "--color-green: #3AE660",
+    "--color-red: #ff533d",
+    "--color-yellow: #e5e338",
+    "--border-radius: 3px",
+    "--font-body: var(--serif)",
+    "--font-form: var(--mono)",
+    "--color-bg: var(--color-white)",
+    "--color-fg: var(--color-gray-900)",
+    "--color-primary: var(--color-black)",
+    "--color-link: var(--color-black)",
+    "--color-secondary-gray: var(--color-gray-600)",
+    "--color-link-hover: var(--color-gray-600)",
+    "--color-focus: var(--color-electric-green)",
+    "--color-mark: var(--color-yellow)",
+    "--color-selection: var(--color-gray-300)",
+    "--color-border: var(--color-gray-300)",
+    "--color-button-bg: var(--color-gray-900)",
+    "--color-button-fg: var(--color-gray-100)",
+    "--color-button-hover: var(--color-gray-700)",
+    "--color-input-bg: var(--color-gray-50)",
+    "--color-input-fg: var(--color-gray-900)",
+    "--color-placeholder: var(--color-gray-500)",
+    "--color-default-story-bg: var(--color-gray-100)",
+    "--font-size-giant: clamp(3rem, 4vw, 5rem)"
+   ],
+   "title": "The Pudding",
+   "docWidth": 1440
+  }
+ }
+}

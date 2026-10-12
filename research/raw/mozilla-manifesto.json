@@ -1,0 +1,669 @@
+{
+ "url": "https://www.mozilla.org/en-US/about/manifesto/",
+ "widths": {
+  "390": {
+   "type": {
+    "h1": [
+     {
+      "family": "\"Mozilla Headline\", \"Helvetica Neue\", Arial, X-LocaleSpecific, sans-serif",
+      "weight": "600",
+      "size": "32px",
+      "lh": "32px",
+      "ls": "-0.32px",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "The Mozilla Manifesto",
+      "count": 1
+     }
+    ],
+    "h2": [
+     {
+      "family": "\"Mozilla Headline\", \"Helvetica Neue\", Arial, X-LocaleSpecific, sans-serif",
+      "weight": "600",
+      "size": "24px",
+      "lh": "26.4px",
+      "ls": "-0.24px",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Introduction",
+      "count": 4
+     },
+     {
+      "family": "\"Mozilla Headline\", \"Helvetica Neue\", Arial, X-LocaleSpecific, sans-serif",
+      "weight": "600",
+      "size": "14px",
+      "lh": "15.4px",
+      "ls": "-0.14px",
+      "color": "rgb(179, 179, 179)",
+      "tt": "none",
+      "sample": "Company",
+      "count": 3
+     },
+     {
+      "family": "\"Mozilla Headline\", \"Helvetica Neue\", Arial, X-LocaleSpecific, sans-serif",
+      "weight": "600",
+      "size": "32px",
+      "lh": "32px",
+      "ls": "-0.32px",
+      "color": "rgb(255, 255, 255)",
+      "tt": "none",
+      "sample": "Principles",
+      "count": 2
+     },
+     {
+      "family": "\"Mozilla Text\", \"Helvetica Neue\", Arial, X-LocaleSpecific, sans-serif",
+      "weight": "400",
+      "size": "14px",
+      "lh": "15.4px",
+      "ls": "-0.14px",
+      "color": "rgb(255, 255, 255)",
+      "tt": "none",
+      "sample": "Follow @Mozilla",
+      "count": 2
+     }
+    ],
+    "h3": [],
+    "p": [
+     {
+      "family": "\"Mozilla Text\", \"Helvetica Neue\", Arial, X-LocaleSpecific, sans-serif",
+      "weight": "400",
+      "size": "16px",
+      "lh": "24px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "The internet is becoming an increasingly important",
+      "count": 12
+     },
+     {
+      "family": "\"Mozilla Text\", \"Helvetica Neue\", Arial, X-LocaleSpecific, sans-serif",
+      "weight": "500",
+      "size": "18px",
+      "lh": "22.5px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "The Mozilla Manifesto, written in 2007, outlines o",
+      "count": 1
+     },
+     {
+      "family": "\"Mozilla Text\", \"Helvetica Neue\", Arial, X-LocaleSpecific, sans-serif",
+      "weight": "400",
+      "size": "12px",
+      "lh": "18px",
+      "ls": "normal",
+      "color": "rgb(255, 255, 255)",
+      "tt": "none",
+      "sample": "Donate to the not-for-profit Mozilla Foundation.\n ",
+      "count": 1
+     }
+    ],
+    "nav": [],
+    "button": [
+     {
+      "family": "\"Mozilla Text\", \"Helvetica Neue\", Arial, X-LocaleSpecific, sans-serif",
+      "weight": "600",
+      "size": "16px",
+      "lh": "20px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Menu",
+      "count": 1
+     }
+    ],
+    "small": [
+     {
+      "family": "\"Mozilla Text\", \"Helvetica Neue\", Arial, X-LocaleSpecific, sans-serif",
+      "weight": "400",
+      "size": "12px",
+      "lh": "18px",
+      "ls": "normal",
+      "color": "rgb(255, 255, 255)",
+      "tt": "none",
+      "sample": "Donate to the not-for-profit Mozilla Foundation.\n ",
+      "count": 1
+     }
+    ]
+   },
+   "textColors": [
+    [
+     "rgb(0, 0, 0)",
+     4597
+    ],
+    [
+     "rgb(255, 255, 255)",
+     2682
+    ],
+    [
+     "rgb(179, 179, 179)",
+     108
+    ]
+   ],
+   "bgColors": [
+    [
+     "rgb(22, 22, 22)",
+     1516905
+    ],
+    [
+     "rgb(250, 250, 250)",
+     840517
+    ],
+    [
+     "rgb(214, 255, 205)",
+     471425
+    ],
+    [
+     "rgb(255, 255, 255)",
+     21060
+    ]
+   ],
+   "bodyBg": "rgb(255, 255, 255)",
+   "htmlBg": "rgb(255, 255, 255)",
+   "maxWidths": [
+    [
+     "803.79px",
+     14
+    ],
+    [
+     "1440px",
+     12
+    ],
+    [
+     "1152px",
+     1
+    ],
+    [
+     "960px",
+     1
+    ],
+    [
+     "800px",
+     1
+    ]
+   ],
+   "firstParaWidth": 0,
+   "paraCharsPerLine": 0,
+   "sectionSpacing": [
+    [
+     "32px",
+     3
+    ]
+   ],
+   "radii": [
+    [
+     "img:0px",
+     11
+    ],
+    [
+     "btn:0px",
+     3
+    ],
+    [
+     "btn:4px",
+     2
+    ]
+   ],
+   "interactiveTransitions": [
+    [
+     "text-decoration-color 0.3s cubic-bezier(0.5, 0, 0, 1)",
+     14
+    ],
+    [
+     "background-color, box-shadow, color 0.1s, 0.1s, 0.1s ease, ease, ease",
+     2
+    ],
+    [
+     "border-color 0.3s cubic-bezier(0.5, 0, 0, 1)",
+     2
+    ]
+   ],
+   "mediaQueries": [
+    "(min-width: 768px)",
+    "(min-width: 1312px)",
+    "(min-width: 1024px)",
+    "(min-height: 600px) and (min-width: 768px)",
+    "(min-height: 600px) and (min-width: 1024px)",
+    "(min-width: 480px)",
+    "(min-width: 320px)",
+    "(max-width: 768px)",
+    "(max-width: 768px) and (prefers-reduced-motion: reduce)",
+    "(min-width: 1024px) and (prefers-reduced-motion: no-preference)"
+   ],
+   "cssDurations": [
+    [
+     "0.3s",
+     12
+    ],
+    [
+     "0s",
+     9
+    ],
+    [
+     "0.1s",
+     8
+    ],
+    [
+     "0.5s",
+     6
+    ],
+    [
+     "0.45s",
+     4
+    ],
+    [
+     "0.8s",
+     3
+    ],
+    [
+     "0.6s",
+     1
+    ]
+   ],
+   "cssEasings": [
+    [
+     "cubic-bezier(0.5, 0, 0, 1)",
+     13
+    ],
+    [
+     "ease",
+     9
+    ],
+    [
+     "ease-in-out",
+     2
+    ],
+    [
+     "linear",
+     1
+    ]
+   ],
+   "keyframes": 8,
+   "inaccessibleSheets": 0,
+   "breakpoints": [
+    "320px",
+    "480px",
+    "600px",
+    "768px",
+    "1024px",
+    "1312px"
+   ],
+   "rootVars": [
+    "--spacer-3xl: 80px",
+    "--spacer-2xl: 64px",
+    "--spacer-xl: 32px",
+    "--spacer-lg: 24px",
+    "--spacer-md: 16px",
+    "--spacer-sm: 8px",
+    "--spacer-xs: 8px",
+    "--spacer-2xs: 4px",
+    "--body-font-family: Mozilla Text,Helvetica Neue,Arial,X-LocaleSpecific,sans-seri",
+    "--button-font-family: Mozilla Text,Helvetica Neue,Arial,X-LocaleSpecific,sans-seri",
+    "--title-font-family: Mozilla Headline,Helvetica Neue,Arial,X-LocaleSpecific,sans-",
+    "--title-font-ligatures: none",
+    "--body-font-ligatures: none",
+    "--title-font-weight: 600",
+    "--background-color-tertiary-inverse: #3a3944",
+    "--background-color-tertiary: #e0e0e6",
+    "--background-color-secondary-inverse: #2b2a33",
+    "--background-color-secondary: #f9f9fb",
+    "--background-color-inverse: #000",
+    "--background-color: #fff",
+    "--body-text-color-secondary-inverse: #e0e0e6",
+    "--body-text-color-secondary: #15141a",
+    "--body-text-color-inverse: #fff",
+    "--body-text-color: #000",
+    "--link-color-hover-inverse: #aaf2ff",
+    "--link-color-hover: #0250bb",
+    "--link-color-inverse: #80ebff",
+    "--link-color-visited-inverse: #d9bfff",
+    "--link-color-visited: #b833e1",
+    "--link-color: #0060df",
+    "--title-text-color-inverse: #fff",
+    "--title-text-color: #000",
+    "--title-2xl-size: 4.75rem",
+    "--title-xl-size: 4.125rem",
+    "--title-lg-size: 3.5rem",
+    "--title-md-size: 3rem",
+    "--title-sm-size: 2.375rem",
+    "--title-xs-size: 1.75rem",
+    "--title-2xs-size: 1.5rem",
+    "--title-3xs-size: 1.125rem"
+   ],
+   "title": "The Mozilla Manifesto",
+   "docWidth": 390
+  },
+  "1440": {
+   "type": {
+    "h1": [
+     {
+      "family": "\"Mozilla Headline\", \"Helvetica Neue\", Arial, X-LocaleSpecific, sans-serif",
+      "weight": "600",
+      "size": "80px",
+      "lh": "80px",
+      "ls": "-0.8px",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "The Mozilla Manifesto",
+      "count": 1
+     }
+    ],
+    "h2": [
+     {
+      "family": "\"Mozilla Headline\", \"Helvetica Neue\", Arial, X-LocaleSpecific, sans-serif",
+      "weight": "600",
+      "size": "64px",
+      "lh": "70.4px",
+      "ls": "-0.64px",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Introduction",
+      "count": 4
+     },
+     {
+      "family": "\"Mozilla Headline\", \"Helvetica Neue\", Arial, X-LocaleSpecific, sans-serif",
+      "weight": "600",
+      "size": "16px",
+      "lh": "17.6px",
+      "ls": "-0.16px",
+      "color": "rgb(179, 179, 179)",
+      "tt": "none",
+      "sample": "Company",
+      "count": 3
+     },
+     {
+      "family": "\"Mozilla Headline\", \"Helvetica Neue\", Arial, X-LocaleSpecific, sans-serif",
+      "weight": "600",
+      "size": "80px",
+      "lh": "80px",
+      "ls": "-0.8px",
+      "color": "rgb(255, 255, 255)",
+      "tt": "none",
+      "sample": "Principles",
+      "count": 2
+     },
+     {
+      "family": "\"Mozilla Text\", \"Helvetica Neue\", Arial, X-LocaleSpecific, sans-serif",
+      "weight": "400",
+      "size": "16px",
+      "lh": "17.6px",
+      "ls": "-0.16px",
+      "color": "rgb(255, 255, 255)",
+      "tt": "none",
+      "sample": "Follow @Mozilla",
+      "count": 2
+     }
+    ],
+    "h3": [],
+    "p": [
+     {
+      "family": "\"Mozilla Text\", \"Helvetica Neue\", Arial, X-LocaleSpecific, sans-serif",
+      "weight": "400",
+      "size": "18px",
+      "lh": "27px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "The internet is becoming an increasingly important",
+      "count": 12
+     },
+     {
+      "family": "\"Mozilla Text\", \"Helvetica Neue\", Arial, X-LocaleSpecific, sans-serif",
+      "weight": "500",
+      "size": "24px",
+      "lh": "30px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "The Mozilla Manifesto, written in 2007, outlines o",
+      "count": 1
+     },
+     {
+      "family": "\"Mozilla Text\", \"Helvetica Neue\", Arial, X-LocaleSpecific, sans-serif",
+      "weight": "400",
+      "size": "14px",
+      "lh": "21px",
+      "ls": "normal",
+      "color": "rgb(255, 255, 255)",
+      "tt": "none",
+      "sample": "Donate to the not-for-profit Mozilla Foundation.\n ",
+      "count": 1
+     }
+    ],
+    "nav": [
+     {
+      "family": "\"Mozilla Text\", \"Helvetica Neue\", Arial, X-LocaleSpecific, sans-serif",
+      "weight": "600",
+      "size": "18px",
+      "lh": "22.5px",
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "tt": "none",
+      "sample": "Products",
+      "count": 2
+     }
+    ],
+    "button": [],
+    "small": [
+     {
+      "family": "\"Mozilla Text\", \"Helvetica Neue\", Arial, X-LocaleSpecific, sans-serif",
+      "weight": "400",
+      "size": "14px",
+      "lh": "21px",
+      "ls": "normal",
+      "color": "rgb(255, 255, 255)",
+      "tt": "none",
+      "sample": "Donate to the not-for-profit Mozilla Foundation.\n ",
+      "count": 1
+     }
+    ]
+   },
+   "textColors": [
+    [
+     "rgb(0, 0, 0)",
+     4609
+    ],
+    [
+     "rgb(255, 255, 255)",
+     2682
+    ],
+    [
+     "rgb(179, 179, 179)",
+     108
+    ]
+   ],
+   "bgColors": [
+    [
+     "rgb(22, 22, 22)",
+     6453558
+    ],
+    [
+     "rgb(250, 250, 250)",
+     2553840
+    ],
+    [
+     "rgb(214, 255, 205)",
+     1413360
+    ],
+    [
+     "rgb(255, 255, 255)",
+     81360
+    ]
+   ],
+   "bodyBg": "rgb(255, 255, 255)",
+   "htmlBg": "rgb(255, 255, 255)",
+   "maxWidths": [
+    [
+     "1071.72px",
+     14
+    ],
+    [
+     "1440px",
+     12
+    ],
+    [
+     "1152px",
+     1
+    ],
+    [
+     "960px",
+     1
+    ],
+    [
+     "800px",
+     1
+    ]
+   ],
+   "firstParaWidth": 0,
+   "paraCharsPerLine": 0,
+   "sectionSpacing": [
+    [
+     "64px",
+     3
+    ]
+   ],
+   "radii": [
+    [
+     "img:0px",
+     11
+    ],
+    [
+     "btn:0px",
+     3
+    ],
+    [
+     "btn:4px",
+     2
+    ]
+   ],
+   "interactiveTransitions": [
+    [
+     "text-decoration-color 0.3s cubic-bezier(0.5, 0, 0, 1)",
+     14
+    ],
+    [
+     "background-color, box-shadow, color 0.1s, 0.1s, 0.1s ease, ease, ease",
+     2
+    ],
+    [
+     "border-color 0.3s cubic-bezier(0.5, 0, 0, 1)",
+     2
+    ]
+   ],
+   "mediaQueries": [
+    "(min-width: 768px)",
+    "(min-width: 1312px)",
+    "(min-width: 1024px)",
+    "(min-height: 600px) and (min-width: 768px)",
+    "(min-height: 600px) and (min-width: 1024px)",
+    "(min-width: 480px)",
+    "(min-width: 320px)",
+    "(max-width: 768px)",
+    "(max-width: 768px) and (prefers-reduced-motion: reduce)",
+    "(min-width: 1024px) and (prefers-reduced-motion: no-preference)"
+   ],
+   "cssDurations": [
+    [
+     "0.3s",
+     12
+    ],
+    [
+     "0s",
+     9
+    ],
+    [
+     "0.1s",
+     8
+    ],
+    [
+     "0.5s",
+     6
+    ],
+    [
+     "0.45s",
+     4
+    ],
+    [
+     "0.8s",
+     3
+    ],
+    [
+     "0.6s",
+     1
+    ]
+   ],
+   "cssEasings": [
+    [
+     "cubic-bezier(0.5, 0, 0, 1)",
+     13
+    ],
+    [
+     "ease",
+     9
+    ],
+    [
+     "ease-in-out",
+     2
+    ],
+    [
+     "linear",
+     1
+    ]
+   ],
+   "keyframes": 8,
+   "inaccessibleSheets": 0,
+   "breakpoints": [
+    "320px",
+    "480px",
+    "600px",
+    "768px",
+    "1024px",
+    "1312px"
+   ],
+   "rootVars": [
+    "--spacer-3xl: 80px",
+    "--spacer-2xl: 64px",
+    "--spacer-xl: 32px",
+    "--spacer-lg: 24px",
+    "--spacer-md: 16px",
+    "--spacer-sm: 8px",
+    "--spacer-xs: 8px",
+    "--spacer-2xs: 4px",
+    "--body-font-family: Mozilla Text,Helvetica Neue,Arial,X-LocaleSpecific,sans-seri",
+    "--button-font-family: Mozilla Text,Helvetica Neue,Arial,X-LocaleSpecific,sans-seri",
+    "--title-font-family: Mozilla Headline,Helvetica Neue,Arial,X-LocaleSpecific,sans-",
+    "--title-font-ligatures: none",
+    "--body-font-ligatures: none",
+    "--title-font-weight: 600",
+    "--background-color-tertiary-inverse: #3a3944",
+    "--background-color-tertiary: #e0e0e6",
+    "--background-color-secondary-inverse: #2b2a33",
+    "--background-color-secondary: #f9f9fb",
+    "--background-color-inverse: #000",
+    "--background-color: #fff",
+    "--body-text-color-secondary-inverse: #e0e0e6",
+    "--body-text-color-secondary: #15141a",
+    "--body-text-color-inverse: #fff",
+    "--body-text-color: #000",
+    "--link-color-hover-inverse: #aaf2ff",
+    "--link-color-hover: #0250bb",
+    "--link-color-inverse: #80ebff",
+    "--link-color-visited-inverse: #d9bfff",
+    "--link-color-visited: #b833e1",
+    "--link-color: #0060df",
+    "--title-text-color-inverse: #fff",
+    "--title-text-color: #000",
+    "--title-2xl-size: 4.75rem",
+    "--title-xl-size: 4.125rem",
+    "--title-lg-size: 3.5rem",
+    "--title-md-size: 3rem",
+    "--title-sm-size: 2.375rem",
+    "--title-xs-size: 1.75rem",
+    "--title-2xs-size: 1.5rem",
+    "--title-3xs-size: 1.125rem"
+   ],
+   "title": "The Mozilla Manifesto",
+   "docWidth": 1440
+  }
+ }
+}

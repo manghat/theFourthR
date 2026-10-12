@@ -1,47 +1,36 @@
 import type { Metadata, Viewport } from "next";
-import { Bodoni_Moda, Martian_Mono, Spectral } from "next/font/google";
+import { Newsreader, Public_Sans } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 
 import { Footer } from "@/components/Footer";
+import { Masthead } from "@/components/Masthead";
+import { Observe } from "@/components/Observe";
 import { SITE } from "@/content/site";
 import "./globals.css";
 
-/* Typefaces — "Star Atlas". Supersedes decision #28's trio (Instrument Serif ·
-   Inter · IBM Plex Mono), all three of which had become the default reach
-   rather than a choice. The physical object this set is drawn from is a
-   19th-century engraved star atlas: a didone plate title, a text face built to
-   be read by lamplight, and a wide technical mono for the plate annotations.
-   Still self-hosted by next/font, so no request ever leaves for a font CDN. */
-
-/* Display only, and deliberately so: a didone's hairlines thin out badly at
-   small sizes on a dark ground. Nothing below ~1.2rem is set in it. The
-   variable cut carries the optical-size axis, so the large settings thicken
-   where they need to. */
-const bodoni = Bodoni_Moda({
-  variable: "--font-bodoni",
+/* Newsreader carries every word you read — display to footnote — on its
+   optical-size axis; Public Sans carries every part you operate. DESIGN.md. */
+const newsreader = Newsreader({
+  variable: "--font-newsreader",
   subsets: ["latin"],
-  style: ["normal", "italic"],
+  style: ["normal"],
   display: "swap",
 });
 
-/* The reading face, and the LCP element's neighbour, so it stays preloaded for
-   the same reason Inter did: the stylesheet waits on it either way. Two weights
-   and both styles is the whole budget — 400/600 covers body and <strong>,
-   italic covers <em> and the asides. */
-const spectral = Spectral({
-  variable: "--font-spectral",
+/* Italic is its own family so it can skip the preload — it carries a few
+   words (Reimagine, numerals, signatures), never the LCP text. */
+const newsreaderItalic = Newsreader({
+  variable: "--font-newsreader-italic",
   subsets: ["latin"],
-  weight: ["400", "600"],
-  style: ["normal", "italic"],
+  style: ["italic"],
   display: "swap",
+  preload: false,
 });
 
-/* Mono is only ever used for eyebrows, labels and micro-copy — never for the
-   LCP element — so it is not preloaded. On throttled 4G, preloading it stole
-   bandwidth from the hero serif and pushed LCP past 2.5s. Martian is wide by
-   design, so the label tracking in globals.css is tightened to compensate. */
-const martianMono = Martian_Mono({
-  variable: "--font-martian",
+/* Not preloaded: the LCP text is serif, and on throttled 4G a preloaded sans
+   competes with it for bandwidth (BUILD_NOTES.md, performance). */
+const publicSans = Public_Sans({
+  variable: "--font-public-sans",
   subsets: ["latin"],
   display: "swap",
   preload: false,
@@ -49,17 +38,17 @@ const martianMono = Martian_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
-  title: {
-    default: SITE.title,
-    template: `%s — ${SITE.name}`,
-  },
+  title: { default: SITE.title, template: `%s — ${SITE.name}` },
   description: SITE.description,
+  applicationName: SITE.name,
+  authors: [{ name: SITE.signer }],
   openGraph: {
     title: SITE.title,
     description: SITE.description,
     url: SITE.url,
     siteName: SITE.name,
     type: "website",
+    locale: "en_GB",
   },
   twitter: {
     card: "summary_large_image",
@@ -70,9 +59,13 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#070b12",
-  colorScheme: "dark",
+  themeColor: "#f3efe6",
+  colorScheme: "light",
 };
+
+/* Marks the document before first paint so motion-only initial states apply
+   only when JS will be there to finish them. Without JS, nothing hides. */
+const MARK_JS = "document.documentElement.classList.add('js')";
 
 export default function RootLayout({
   children,
@@ -81,14 +74,20 @@ export default function RootLayout({
     <html
       lang="en"
       data-scroll-behavior="smooth"
-      className={`${bodoni.variable} ${spectral.variable} ${martianMono.variable}`}
+      className={`${newsreader.variable} ${newsreaderItalic.variable} ${publicSans.variable}`}
+      suppressHydrationWarning
     >
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: MARK_JS }} />
+      </head>
       <body className="flex min-h-svh flex-col">
         <a className="skip-link" href="#main">
-          Skip to the manifesto
+          Skip to content
         </a>
+        <Masthead />
         {children}
         <Footer />
+        <Observe />
         <Analytics />
       </body>
     </html>

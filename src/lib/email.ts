@@ -2,7 +2,7 @@ import { Resend } from "resend";
 
 import { EMAIL } from "@/content/email";
 import { SITE } from "@/content/site";
-import { firstNameOf, piecePhrase, problemPhrase } from "./phrases";
+import { firstNameOf } from "./phrases";
 import { unsubscribeUrl } from "./tokens";
 
 function escapeHtml(value: string): string {
@@ -16,17 +16,11 @@ function escapeHtml(value: string): string {
 function linkify(paragraph: string): string {
   return escapeHtml(paragraph).replace(
     /(https?:\/\/[^\s]+)/g,
-    (url) => `<a href="${url}" style="color:#b07d1a">${url}</a>`,
+    (url) => `<a href="${url}" style="color:#2438a6">${url}</a>`,
   );
 }
 
-export type ConfirmationInput = {
-  name: string;
-  email: string;
-  pieces: string[];
-  subPieces: string[];
-  elseText?: string | null;
-};
+export type ConfirmationInput = { name: string; email: string };
 
 /**
  * Fire-and-report: a failed send must never fail the signup. The record is
@@ -41,12 +35,7 @@ export async function sendConfirmation(
     return { sent: false, reason: "email not configured" };
   }
 
-  const paragraphs = EMAIL.body({
-    firstName: firstNameOf(input.name),
-    piecesPhrase: piecePhrase(input.pieces, input.elseText),
-    subPiecesPhrase:
-      input.subPieces.length > 0 ? problemPhrase(input.subPieces) : null,
-  });
+  const paragraphs = EMAIL.body({ firstName: firstNameOf(input.name) });
 
   let unsubscribe: string;
   try {
@@ -58,18 +47,17 @@ export async function sendConfirmation(
   const text = [
     ...paragraphs,
     SITE.contactEmail,
-    "",
     `${EMAIL.unsubscribeNote} ${EMAIL.unsubscribeLabel}: ${unsubscribe}`,
   ].join("\n\n");
 
-  const html = `<div style="background:#070b12;color:#eef2fb;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;padding:32px">
-  <div style="max-width:34rem;margin:0 auto;line-height:1.65;font-size:16px">
-    <p style="font-size:22px;margin:0 0 24px"><span style="color:#9aa6bd">The Fourth R</span> — <span style="color:#f7c56b">curiosity</span></p>
+  const html = `<div style="background:#f3efe6;color:#16130e;font-family:Georgia,'Times New Roman',serif;padding:32px 20px">
+  <div style="max-width:34rem;margin:0 auto;line-height:1.6;font-size:17px">
+    <p style="font-size:22px;margin:0 0 28px;letter-spacing:-0.01em">The Fourth <em style="color:#2438a6">R</em></p>
     ${paragraphs.map((p) => `<p style="margin:0 0 18px">${linkify(p)}</p>`).join("\n    ")}
-    <p style="margin:0 0 24px"><a href="mailto:${escapeHtml(SITE.contactEmail)}" style="color:#b07d1a">${escapeHtml(SITE.contactEmail)}</a></p>
-    <p style="margin:24px 0 0;padding-top:16px;border-top:1px solid #23293a;font-size:13px;color:#9aa6bd">
+    <p style="margin:0 0 24px"><a href="mailto:${escapeHtml(SITE.contactEmail)}" style="color:#2438a6">${escapeHtml(SITE.contactEmail)}</a></p>
+    <p style="margin:28px 0 0;padding-top:16px;border-top:1px solid #ccc4b4;font-family:-apple-system,'Segoe UI',sans-serif;font-size:13px;color:#4b463d">
       ${escapeHtml(EMAIL.unsubscribeNote)}
-      <a href="${unsubscribe}" style="color:#9aa6bd">${EMAIL.unsubscribeLabel}</a>.
+      <a href="${unsubscribe}" style="color:#4b463d">${EMAIL.unsubscribeLabel}</a>.
     </p>
   </div>
 </div>`;

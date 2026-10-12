@@ -1,24 +1,60 @@
-import { Hero } from "@/components/Hero";
-import { JoinPanel } from "@/components/JoinPanel";
-import { Manifesto } from "@/components/Manifesto";
-import { ScrollReveal } from "@/components/ScrollReveal";
+import Link from "next/link";
 
-export default function Page() {
+import { Hero } from "@/components/Hero";
+import { Manifesto } from "@/components/Manifesto";
+import { RosterList } from "@/components/RosterList";
+import { SignBlock } from "@/components/SignBlock";
+import { listRoster } from "@/db/queries";
+import { SITE } from "@/content/site";
+
+/** The roster preview is real data; refresh it every minute. */
+export const revalidate = 60;
+
+export default async function Home() {
+  const roster = await listRoster(6).catch(() => []);
+
+  // A work by a named person — not an Organization: there is no entity yet,
+  // and the page says so.
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "CreativeWork",
+    name: SITE.title,
+    headline: "A manifesto for reimagining public institutions, starting with learning",
+    description: SITE.description,
+    url: SITE.url,
+    inLanguage: "en",
+    dateCreated: "2026-10",
+    author: { "@type": "Person", name: SITE.signer, homeLocation: { "@type": "Place", name: SITE.city }, email: SITE.contactEmail },
+  };
+
+
   return (
-    <>
-      <ScrollReveal />
+    <main id="main">
       <Hero />
-      <main id="main">
-        <article>
-          <Manifesto />
-        </article>
-        <div
-          className="column column-form"
-          style={{ paddingBottom: "clamp(4rem,10vh,6rem)" }}
-        >
-          <JoinPanel />
-        </div>
-      </main>
-    </>
+      <Manifesto />
+      <SignBlock />
+      {roster.length > 0 ? (
+        <section className="section" aria-labelledby="signed-title" style={{ paddingTop: "var(--section)" }}>
+          <div className="wrap">
+            <header className="section-head">
+              <p className="label">The list</p>
+              <h2 id="signed-title" className="h2">
+                Signed so far
+              </h2>
+            </header>
+            <RosterList entries={roster} />
+            <p style={{ marginTop: "var(--s5)" }}>
+              <Link prefetch={false} href="/signed" className="textlink">
+                Everyone who’s signed <span aria-hidden="true">→</span>
+              </Link>
+            </p>
+          </div>
+        </section>
+      ) : null}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
+    </main>
   );
 }
