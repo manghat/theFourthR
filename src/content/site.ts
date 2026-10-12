@@ -5,7 +5,8 @@
 
 export const SITE = {
   name: "The Fourth R",
-  url: "https://thefourthr.now",
+  /** The canonical host — the apex redirects here (Vercel domain settings). */
+  url: "https://www.thefourthr.now",
 
   title: "The Fourth R — Resist. Reform. Re-create. Reimagine.",
   description:
