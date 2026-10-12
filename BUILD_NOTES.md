@@ -112,6 +112,25 @@ every byte loaded before first paint to LCP, and locally everything loads before
   best practices 100.
 - Preview: https://the-fourth-azwhbjif6-manghats-projects.vercel.app (protected).
 
+## Launch (2026-10-12)
+
+Live at https://www.thefourthr.now (apex redirects to `www`). `main` = the redo, pushed to GitHub.
+- Production DB: the owner's personal Neon account (DECISIONS #28), schema from the baseline
+  migration; production `DATABASE_URL` + `UNSUBSCRIBE_SECRET` set (Production only).
+- Verified before the domain switch, on a `--skip-domain` production build: roster query clean, one
+  private sign + linked take written and read back, then deleted (tables back to 0 rows).
+- Live Lighthouse 12 (mobile, warm cache): `/` 100 (LCP 1.3–1.8 s), `/problems/take` 100,
+  `/problems` 100, `/privacy` 100, `/signed` 97; accessibility, best practices and SEO 100 on all.
+- Rollback: the July deployment is still in Vercel — `vercel rollback` restores it.
+
+Still open after launch:
+- Delete the Neon project `thefourthr` in the Project Defy organisation (blocked for the agent as
+  irreversible; do it in the console). Previews and `.env.local` point at its `dev` branch — create a
+  `dev` branch in the personal project, put its pooled URL in Vercel **Preview** `DATABASE_URL` and
+  in `.env.local`, then delete.
+- Reset the `neondb_owner` password (it was pasted into a chat) and update Vercel Production.
+- Resend (no confirmation emails yet), and naming the AI that reads takes (CONTENT-GAPS #3, #11).
+
 ## Substituted / stubbed
 
 - Repo link hidden (repo private). Email not sent (no Resend key). "Signed so far" hidden until the

@@ -88,3 +88,11 @@ Calls made on the owner's behalf ("you decide"), with the reason. Numbered; appe
     data, so the baseline migration was regenerated (`drizzle/0000_natural_cyclops.sql`). On the Neon
     `dev` branch only the additive part was applied (new table); the old columns are left in place
     until the owner approves dropping them (BUILD_NOTES).
+28. **Production database lives in the owner's personal Neon account** (owner's call, 2026-10-12),
+    not the Project Defy organisation where `thefourthr` was first created (#19). Baseline migration
+    applied to it by hand (`psql -1 -f drizzle/0000_natural_cyclops.sql`); verified with one private
+    test signature + take, then deleted. The Defy project is to be deleted by the owner; previews and
+    local dev need a `dev` branch in the personal project to replace it.
+29. **Canonical host is `www.thefourthr.now`.** The apex 308-redirects to `www` (Vercel domain
+    settings), so `SITE.url` matches it — otherwise every canonical, sitemap entry and `og:url` would
+    point at a redirect.
