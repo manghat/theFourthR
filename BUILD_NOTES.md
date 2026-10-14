@@ -123,13 +123,18 @@ Live at https://www.thefourthr.now (apex redirects to `www`). `main` = the redo,
   `/problems` 100, `/privacy` 100, `/signed` 97; accessibility, best practices and SEO 100 on all.
 - Rollback: the July deployment is still in Vercel — `vercel rollback` restores it.
 
-Still open after launch:
-- Delete the Neon project `thefourthr` in the Project Defy organisation (blocked for the agent as
-  irreversible; do it in the console). Previews and `.env.local` point at its `dev` branch — create a
-  `dev` branch in the personal project, put its pooled URL in Vercel **Preview** `DATABASE_URL` and
-  in `.env.local`, then delete.
-- Reset the `neondb_owner` password (it was pasted into a chat) and update Vercel Production.
-- Resend (no confirmation emails yet), and naming the AI that reads takes (CONTENT-GAPS #3, #11).
+Done after launch (2026-10-14), verified:
+- Project Defy `thefourthr` deleted. Previews and `.env.local` use a `dev` branch in the personal
+  Neon project (branched from production, so the schema matches). Test sign verified on both.
+- `neondb_owner` password reset (the old one is refused); production redeployed with the new one.
+- Resend live: domain records on `thefourthr.now`, `RESEND_API_KEY` + `EMAIL_FROM` in Production
+  and `.env.local`. A live signature to `delivered+prod@resend.dev` was delivered; its unsubscribe
+  link (GET and RFC 8058 one-click POST) works on the live site.
+- MX records added for `thefourthr.now` (inbound via Resend).
+
+Still open: name the AI that reads takes on /privacy (CONTENT-GAPS #11); the production test row
+`delivered+prod@resend.dev` (private, unsubscribed) can be removed with
+`delete from signups where email = 'delivered+prod@resend.dev';`.
 
 ## Substituted / stubbed
 
