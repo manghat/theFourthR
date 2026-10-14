@@ -214,7 +214,7 @@ strong { font-weight: 600; }
 /* Hero — the ladder                                                          */
 /* -------------------------------------------------------------------------- */
 
-.hero { padding-block: clamp(var(--s6), 4vw, var(--s8)) clamp(var(--s8), 8vw, var(--s10)); }
+.hero { padding-block: clamp(var(--s6), 4vw, var(--s8)) clamp(var(--s7), 5vw, var(--s8)); }
 .hero-label { grid-column: 1 / -1; margin: 0 0 clamp(var(--s5), 2.5vw, var(--s6)); }
 
 .ladder {
@@ -319,7 +319,8 @@ strong { font-weight: 600; }
 }
 .clause-num a { text-decoration: none; }
 .clause-title {
-  font-family: var(--serif); font-weight: 500; font-size: var(--t-h3);
+  /* Between the opening paragraph (--t-lead) and section heads (--t-h2), so it reads as a heading. */
+  font-family: var(--serif); font-weight: 500; font-size: clamp(1.625rem, 1.3rem + 1.4vw, 2.5rem);
   line-height: 1.2; margin: 0 0 var(--s5); text-wrap: balance;
 }
 .clause-body p { margin: 0 0 1em; max-width: var(--measure); text-wrap: pretty; }
@@ -341,7 +342,10 @@ strong { font-weight: 600; }
 }
 .note-n { font-family: var(--sans); font-weight: 700; font-size: var(--t-micro); color: var(--accent); padding-top: 0.2em; }
 .note-src { display: flex; flex-wrap: wrap; gap: 0 var(--s3); margin-top: var(--s1); font-family: var(--sans); font-size: var(--t-micro); }
-.note-src a { color: var(--ink-2); display: inline-block; padding-block: 4px; min-height: 24px; }
+.note-src a {
+  color: var(--ink-2); display: inline-block; padding-block: 4px; min-height: 24px;
+  text-decoration: underline; text-decoration-color: var(--rule); text-underline-offset: 3px;
+}
 .note-src a:hover { color: var(--accent); }
 .note:target { background: var(--accent-wash); box-shadow: 0 0 0 6px var(--accent-wash); }
 
@@ -428,10 +432,10 @@ strong { font-weight: 600; }
 .sign {
   background: var(--paper-deep);
   padding-block: var(--section);
-  scroll-margin-top: 48px;
   border-top: 1px solid var(--rule);
 }
 .sign-grid { display: grid; gap: var(--s8) var(--gutter); }
+.sign-form-col { scroll-margin-top: 96px; }
 @media (min-width: 1024px) {
   .sign-grid { grid-template-columns: repeat(12, minmax(0, 1fr)); }
   .sign-doc { grid-column: 1 / 7; }

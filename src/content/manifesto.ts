@@ -26,7 +26,7 @@ export type Clause = {
 
 export const HERO = {
   ladder: ["Resist", "Reform", "Re-create", "Reimagine"] as const,
-  lede: "Resisting a broken institution is necessary. So is reforming it. The fourth R is rarer: reimagining what the institution is *for* — and building that, in the open, with the people it serves.",
+  lede: "Resisting a broken institution is necessary. So is reforming it. The fourth R asks the question beneath both: what is the institution *for*? Then we build the answer, in the open, with the people it serves.",
   first: "We’re starting with how people learn.",
   ctaPrimary: "Sign the manifesto",
   ctaSecondary: "Read it first",
@@ -61,8 +61,8 @@ export const CLAUSES: Clause[] = [
     numeral: "III",
     title: "Resisting and reforming are not enough",
     paragraphs: [
-      "Resistance tells an institution it is wrong. Reform fixes what can be fixed from inside. Neither says what to build when the world the institution was made for has moved on.",
-      "That is the fourth R. **Reimagine** what the institution is for, build it alongside what already exists, and let people judge it by what it does.",
+      "Resistance confronts an institution. Reform changes it from inside. Both are needed, and both are under way. Neither says what to build when the world the institution was made for has moved on.",
+      "That is the work of the other two Rs. **Re-create**: build new systems alongside what already exists, and let people judge them by what they do. **Reimagine**: decide what those systems are *for* before building them. We take our name from the fourth because it shapes the third: nothing gets built better than the idea behind it.[5]",
     ],
   },
   {
@@ -72,8 +72,8 @@ export const CLAUSES: Clause[] = [
     paragraphs: [
       "Every other institution inherits what school made of us. And the ability AI makes most valuable — asking a better question than the one you were given — is the one a high-stakes exam rewards least.",
       "So reimagining starts with **curiosity**: learning that begins from the learner’s own question, on solid foundations, with teachers who have time to teach.",
-      "Curiosity is not a substitute for those foundations. In rural India, about half of children in Class 5 still cannot read a Class 2 text.[4] A system built on curiosity has to fix that first — and measure who gains.",
-      "Education is the first institution. It won’t be the last.",
+      "Curiosity is not a substitute for those foundations. In rural India, more than half of children in Class 5 still cannot read a Class 2 text.[4] A system built on curiosity has to fix that first — and measure who gains.",
+      "Education is the first institution we’re taking on. It won’t be the last.",
     ],
   },
 ];
@@ -113,7 +113,7 @@ export const PRINCIPLES: { lead: string; rest: string }[] = [
 
 export const UNKNOWN = {
   title: "What we don’t know yet",
-  body: "We don’t have the architecture, and we won’t pretend to. Between here and a learning system worth trusting are fourteen open problems — from tutors that teach instead of tell, to working offline on a cheap phone, in every language.",
+  body: "We don’t have the blueprint, and we won’t pretend to. Between here and a learning system worth trusting are fourteen open problems — from tutors that teach instead of tell, to working offline on a cheap phone, in every language.",
   link: "Read the fourteen problems",
 } as const;
 
@@ -126,7 +126,7 @@ export const NEXT = {
     },
     {
       lead: "You can take a problem.",
-      rest: "Privately: what you’ve done that’s closest to it, and what you’d try first. An AI reads it first — or a person, if you’d rather.",
+      rest: "Privately: what you’ve done that’s closest to it, and what you’d try first. For now, a person reads every word.",
     },
     {
       lead: "We start small, in public.",
@@ -184,7 +184,7 @@ export const NOTES: Note[] = [
   },
   {
     n: 4,
-    text: "ASER 2024 (Rural): 48.8% of children in Std V could read a Std II-level text. ASER is run by ASER Centre, the research arm of Pratham.",
+    text: "ASER 2024 (Rural): 48.8% of children in Std V could read a Std II-level text — so 51.2% could not. ASER is run by ASER Centre, the research arm of Pratham.",
     sources: [
       {
         label: "ASER 2024 report",
@@ -192,9 +192,27 @@ export const NOTES: Note[] = [
       },
     ],
   },
+  {
+    n: 5,
+    text: "Resist, reform, re-create and reimagine are a theory of change used by organisers, credited to Spirit in Action and to Jodi Lasseter’s work with YES!. Re-create means building new systems; reimagine, conceiving them. In it the four are complementary: none outranks the others.",
+    sources: [
+      {
+        label: "Grassroots Fund (Spirit in Action)",
+        href: "https://grassrootsfund.org/node/30916",
+      },
+      {
+        label: "Side With Love, January 2024",
+        href: "https://www.sidewithlove.org/newsroom/2024/1/19/wk2",
+      },
+      {
+        label: "Prism of Wisdom (Jodi Lasseter, YES!)",
+        href: "https://prismofwisdom.substack.com/p/the-four-rs",
+      },
+    ],
+  },
 ];
 
 export const SIGNATURE = {
   writtenBy: "Written and signed",
-  noOrg: "There’s no organisation behind this yet. That’s what the list is for.",
+  noOrg: "There’s no organisation behind this yet. For now, “we” is me. That’s what the list is for.",
 } as const;

@@ -15,8 +15,8 @@ import { TakeForm, type TakeResult } from "./TakeForm";
 type Stage =
   | { kind: "sign" }
   | { kind: "take"; id: string; token: string; first: string; isPublic: boolean }
-  | { kind: "done"; first: string; taken: TakeResult | null }
-  | { kind: "already"; first: string };
+  | { kind: "carried"; email: string; first: string }
+  | { kind: "done"; first: string; taken: TakeResult | null };
 
 type Errors = Partial<Record<"name" | "email" | "consent" | "form", string>>;
 
@@ -47,7 +47,7 @@ export function SignBlock() {
   const signed = stage.kind !== "sign";
 
   return (
-    <section id="sign" className="sign" aria-labelledby="sign-title">
+    <section className="sign" aria-labelledby="sign-title">
       <div className="wrap sign-grid">
         <div className="sign-doc">
           <p className="num" aria-hidden="true">VIII</p>
@@ -74,7 +74,9 @@ export function SignBlock() {
           </p>
         </div>
 
-        <div className="sign-form-col">
+        {/* The anchor sits on the form, not the section: on phones the author's
+            signature comes first, and "Sign" should land on the fields. */}
+        <div id="sign" className="sign-form-col">
           <noscript>
             <p className="form-error" style={{ marginBottom: "var(--s5)" }}>
               Signing needs JavaScript. Or email {SITE.contactEmail} with your name and city, and we’ll add you by hand.
@@ -91,10 +93,8 @@ export function SignBlock() {
                 setStage(next);
               }}
             />
-          ) : stage.kind === "take" ? (
+          ) : stage.kind === "take" || stage.kind === "carried" ? (
             <TakeStep stage={stage} onDone={setStage} />
-          ) : stage.kind === "already" ? (
-            <Already first={stage.first} />
           ) : (
             <Done stage={stage} />
           )}
@@ -210,7 +210,9 @@ function SignForm({
         return;
       }
       const first = firstNameOf(name);
-      if (data.already) onSigned({ kind: "already", first });
+      // An email already on the list gets the same next screen as a new one, so
+      // the form can't be used to check whether someone has signed.
+      if (data.already) onSigned({ kind: "carried", email, first });
       else if (typeof data.id === "string" && typeof data.token === "string")
         onSigned({ kind: "take", id: data.id, token: data.token, first, isPublic: publicOptIn });
       else onSigned({ kind: "done", first, taken: null });
@@ -325,7 +327,10 @@ function SignForm({
         </label>
       </div>
 
-      <YourLine name={name.trim()} city={city} signed={false} signedOn={null} className="sigline-form" />
+      {/* Shown once there's a name: empty, it reads as a second name field. */}
+      {name.trim() ? (
+        <YourLine name={name.trim()} city={city} signed={false} signedOn={null} className="sigline-form" />
+      ) : null}
 
       <div className="form-foot">
         <button type="submit" className="btn btn-primary" disabled={busy}>
@@ -357,7 +362,7 @@ function TakeStep({
   stage,
   onDone,
 }: {
-  stage: Extract<Stage, { kind: "take" }>;
+  stage: Extract<Stage, { kind: "take" | "carried" }>;
   onDone: (s: Stage) => void;
 }) {
   const head = useFocusOnMount<HTMLHeadingElement>();
@@ -376,7 +381,11 @@ function TakeStep({
         </p>
       </div>
       <TakeForm
-        mode={{ kind: "linked", id: stage.id, token: stage.token, first: stage.first, isPublic: stage.isPublic }}
+        mode={
+          stage.kind === "take"
+            ? { kind: "linked", id: stage.id, token: stage.token, first: stage.first, isPublic: stage.isPublic }
+            : { kind: "carried", email: stage.email, first: stage.first }
+        }
         onDone={finish}
         onSkip={() => finish(null)}
       />
@@ -399,9 +408,7 @@ function Done({ stage }: { stage: Extract<Stage, { kind: "done" }> }) {
       </h3>
       <p>
         {taken
-          ? `${fill(DONE.reflectProblems, { problems: problemPhrase(taken.problems) })} ${
-              taken.handWritten ? TAKE.done.readByPerson : TAKE.done.readByAi
-            }`
+          ? `${fill(DONE.reflectProblems, { problems: problemPhrase(taken.problems) })} ${TAKE.done.readByPerson}`
           : DONE.reflectNone}
       </p>
       <p>{DONE.next}</p>
@@ -417,28 +424,6 @@ function Done({ stage }: { stage: Extract<Stage, { kind: "done" }> }) {
         )}
         <Link prefetch={false} href="/signed" className="textlink">
           {DONE.listLink} <span aria-hidden="true">→</span>
-        </Link>
-      </div>
-    </div>
-  );
-}
-
-function Already({ first }: { first: string }) {
-  const head = useFocusOnMount<HTMLHeadingElement>();
-  return (
-    <div className="done" aria-live="polite">
-      <p className="label">{DONE.eyebrow}</p>
-      <h3 ref={head} tabIndex={-1}>
-        You’d already signed, {first}.
-      </h3>
-      <p>
-        That email is on the list, so we’ve left your signature exactly as it was. To change whether your name is
-        public, write to <a href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a>. You can still take a
-        problem — that part is private.
-      </p>
-      <div className="links">
-        <Link prefetch={false} href="/problems/take" className="textlink">
-          {DONE.takeLink} <span aria-hidden="true">→</span>
         </Link>
       </div>
     </div>

@@ -25,11 +25,11 @@ invented content; each gap is handled honestly in the build as described.
 9. **Social handles** (`@thefourthr`) — unclaimed as far as we know.
 10. **Fact refresh.** Clause I's note describes live events (to Oct 2026). Re-read it before launch
     and every few months; the manifesto's argument doesn't depend on it.
-11. **Who reads the "take a problem" answers, and with what AI.** The site now promises: an AI reads
-    them first, a person decides who to contact, hand-written answers are read in full by a person,
-    and the AI service will be named on /privacy before reading starts and won't train on what it's
-    sent. Those are commitments the owner has to keep. Needs: pick the service (e.g. a zero-retention
-    setting), name it on /privacy, and a routine for reading (no triage tool is built yet; until one
-    is, reading them with your own Claude counts — but never paste `hand_written` rows into it).
+11. **Who reads the "take a problem" answers, and with what AI.** Since 2026-10-14 the site promises
+    a person (Ashwin) reads every answer and **no AI sees it**; every new take is saved
+    `hand_written = true`, so that promise sticks to it. Do not paste any take into an AI, your own
+    included. To bring an AI in later: pick the service (zero retention, no training), name it and the
+    start date on /privacy, restore the AI note and "I wrote this myself" box (git history, commit
+    after 7e5edda), and only feed it takes created after that date with `hand_written = false`.
 12. **Reply expectations.** The confirmation says "if it's a fit, we'll write to you". It deliberately
     promises no timeframe. Decide one and add it if you can keep it.

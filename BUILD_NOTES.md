@@ -132,7 +132,7 @@ Done after launch (2026-10-14), verified:
   link (GET and RFC 8058 one-click POST) works on the live site.
 - MX records added for `thefourthr.now` (inbound via Resend).
 
-Still open: name the AI that reads takes on /privacy (CONTENT-GAPS #11); the production test row
+Still open: the production test row
 `delivered+prod@resend.dev` (private, unsubscribed) can be removed with
 `delete from signups where email = 'delivered+prod@resend.dev';`.
 
@@ -167,3 +167,21 @@ Still open: name the AI that reads takes on /privacy (CONTENT-GAPS #11); the pro
 - A dated `/now` companion page for the present moment, kept separate from the durable manifesto.
 - Per-clause share links ("link to the line that moved you") and a print stylesheet pass.
 - Translate the manifesto (Hindi first) — it argues for "every language, not just English".
+
+## Visitor review fixes (2026-10-14)
+
+From a read-through as a first-time visitor (phone + desktop). DECISIONS #30–32.
+- Clause III defines all four Rs as the framework does (note 5 credits it); hero lede no longer
+  ranks the fourth R above the others.
+- Takes: a person reads every one, no AI (CONTENT-GAPS #11 now says how to bring one in later).
+  "Signing is public" contradiction fixed on /problems/take and its confirmation.
+- Sign form: "already signed" no longer revealed; empty signature preview hidden on phones; "Sign"
+  links land on the form fields, not the section top.
+- Clause headings now larger than their opening paragraph; note source links underlined; hero
+  bottom padding tightened; ASER line says "more than half … cannot", footnote gives 51.2%.
+- Verified on a local production build at 390px and 1440px: sign → take flows (new and repeat
+  email) with `/api/sign` and `/api/take` stubbed, so nothing was written to a database; no errors
+  besides the local-only `/_vercel/insights` 404.
+- Not fixed: the 404 tab shows the home title. `not-found.tsx` ignores `metadata`, React's metadata
+  `<title>` overwrites a client-set one, and `global-not-found` is experimental and would duplicate
+  the layout.

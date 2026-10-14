@@ -36,12 +36,12 @@ export default function PrivacyPage() {
           <h2>Who reads what you write</h2>
           <p>
             Signing and taking a problem are different on purpose. Your signature can be public, if you tick the box. What you
-            write when you take a problem is private: only we read it, and none of it is ever published.
+            write when you take a problem is private: only Ashwin reads it, and none of it is ever published.
           </p>
           <p>
-            <strong>An AI model reads those answers first</strong>, to sort and summarise them; a person decides who we contact.
-            If you tick “I wrote this myself”, no AI reads it — a person does, start to finish. We’ll name the AI service on this
-            page before we start reading, and we’ll only use one that doesn’t train on what you send.
+            <strong>Right now a person reads every answer</strong>, start to finish, and no AI sees it. If we bring in an AI to
+            sort answers, we’ll name it on this page first, say from which date, and only use one that doesn’t train on what you
+            send. Answers sent before that date stay person-read.
           </p>
 
           <h2>What we collect without you typing it</h2>

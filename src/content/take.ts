@@ -5,9 +5,9 @@
  * private: a commitment to work, read by us and no one else. The same form
  * runs standalone at `/problems/take` and as step 2 after signing.
  *
- * Every field says why it's asked. An AI reads answers first, and we say so
- * up front — unless the writer ticks "wrote it myself", in which case a person
- * reads it in full and no AI ever sees it (`takes.hand_written`).
+ * Every field says why it's asked. For now a person reads every answer, and no
+ * AI sees it: every take is saved `hand_written` so that stays true for it even
+ * after an AI is named on /privacy (CONTENT-GAPS #11).
  */
 
 import { PROBLEMS } from "./problems";
@@ -30,7 +30,7 @@ export const TAKE = {
   page: {
     label: "Take a problem",
     title: "Take a problem",
-    lead: "Signing is public. This isn’t. Tell us which problem you can move and what you’ve done that’s closest to it. Only we read it, and nothing about you is published unless you choose.",
+    lead: "Your signature is public only if you say so. This never is. Tell us which problem you can move and what you’ve done that’s closest to it. Only Ashwin reads it, and nothing about you is published unless you choose.",
   },
   stepTitle: "Is one of the problems yours?",
   stepLede: "Optional, and private. This is how we’ll know who to put in a room together.",
@@ -42,8 +42,8 @@ export const TAKE = {
   },
 
   ai: {
-    title: "An AI reads this first",
-    body: "It sorts and summarises; a person decides who we contact. So don’t polish. Open the AI you already use, let it interview you, and paste what it writes. Rambling into a voice note is fine. We’re after substance, not prose — it saves your time and ours.",
+    title: "A person reads this",
+    body: "Every word, no AI in between. So don’t polish: rough notes are fine. If it helps you think, let an AI interview you first — then write the answer yourself.",
     promptToggle: "A prompt to start with",
     copy: "Copy prompt",
     copied: "Copied",
@@ -52,7 +52,7 @@ export const TAKE = {
   account: {
     label: "What have you done that’s closest to this — and what would you try first?",
     why: "Why we ask: it’s how we judge fit. Specific beats impressive.",
-    placeholder: "Paste from your AI, or write it yourself.",
+    placeholder: "In your own words. Rough is fine.",
   },
   link: {
     label: "A link to your work",
@@ -62,8 +62,6 @@ export const TAKE = {
     legend: "Time you can really give",
     why: "Why we ask: so we never hand you more than you offered.",
   },
-  handWritten:
-    "I wrote this myself, without AI. Please have a person read it, start to finish.",
   handle: {
     label: "What should we call you?",
     why: "Optional. A first name or a handle is fine.",
@@ -95,11 +93,10 @@ export const TAKE = {
   done: {
     eyebrow: "Taken",
     title: "Got it{comma}{first}.",
-    readByAi: "An AI reads it first, then a person decides.",
     readByPerson: "A person will read it, start to finish.",
     fit: "If it’s a fit, we’ll write to you about {problems}.",
     signTitle: "One more thing, if you’re willing.",
-    signBody: "Taking a problem is private. Signing is public — your name next to the stance, which keeps all of us accountable, us included.",
+    signBody: "Taking a problem is private. Signing puts your name to the stance — publicly, if you choose — which keeps all of us accountable, us included.",
     signCta: "Sign the manifesto",
     problemsLink: "Back to the problems",
   },
@@ -119,6 +116,6 @@ export function interviewPrompt(problemIds: string[]): string {
     "",
     "Ask me what I’ve done that’s closest to this, what I’d try first, and what I’d need. Push for specifics: what I built, taught or studied, for whom, and what happened.",
     "",
-    "Then write it up in my voice, plainly, in under 300 words. Don’t add or inflate anything I didn’t say.",
+    "Don’t write my answer for me. When we’re done, list the specifics I mentioned, so I can write it myself in under 300 words.",
   ].join("\n");
 }

@@ -12,11 +12,15 @@ import { problemPhrase } from "@/lib/phrases";
  * Taking a problem (content/take.ts). One form, two homes:
  *   - `linked`: step 2 of signing — the sign token proves who you are, so no
  *     email or consent is asked again, and you may show it on the public list;
- *   - `standalone`: `/problems/take` — no signature needed, email + consent.
+ *   - `standalone`: `/problems/take` — no signature needed, email + consent;
+ *   - `carried`: step 2 for an email that had already signed. It posts as
+ *     standalone with the email and consent just given, but looks like
+ *     `linked`, so the page never reveals whether an email was on the list.
  */
 export type TakeMode =
   | { kind: "linked"; id: string; token: string; first: string; isPublic: boolean }
-  | { kind: "standalone"; initial: string[] };
+  | { kind: "standalone"; initial: string[] }
+  | { kind: "carried"; email: string; first: string };
 
 export type TakeResult = { problems: string[]; handWritten: boolean; handle: string };
 
@@ -37,12 +41,11 @@ export function TakeForm({
   onSkip?: () => void;
 }) {
   const uid = useId();
-  const linked = mode.kind === "linked";
+  const linked = mode.kind !== "standalone";
   const [problems, setProblems] = useState<string[]>(mode.kind === "standalone" ? mode.initial : []);
   const [account, setAccount] = useState("");
   const [link, setLink] = useState("");
   const [hours, setHours] = useState<HoursId | null>(null);
-  const [handWritten, setHandWritten] = useState(false);
   const [handle, setHandle] = useState("");
   const [email, setEmail] = useState("");
   const [consent, setConsent] = useState(false);
@@ -103,7 +106,12 @@ export function TakeForm({
     const website = (ev.currentTarget.elements.namedItem("website") as HTMLInputElement | null)?.value ?? "";
     const params = new URLSearchParams(window.location.search);
     const utm = Object.fromEntries([...params].filter(([k]) => k.startsWith("utm_")));
-    const who = linked ? { id: mode.id, token: mode.token } : { email, consent, handle };
+    const who =
+      mode.kind === "linked"
+        ? { id: mode.id, token: mode.token }
+        : mode.kind === "carried"
+          ? { email: mode.email, consent: true, handle: mode.first.slice(0, MAX.handle) }
+          : { email, consent, handle };
 
     try {
       const res = await fetch("/api/take", {
@@ -115,7 +123,9 @@ export function TakeForm({
           account,
           link,
           hours,
-          handWritten,
+          // A person reads every take for now (content/take.ts), so each is saved
+          // hand-written: no AI may read it later, even once one is named.
+          handWritten: true,
           showOnList,
           website,
           referrer: document.referrer || null,
@@ -126,7 +136,9 @@ export function TakeForm({
       if (!res.ok || data.ok !== true) {
         const field = data.field as Field | null;
         const message = typeof data.error === "string" ? data.error : TAKE.errors.network;
-        if (field && (ORDER as string[]).includes(field)) {
+        // A carried take shows no email or consent fields, so their errors go to the form.
+        const shown = mode.kind !== "carried" || (field !== "email" && field !== "consent");
+        if (field && shown && (ORDER as string[]).includes(field)) {
           setErrors({ [field]: message });
           focusField(field);
         } else {
@@ -135,7 +147,7 @@ export function TakeForm({
         }
         return;
       }
-      const result = { problems, handWritten, handle: handle.trim() };
+      const result = { problems, handWritten: true, handle: handle.trim() };
       if (onDone) onDone(result);
       else setDone(result);
     } catch {
@@ -194,7 +206,7 @@ export function TakeForm({
         ) : null}
       </fieldset>
 
-      <AiNote problems={problems} handWritten={handWritten} />
+      <ReadNote problems={problems} />
 
       <div className="field">
         <label htmlFor={`${uid}-account`}>{TAKE.account.label}</label>
@@ -215,11 +227,6 @@ export function TakeForm({
         />
         {errors.account ? <p id={err("account")} className="error">{errors.account}</p> : null}
       </div>
-
-      <label className="check">
-        <input type="checkbox" checked={handWritten} onChange={(e) => setHandWritten(e.target.checked)} />
-        <span>{TAKE.handWritten}</span>
-      </label>
 
       <div className="field">
         <label htmlFor={`${uid}-link`}>{TAKE.link.label}</label>
@@ -272,7 +279,7 @@ export function TakeForm({
       </fieldset>
 
       {linked ? (
-        mode.isPublic ? (
+        mode.kind === "linked" && mode.isPublic ? (
           <label className="check">
             <input type="checkbox" checked={showOnList} onChange={(e) => setShowOnList(e.target.checked)} />
             <span>{TAKE.showOnList}</span>
@@ -376,8 +383,8 @@ function Chip({ label, on, full, onToggle }: { label: string; on: boolean; full:
   );
 }
 
-/** The honest pitch: say an AI reads it, and hand over the prompt to make that easy. */
-function AiNote({ problems, handWritten }: { problems: string[]; handWritten: boolean }) {
+/** Who reads it, and a prompt for anyone who thinks better when interviewed. */
+function ReadNote({ problems }: { problems: string[] }) {
   const [copied, setCopied] = useState(false);
   const prompt = interviewPrompt(problems);
 
@@ -397,7 +404,7 @@ function AiNote({ problems, handWritten }: { problems: string[]; handWritten: bo
   }
 
   return (
-    <aside className={`ai-note${handWritten ? " is-off" : ""}`} aria-label={TAKE.ai.title}>
+    <aside className="ai-note" aria-label={TAKE.ai.title}>
       <p className="ai-title">{TAKE.ai.title}</p>
       <p>{TAKE.ai.body}</p>
       <details>
@@ -426,7 +433,7 @@ export function TakeDone({ result }: { result: TakeResult }) {
         {fill(TAKE.done.title, { comma: first ? ", " : "", first })}
       </h2>
       <p>
-        {result.handWritten ? TAKE.done.readByPerson : TAKE.done.readByAi}{" "}
+        {TAKE.done.readByPerson}{" "}
         {fill(TAKE.done.fit, { problems: problemPhrase(result.problems) })}
       </p>
       <div className="take-sign">
