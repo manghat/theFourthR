@@ -96,11 +96,10 @@ Calls made on the owner's behalf ("you decide"), with the reason. Numbered; appe
 29. **Canonical host is `www.thefourthr.now`.** The apex 308-redirects to `www` (Vercel domain
     settings), so `SITE.url` matches it — otherwise every canonical, sitemap entry and `og:url` would
     point at a redirect.
-30. **The four Rs follow the organisers' framework they come from** (owner's call, 2026-10-14, after a
-    visitor review). Resist, reform, (re)create, (re)imagine is a theory of change credited to Spirit
-    in Action and Jodi Lasseter / YES!: re-create *builds* new systems, reimagine *conceives* them, and
-    none outranks the others. So clause III now defines all four, cites the framework (note 5), and
-    drops "the fourth R is rarer". We are named for the fourth because it shapes the third.
+30. **The four Rs, said plainly** (owner's call, 2026-10-14, after a visitor review). Clause III
+    now defines all four: resist confronts, reform changes from inside, re-create builds something
+    new alongside, reimagine decides what it is for, and comes first. No citation: the manifesto
+    states the idea and moves on. "The fourth R is rarer" is gone; the four aren't ranked.
 31. **A person reads every take, for now** (owner's call, 2026-10-14). The AI was never named, so the
     "An AI reads this first" note and the "I wrote this myself" box are gone; the note now suggests
     letting an AI *interview* you, then writing the answer yourself (pasting AI prose sat badly next to

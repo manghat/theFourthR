@@ -171,8 +171,8 @@ Still open: the production test row
 ## Visitor review fixes (2026-10-14)
 
 From a read-through as a first-time visitor (phone + desktop). DECISIONS #30–32.
-- Clause III defines all four Rs as the framework does (note 5 credits it); hero lede no longer
-  ranks the fourth R above the others.
+- Clause III defines all four Rs in plain words; hero lede no longer ranks the fourth R above the
+  others.
 - Takes: a person reads every one, no AI (CONTENT-GAPS #11 now says how to bring one in later).
   "Signing is public" contradiction fixed on /problems/take and its confirmation.
 - Sign form: "already signed" no longer revealed; empty signature preview hidden on phones; "Sign"

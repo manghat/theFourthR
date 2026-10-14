@@ -62,7 +62,7 @@ export const CLAUSES: Clause[] = [
     title: "Resisting and reforming are not enough",
     paragraphs: [
       "Resistance confronts an institution. Reform changes it from inside. Both are needed, and both are under way. Neither says what to build when the world the institution was made for has moved on.",
-      "That is the work of the other two Rs. **Re-create**: build new systems alongside what already exists, and let people judge them by what they do. **Reimagine**: decide what those systems are *for* before building them. We take our name from the fourth because it shapes the third: nothing gets built better than the idea behind it.[5]",
+      "That takes the other two. **Re-create** builds something new alongside what already exists, and lets people judge it by what it does. **Reimagine** decides what it should be *for*. That comes first, because nothing gets built better than the idea behind it.",
     ],
   },
   {
@@ -189,24 +189,6 @@ export const NOTES: Note[] = [
       {
         label: "ASER 2024 report",
         href: "https://asercentre.org/wp-content/uploads/2022/12/ASER_2024_Final-Report_13_2_24-1.pdf",
-      },
-    ],
-  },
-  {
-    n: 5,
-    text: "Resist, reform, re-create and reimagine are a theory of change used by organisers, credited to Spirit in Action and to Jodi Lasseter’s work with YES!. Re-create means building new systems; reimagine, conceiving them. In it the four are complementary: none outranks the others.",
-    sources: [
-      {
-        label: "Grassroots Fund (Spirit in Action)",
-        href: "https://grassrootsfund.org/node/30916",
-      },
-      {
-        label: "Side With Love, January 2024",
-        href: "https://www.sidewithlove.org/newsroom/2024/1/19/wk2",
-      },
-      {
-        label: "Prism of Wisdom (Jodi Lasseter, YES!)",
-        href: "https://prismofwisdom.substack.com/p/the-four-rs",
       },
     ],
   },
