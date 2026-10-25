@@ -7,9 +7,9 @@ import { TakeFromUrl } from "@/components/TakeFromUrl";
 import { TAKE } from "@/content/take";
 
 export const metadata: Metadata = {
-  title: "Take a problem",
+  title: "Say how you’d help",
   description:
-    "Pick one of the fourteen open problems and tell us what you’ve done that’s closest to it. Private — only we read it.",
+    "Tell us what you’re good at, which of the fourteen open problems you could help with, and what you’ve done that’s closest to it. Private: only we read it.",
   alternates: { canonical: "/problems/take" },
 };
 

@@ -1,7 +1,7 @@
 import { z } from "zod";
 
 import { PROBLEM_IDS } from "@/content/problems";
-import { HOURS, OTHER, TAKE } from "@/content/take";
+import { HOURS, OTHER, ROLES, TAKE } from "@/content/take";
 
 /**
  * One validation module, imported by the form and by the API routes, so the
@@ -13,6 +13,7 @@ import { EMAIL_RE, MAX, MIN_ACCOUNT, normaliseLink } from "./limits";
 
 const TAKEABLE = [OTHER.id, ...PROBLEM_IDS] as [string, ...string[]];
 const HOUR_IDS = HOURS.map((h) => h.id) as [string, ...string[]];
+const ROLE_IDS = ROLES.map((r) => r.id) as [string, ...string[]];
 
 const clean = (value: string | null | undefined): string | null => {
   const v = (value ?? "").trim();
@@ -65,9 +66,14 @@ export const takeSchema = z
     consent: z.boolean().nullish(),
     handle: z.string().max(MAX.handle).nullish(),
 
+    roles: z
+      .array(z.enum(ROLE_IDS))
+      .min(1, TAKE.errors.roles)
+      .transform((list) => [...new Set(list)]),
+    /** Optional since DECISIONS.md #35: a funder or storyteller may pick none. */
     problems: z
       .array(z.enum(TAKEABLE))
-      .min(1, TAKE.errors.problems)
+      .default([])
       .transform((list) => [...new Set(list)])
       .refine((list) => list.length <= MAX.problems, { message: TAKE.errors.tooMany }),
     account: z

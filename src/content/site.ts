@@ -10,7 +10,7 @@ export const SITE = {
 
   title: "The Fourth R — Resist. Reform. Re-create. Reimagine.",
   description:
-    "A non-partisan manifesto for reimagining public institutions with the people who use them — starting with how we learn. Read it in four minutes. Sign it. Pick a problem.",
+    "A non-partisan manifesto for reimagining public institutions, starting with learning: First Question. Read it in three minutes. If you can help build it, join the work.",
 
   signer: "Ashwin Manghat",
   /** Shown on the author’s signature line. */

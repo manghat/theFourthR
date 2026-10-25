@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useEffect, useId, useRef, useState } from "react";
 
 import { GROUPS, problemsIn } from "@/content/problems";
-import { HOURS, interviewPrompt, OTHER, TAKE, type HoursId } from "@/content/take";
+import { HOURS, interviewPrompt, OTHER, ROLES, TAKE, type HoursId, type RoleId } from "@/content/take";
 import { isValidEmail, MAX, MIN_ACCOUNT, normaliseLink } from "@/lib/limits";
 import { problemPhrase } from "@/lib/phrases";
 
@@ -22,11 +22,11 @@ export type TakeMode =
   | { kind: "standalone"; initial: string[] }
   | { kind: "carried"; email: string; first: string };
 
-export type TakeResult = { problems: string[]; handWritten: boolean; handle: string };
+export type TakeResult = { roles: RoleId[]; problems: string[]; handWritten: boolean; handle: string };
 
-type Field = "problems" | "account" | "link" | "hours" | "email" | "consent" | "form";
+type Field = "roles" | "account" | "link" | "hours" | "email" | "consent" | "form";
 type Errors = Partial<Record<Field, string>>;
-const ORDER: Field[] = ["problems", "account", "link", "hours", "email", "consent"];
+const ORDER: Field[] = ["roles", "account", "link", "hours", "email", "consent"];
 
 const fill = (s: string, vars: Record<string, string>) =>
   s.replace(/\{(\w+)\}/g, (_, k: string) => vars[k] ?? "");
@@ -42,6 +42,7 @@ export function TakeForm({
 }) {
   const uid = useId();
   const linked = mode.kind !== "standalone";
+  const [roles, setRoles] = useState<RoleId[]>([]);
   const [problems, setProblems] = useState<string[]>(mode.kind === "standalone" ? mode.initial : []);
   const [account, setAccount] = useState("");
   const [link, setLink] = useState("");
@@ -54,7 +55,7 @@ export function TakeForm({
   const [busy, setBusy] = useState(false);
   const [done, setDone] = useState<TakeResult | null>(null);
 
-  const problemsRef = useRef<HTMLParagraphElement>(null);
+  const rolesRef = useRef<HTMLParagraphElement>(null);
   const accountRef = useRef<HTMLTextAreaElement>(null);
   const linkRef = useRef<HTMLInputElement>(null);
   const hoursRef = useRef<HTMLParagraphElement>(null);
@@ -65,7 +66,7 @@ export function TakeForm({
   const focusField = (k: Field) =>
     requestAnimationFrame(() =>
       ({
-        problems: problemsRef,
+        roles: rolesRef,
         account: accountRef,
         link: linkRef,
         hours: hoursRef,
@@ -78,12 +79,15 @@ export function TakeForm({
   const full = problems.length >= MAX.problems;
   const toggle = (id: string) => {
     setProblems((x) => (x.includes(id) ? x.filter((v) => v !== id) : [...x, id]));
-    setErrors((e) => ({ ...e, problems: undefined }));
+  };
+  const toggleRole = (id: RoleId) => {
+    setRoles((x) => (x.includes(id) ? x.filter((v) => v !== id) : [...x, id]));
+    setErrors((e) => ({ ...e, roles: undefined }));
   };
 
   function validate(): Errors {
     const e: Errors = {};
-    if (problems.length === 0) e.problems = TAKE.errors.problems;
+    if (roles.length === 0) e.roles = TAKE.errors.roles;
     if (account.trim().length < MIN_ACCOUNT) e.account = TAKE.errors.account;
     if (link.trim() && !normaliseLink(link)) e.link = TAKE.errors.link;
     if (!hours) e.hours = TAKE.errors.hours;
@@ -119,6 +123,7 @@ export function TakeForm({
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
           ...who,
+          roles,
           problems,
           account,
           link,
@@ -147,7 +152,7 @@ export function TakeForm({
         }
         return;
       }
-      const result = { problems, handWritten: true, handle: handle.trim() };
+      const result = { roles, problems, handWritten: true, handle: handle.trim() };
       if (onDone) onDone(result);
       else setDone(result);
     } catch {
@@ -172,7 +177,24 @@ export function TakeForm({
         </p>
       ) : null}
 
-      <fieldset aria-describedby={describe(why("problems"), err("problems"))}>
+      <fieldset aria-describedby={describe(why("roles"), err("roles"))}>
+        <legend className="legend">{TAKE.roles.legend}</legend>
+        <p id={why("roles")} className="why">
+          {TAKE.roles.hint}
+        </p>
+        <div className="chips">
+          {ROLES.map((r) => (
+            <Chip key={r.id} label={r.label} on={roles.includes(r.id)} full={false} onToggle={() => toggleRole(r.id)} />
+          ))}
+        </div>
+        {errors.roles ? (
+          <p ref={rolesRef} tabIndex={-1} id={err("roles")} className="error">
+            {errors.roles}
+          </p>
+        ) : null}
+      </fieldset>
+
+      <fieldset aria-describedby={why("problems")}>
         <legend className="legend">{TAKE.problems.legend}</legend>
         <p id={why("problems")} className="why">
           {TAKE.problems.hint} {full ? <strong>{TAKE.problems.full}</strong> : null}
@@ -199,11 +221,6 @@ export function TakeForm({
             </div>
           </div>
         </div>
-        {errors.problems ? (
-          <p ref={problemsRef} tabIndex={-1} id={err("problems")} className="error">
-            {errors.problems}
-          </p>
-        ) : null}
       </fieldset>
 
       <ReadNote problems={problems} />
@@ -434,7 +451,9 @@ export function TakeDone({ result }: { result: TakeResult }) {
       </h2>
       <p>
         {TAKE.done.readByPerson}{" "}
-        {fill(TAKE.done.fit, { problems: problemPhrase(result.problems) })}
+        {result.problems.length > 0
+          ? fill(TAKE.done.fit, { problems: problemPhrase(result.problems) })
+          : TAKE.done.fitNone}
       </p>
       <div className="take-sign">
         <p className="ai-title">{TAKE.done.signTitle}</p>

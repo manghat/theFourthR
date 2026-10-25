@@ -70,7 +70,9 @@ export const takes = pgTable(
     /** Optional name or handle — standalone takes don't require a real name. */
     handle: text("handle"),
 
-    /** One or two problem ids from content/problems.ts, or `other`. */
+    /** What they do: role ids from content/take.ts ROLES. Added for DECISIONS.md #35. */
+    roles: text("roles").array().notNull().default([]),
+    /** Zero to two problem ids from content/problems.ts, or `other`. */
     problems: text("problems").array().notNull(),
     /** What they've done that's closest, and what they'd try first. */
     account: text("account").notNull(),

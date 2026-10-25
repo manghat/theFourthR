@@ -13,9 +13,10 @@ export function Footer() {
           </p>
           <nav className="footer-nav" aria-label="Footer">
             <Link prefetch={false} href="/">The manifesto</Link>
+            <Link prefetch={false} href="/first-question">First Question</Link>
             <Link prefetch={false} href="/problems">The fourteen problems</Link>
-            <Link prefetch={false} href="/signed">Who’s signed</Link>
-            <Link prefetch={false} href="/#sign">Sign it</Link>
+            <Link prefetch={false} href="/signed">Who’s in</Link>
+            <Link prefetch={false} href="/first-question#sign">Join the work</Link>
             <Link prefetch={false} href="/privacy">Privacy</Link>
             {SITE.repoUrl ? <a href={SITE.repoUrl}>The work</a> : null}
             <a href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a>
@@ -24,7 +25,7 @@ export function Footer() {
         <div className="footer-bottom">
           <p>{STANDING.footerLine}</p>
           <p>
-            Signed by {SITE.signer}, {SITE.city}.
+            Written by {SITE.signer}, {SITE.city}.
           </p>
         </div>
       </div>

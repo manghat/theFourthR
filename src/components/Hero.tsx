@@ -1,3 +1,6 @@
+import Link from "next/link";
+
+import { FQ } from "@/content/first-question";
 import { HERO } from "@/content/manifesto";
 import { SITE } from "@/content/site";
 import { Inline } from "./Inline";
@@ -33,11 +36,10 @@ export function Hero() {
           <p className="lead">
             <Inline text={HERO.lede} />
           </p>
-          <p className="hero-first">{HERO.first}</p>
           <div className="hero-actions">
-            <a href="#sign" className="btn btn-primary">
-              {HERO.ctaPrimary}
-            </a>
+            <Link href={FQ.path} className="btn btn-primary">
+              {HERO.ctaPrimary} <span className="arrow" aria-hidden="true">→</span>
+            </Link>
             <a href="#manifesto" className="textlink">
               {HERO.ctaSecondary} <span aria-hidden="true">↓</span>
             </a>

@@ -20,7 +20,7 @@ export default function ProblemsPage() {
       <PageHead
         label="Open problems"
         title="What we don’t know yet"
-        lead="Fourteen problems between here and a learning system worth trusting. No architecture is committed — these are the questions, not the answers. Each names the work others have already done, so you can start where they stopped. If one is yours, take it. That part is private."
+        lead="Fourteen problems between here and a learning system worth trusting. No architecture is committed — these are the questions, not the answers. Each names the work others have already done, so you can start where they stopped. If you can help with one, say how. That part is private."
       />
       <div className="wrap">
         {GROUPS.map((g) => (
@@ -54,7 +54,7 @@ export default function ProblemsPage() {
                     ))}
                   </ul>
                   <Link prefetch={false} href={`/problems/take?p=${p.id}`} className="take-link">
-                    Take this one<span className="sr-only">: {p.name}</span> <span aria-hidden="true">→</span>
+                    Help with this one<span className="sr-only">: {p.name}</span> <span aria-hidden="true">→</span>
                   </Link>
                 </li>
               ))}
@@ -63,8 +63,8 @@ export default function ProblemsPage() {
         ))}
       </div>
       <SignBand
-        text="Signing is public — your name next to the stance. Taking a problem is private — your work, read only by us. Do either, or both."
-        secondary={{ href: "/problems/take", label: "Take a problem" }}
+        text="Your best skills, put to use beyond just making money. Add your name to The Fourth R, publicly if you choose, or just tell us privately how you’d help. Do either, or both."
+        secondary={{ href: "/problems/take", label: "Say how you’d help" }}
       />
     </main>
   );

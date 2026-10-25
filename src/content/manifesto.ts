@@ -26,16 +26,14 @@ export type Clause = {
 
 export const HERO = {
   ladder: ["Resist", "Reform", "Re-create", "Reimagine"] as const,
-  lede: "Resisting a broken institution is necessary. So is reforming it. The fourth R asks the question beneath both: what is the institution *for*? Then we build the answer, in the open, with the people it serves.",
-  first: "We’re starting with how people learn.",
-  ctaPrimary: "Sign the manifesto",
-  ctaSecondary: "Read it first",
-  /** 854 words incl. notes at ~230 wpm = 3.7 min (BUILD_NOTES.md). */
-  readingTime: "a four-minute read",
+  lede: "The streets are doing the first two, and they should. The fourth is slower and harder: deciding what our institutions are *for*, then building it in the open, with the people they serve.",
+  /** A first-time visitor knows nothing yet, so the hero never asks them to join (DECISIONS.md #34). */
+  ctaPrimary: "See where we begin",
+  ctaSecondary: "Read the manifesto",
+  readingTime: "a three-minute read",
 } as const;
 
-export const MANIFESTO_TITLE =
-  "A manifesto for reimagining public institutions, starting with learning";
+export const MANIFESTO_TITLE = "A manifesto for reimagining public institutions";
 
 export const CLAUSES: Clause[] = [
   {
@@ -43,8 +41,8 @@ export const CLAUSES: Clause[] = [
     numeral: "I",
     title: "The question is shared",
     paragraphs: [
-      "For more than two years, young people in Kenya, Nepal, India and beyond have taken to the streets over different grievances. Underneath them runs a common doubt: *can the institutions that shaped us still serve us?*[1]",
-      "We take no side in those arguments. We want to work on the answer.",
+      "In Kenya, in Nepal, in India, young people have filled the streets. The banners differ: a finance bill, a social-media ban, a leaked exam. The doubt beneath them is the same. *Can the institutions that raised us still carry us?*[1]",
+      "We take no side in those arguments. We build alongside schools and governments, against no one. We would rather spend our years on the answer.",
     ],
   },
   {
@@ -52,8 +50,8 @@ export const CLAUSES: Clause[] = [
     numeral: "II",
     title: "The ground is moving",
     paragraphs: [
-      "At the same time, AI is changing what work asks of people. The International Labour Organization estimates that one job in four worldwide is in an occupation exposed to generative AI — and that the likeliest effect is that jobs are transformed rather than eliminated.[2]",
-      "The same tool can help a student learn, or quietly stop them learning, depending on how it is built.[3] The institutions that teach us, certify us and fund our learning were designed for neither.",
+      "AI is rewriting what work asks of people. One job in four worldwide sits in an occupation exposed to it, and most will change rather than vanish.[2]",
+      "The schools that teach us, the exams that certify us and the money that pays for our learning were all made for the world before this one.",
     ],
   },
   {
@@ -61,78 +59,18 @@ export const CLAUSES: Clause[] = [
     numeral: "III",
     title: "Resisting and reforming are not enough",
     paragraphs: [
-      "Resistance confronts an institution. Reform changes it from inside. Both are needed, and both are under way. Neither says what to build when the world the institution was made for has moved on.",
-      "That takes the other two. **Re-create** builds something new alongside what already exists, and lets people judge it by what it does. **Reimagine** decides what it should be *for*. That comes first, because nothing gets built better than the idea behind it.",
-    ],
-  },
-  {
-    id: "learning-first",
-    numeral: "IV",
-    title: "We start with learning",
-    paragraphs: [
-      "Every other institution inherits what school made of us. And the ability AI makes most valuable — asking a better question than the one you were given — is the one a high-stakes exam rewards least.",
-      "So reimagining starts with **curiosity**: learning that begins from the learner’s own question, on solid foundations, with teachers who have time to teach.",
-      "Curiosity is not a substitute for those foundations. In rural India, more than half of children in Class 5 still cannot read a Class 2 text.[4] A system built on curiosity has to fix that first — and measure who gains.",
-      "Education is the first institution we’re taking on. It won’t be the last.",
+      "Resistance says no. Reform says better. Both are needed, and both are under way. Neither can say what to build once the world an institution was made for has gone.",
+      "**Re-create** builds something new beside the old, and lets people judge it by what it does. **Reimagine** goes first. It asks what the thing is *for*, because nothing we build will be better than the idea behind it.",
     ],
   },
 ];
 
-export const PRINCIPLES_TITLE = "What we hold to";
-
-export const PRINCIPLES: { lead: string; rest: string }[] = [
-  {
-    lead: "The learner’s question comes first.",
-    rest: "On strong foundations, with teachers — never instead of them.",
-  },
-  {
-    lead: "Both kinds of skill count.",
-    rest: "What you can do on your own, and what you can do with the best tools. We assess both and don’t confuse them.",
-  },
-  {
-    lead: "The record belongs to the learner.",
-    rest: "And to a guardian while they’re young. Not to a school, and not to a company.",
-  },
-  {
-    lead: "Money in the open.",
-    rest: "Anyone can see where it went and what it achieved.",
-  },
-  {
-    lead: "A public good.",
-    rest: "Open source, funded by many so that no single funder controls it. Never for sale.",
-  },
-  {
-    lead: "Non-partisan.",
-    rest: "We build alongside schools and governments, not against anyone.",
-  },
-  {
-    lead: "Tested in public.",
-    rest: "We publish what fails along with what works.",
-  },
-];
-
-export const UNKNOWN = {
-  title: "What we don’t know yet",
-  body: "We don’t have the blueprint, and we won’t pretend to. Between here and a learning system worth trusting are fourteen open problems — from tutors that teach instead of tell, to working offline on a cheap phone, in every language.",
-  link: "Read the fourteen problems",
-} as const;
-
-export const NEXT = {
-  title: "What happens when you sign",
-  steps: [
-    {
-      lead: "Your name joins the list.",
-      rest: "Publicly only if you tick the box — first name and city, never your email.",
-    },
-    {
-      lead: "You can take a problem.",
-      rest: "Privately: what you’ve done that’s closest to it, and what you’d try first. For now, a person reads every word.",
-    },
-    {
-      lead: "We start small, in public.",
-      rest: "One open prototype: a map of a single subject, with a tutor that asks rather than tells. We’ll write when there’s work to do. No newsletter, no fundraising pitch.",
-    },
-  ],
+/** The hand-off from `/` to the first mandate (DECISIONS.md #33). */
+export const MANDATE = {
+  label: "Where we begin",
+  body: "We begin where all of us began: learning. Every other institution inherits what school made of us.",
+  link: "Read why we start here",
+  later: "Health, justice, the way we govern ourselves: later, and only once the first is real.",
 } as const;
 
 export const NOTES: Note[] = [
@@ -195,6 +133,6 @@ export const NOTES: Note[] = [
 ];
 
 export const SIGNATURE = {
-  writtenBy: "Written and signed",
+  writtenBy: "Written by",
   noOrg: "There’s no organisation behind this yet. For now, “we” is me. That’s what the list is for.",
 } as const;

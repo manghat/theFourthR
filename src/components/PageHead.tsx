@@ -30,8 +30,8 @@ export function SignBand({
       <div className="cta-band">
         <p>{text}</p>
         <div className="cta-band-actions">
-          <Link prefetch={false} href="/#sign" className="btn btn-primary">
-            Sign the manifesto <span className="arrow" aria-hidden="true">→</span>
+          <Link prefetch={false} href="/first-question#sign" className="btn btn-primary">
+            Count me in <span className="arrow" aria-hidden="true">→</span>
           </Link>
           {secondary ? (
             <Link prefetch={false} href={secondary.href} className="btn btn-ghost">

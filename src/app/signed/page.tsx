@@ -8,8 +8,8 @@ import { SITE } from "@/content/site";
 import { listRoster } from "@/db/queries";
 
 export const metadata: Metadata = {
-  title: "Who’s signed",
-  description: "The public list of people who have signed The Fourth R. Opt-in, first names only.",
+  title: "Who’s in",
+  description: "The public list of people taking part in The Fourth R. Opt-in, first names only.",
   alternates: { canonical: "/signed" },
 };
 

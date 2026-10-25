@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useEffect, useId, useRef, useState } from "react";
 
-import { DONE, SIGN, STANDING } from "@/content/join";
+import { ASK, DONE, SIGN, STANDING } from "@/content/join";
 import { SIGNATURE } from "@/content/manifesto";
 import { SITE } from "@/content/site";
 import { TAKE } from "@/content/take";
@@ -50,10 +50,14 @@ export function SignBlock() {
     <section className="sign" aria-labelledby="sign-title">
       <div className="wrap sign-grid">
         <div className="sign-doc">
-          <p className="num" aria-hidden="true">VIII</p>
+          <p className="label">{SIGN.label}</p>
           <h2 id="sign-title" className="h2">
             {SIGN.title}
           </h2>
+          <p className="ask">{ASK.line}</p>
+          <p className="ask-sub">
+            {ASK.skills} {ASK.roles}
+          </p>
 
           <div className="signatures">
             <div className="sigline">
@@ -79,7 +83,7 @@ export function SignBlock() {
         <div id="sign" className="sign-form-col">
           <noscript>
             <p className="form-error" style={{ marginBottom: "var(--s5)" }}>
-              Signing needs JavaScript. Or email {SITE.contactEmail} with your name and city, and we’ll add you by hand.
+              This form needs JavaScript. Or email {SITE.contactEmail} with your name, your city and what you’re good at, and we’ll add you by hand.
             </p>
           </noscript>
           {stage.kind === "sign" ? (
@@ -124,7 +128,7 @@ function YourLine({
       <p className={`sig ${name ? "is-you" : "is-placeholder"}`}>{name || SIGN.previewEmpty}</p>
       <p className="meta">
         <span>
-          {signed ? "Signed" : "Your signature"}
+          {signed ? "Taking part" : "Your name"}
           {city.trim() ? ` · ${city.trim()}` : ""}
         </span>
         <span>{signedOn ? <span className="stamp">{signedOn}</span> : null}</span>
@@ -371,7 +375,7 @@ function TakeStep({
     <div className="take-step">
       <div className="take-head">
         <p className="signed-line">
-          <span aria-hidden="true">✓</span> Thank you, {stage.first}. Your name is on it.
+          <span aria-hidden="true">✓</span> Thank you, {stage.first}. You’re in.
         </p>
         <h3 ref={head} tabIndex={-1} className="form-title take-title">
           {TAKE.stepTitle}
@@ -408,7 +412,11 @@ function Done({ stage }: { stage: Extract<Stage, { kind: "done" }> }) {
       </h3>
       <p>
         {taken
-          ? `${fill(DONE.reflectProblems, { problems: problemPhrase(taken.problems) })} ${TAKE.done.readByPerson}`
+          ? `${
+              taken.problems.length > 0
+                ? fill(DONE.reflectProblems, { problems: problemPhrase(taken.problems) })
+                : DONE.reflectRoles
+            } ${TAKE.done.readByPerson}`
           : DONE.reflectNone}
       </p>
       <p>{DONE.next}</p>

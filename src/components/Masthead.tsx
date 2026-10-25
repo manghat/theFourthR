@@ -5,8 +5,9 @@ import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 
 const LINKS = [
+  { href: "/first-question", label: "First Question" },
   { href: "/problems", label: "The problems" },
-  { href: "/signed", label: "Who’s signed" },
+  { href: "/signed", label: "Who’s in" },
 ] as const;
 
 export function Masthead() {
@@ -37,8 +38,12 @@ export function Masthead() {
               {link.label}
             </Link>
           ))}
-          <Link href="/#sign" className="btn btn-primary btn-small">
-            Sign
+          {/* Quiet on `/`: a first-time visitor hasn't read anything yet (DECISIONS.md #34). */}
+          <Link
+            href={pathname === "/first-question" ? "/first-question#sign" : "/#sign"}
+            className={`btn btn-small ${pathname === "/" ? "btn-ghost" : "btn-primary"}`}
+          >
+            Join
           </Link>
         </nav>
       </div>

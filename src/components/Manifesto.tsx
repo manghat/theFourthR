@@ -1,14 +1,6 @@
 import Link from "next/link";
 
-import {
-  CLAUSES,
-  MANIFESTO_TITLE,
-  NEXT,
-  NOTES,
-  PRINCIPLES,
-  PRINCIPLES_TITLE,
-  UNKNOWN,
-} from "@/content/manifesto";
+import { NOTES, type Clause } from "@/content/manifesto";
 import { GROUPS, problemsIn } from "@/content/problems";
 import { Inline } from "./Inline";
 
@@ -20,20 +12,32 @@ function notesFor(paragraphs: string[]) {
   return NOTES.filter((n) => ns.has(n.n));
 }
 
-export function Manifesto() {
+/** Numbered clauses with their sources in the margin. Used by `/` and `/first-question`. */
+export function Clauses({
+  id,
+  label,
+  title,
+  clauses,
+}: {
+  id: string;
+  label: string;
+  title?: string;
+  clauses: Clause[];
+}) {
   return (
-    <>
-      <section id="manifesto" className="section" aria-labelledby="manifesto-title">
-        <div className="wrap">
-          <header className="section-head">
-            <p className="label">The manifesto</p>
-            <h2 id="manifesto-title" className="h2">
-              {MANIFESTO_TITLE}
+    <section id={id} className="section" aria-labelledby={`${id}-title`}>
+      <div className="wrap">
+        <header className="section-head">
+          <p className="label" id={title ? undefined : `${id}-title`}>{label}</p>
+          {title ? (
+            <h2 id={`${id}-title`} className="h2">
+              {title}
             </h2>
-          </header>
+          ) : null}
+        </header>
 
           <div className="clauses">
-            {CLAUSES.map((clause) => {
+            {clauses.map((clause) => {
               const notes = notesFor(clause.paragraphs);
               return (
                 <article key={clause.id} id={clause.id} className="clause" aria-labelledby={`${clause.id}-t`}>
@@ -83,81 +87,87 @@ export function Manifesto() {
           </div>
         </div>
       </section>
+  );
+}
 
-      <section id="principles" className="section" aria-labelledby="principles-title">
-        <div className="wrap">
-          <header className="section-head">
-            <p className="num" aria-hidden="true">V</p>
-            <h2 id="principles-title" className="h2">
-              {PRINCIPLES_TITLE}
-            </h2>
-          </header>
-          <ol className="principles">
-            {PRINCIPLES.map((p) => (
-              <li key={p.lead} className="principle" data-reveal>
-                <h3 className="lead-in">{p.lead}</h3>
-                <p className="rest">{p.rest}</p>
-              </li>
+export function Principles({
+  numeral,
+  title,
+  items,
+}: {
+  numeral: string;
+  title: string;
+  items: { lead: string; rest: string }[];
+}) {
+  return (
+    <section id="principles" className="section" aria-labelledby="principles-title">
+      <div className="wrap">
+        <header className="section-head">
+          <p className="num" aria-hidden="true">{numeral}</p>
+          <h2 id="principles-title" className="h2">
+            {title}
+          </h2>
+        </header>
+        <ol className="principles">
+          {items.map((p) => (
+            <li key={p.lead} className="principle" data-reveal>
+              <h3 className="lead-in">{p.lead}</h3>
+              <p className="rest">{p.rest}</p>
+            </li>
+          ))}
+        </ol>
+      </div>
+    </section>
+  );
+}
+
+/** The fourteen, as an index under a one-line hook. */
+export function Unknown({
+  label,
+  hook,
+  link,
+  after,
+}: {
+  label: string;
+  hook: string;
+  link: string;
+  after?: React.ReactNode;
+}) {
+  return (
+    <section id="unknown" className="section" aria-labelledby="unknown-title">
+      <div className="wrap">
+        <header className="section-head">
+          <p className="label">{label}</p>
+          <h2 id="unknown-title" className="h2 hook">
+            <Inline text={hook} />
+          </h2>
+        </header>
+        <div className="unknown-body">
+          <div className="problem-index">
+            {GROUPS.map((group) => (
+              <div key={group.id} className="pi-group" data-reveal>
+                <h3 className="label">{group.name}</h3>
+                <ol>
+                  {problemsIn(group.id).map((p) => (
+                    <li key={p.id}>
+                      <Link prefetch={false} href={`/problems#${p.id}`}>
+                        <span>{p.name}</span>
+                        <span className="go" aria-hidden="true">→</span>
+                      </Link>
+                    </li>
+                  ))}
+                </ol>
+              </div>
             ))}
-          </ol>
-        </div>
-      </section>
-
-      <section id="unknown" className="section" aria-labelledby="unknown-title">
-        <div className="wrap">
-          <header className="section-head">
-            <p className="num" aria-hidden="true">VI</p>
-            <h2 id="unknown-title" className="h2">
-              {UNKNOWN.title}
-            </h2>
-          </header>
-          <div className="unknown-body">
-            <p className="lead">{UNKNOWN.body}</p>
-            <div className="problem-index">
-              {GROUPS.map((group) => (
-                <div key={group.id} className="pi-group" data-reveal>
-                  <h3 className="label">{group.name}</h3>
-                  <ol>
-                    {problemsIn(group.id).map((p) => (
-                      <li key={p.id}>
-                        <Link prefetch={false} href={`/problems#${p.id}`}>
-                          <span>{p.name}</span>
-                          <span className="go" aria-hidden="true">→</span>
-                        </Link>
-                      </li>
-                    ))}
-                  </ol>
-                </div>
-              ))}
-            </div>
-            <p className="unknown-cta">
-              <Link prefetch={false} href="/problems" className="textlink">
-                {UNKNOWN.link} <span aria-hidden="true">→</span>
-              </Link>
-            </p>
           </div>
+          <p className="unknown-cta">
+            <Link prefetch={false} href="/problems" className="textlink">
+              {link} <span aria-hidden="true">→</span>
+            </Link>
+          </p>
+          {after}
         </div>
-      </section>
-
-      <section id="next" className="section" aria-labelledby="next-title">
-        <div className="wrap">
-          <header className="section-head">
-            <p className="num" aria-hidden="true">VII</p>
-            <h2 id="next-title" className="h2">
-              {NEXT.title}
-            </h2>
-          </header>
-          <ol className="steps">
-            {NEXT.steps.map((s) => (
-              <li key={s.lead} className="step" data-reveal>
-                <p>
-                  <span className="lead-in">{s.lead}</span> {s.rest}
-                </p>
-              </li>
-            ))}
-          </ol>
-        </div>
-      </section>
-    </>
+      </div>
+    </section>
   );
 }

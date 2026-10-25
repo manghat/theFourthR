@@ -108,3 +108,66 @@ Calls made on the owner's behalf ("you decide"), with the reason. Numbered; appe
     "You'd already signed". It now gets the same step 2 as a new one; its take posts as standalone with
     the email and consent just given (`TakeMode` `carried`). Also: "Signing is public" corrected to
     "public only if you say so"; "we" is named as Ashwin in the sign note.
+33. **Two pages, two jobs** (owner's call, 2026-10-25, after a reviewer's feedback; revises a
+    same-day "education only" call). The Fourth R stays the name of the whole effort, and `/` keeps
+    the reimagine narrative. Education gets its own page with its own name and tagline, which dives
+    straight into learning and carries none of the institutions framing. Chosen (same day, after trying
+    four name/tagline pairs in a prototype): **First Question — Learning that starts where you're
+    curious**, at `/first-question`. *Prashna* was the runner-up (hard to say outside India; reads
+    as an Upanishad to some). *Why:* the reviewer found "we start with learning" subdued and buried; a subpage lets
+    education lead without losing the wider vision. The rest of that feedback (CTA, money, open data,
+    equity, participation, governance, voice) is worked through one item at a time; the copy is
+    rewritten once those are settled.
+34. **The home hero doesn't ask for a signature** (owner's call, 2026-10-25). A first-time visitor
+    knows nothing yet, so the hero's primary button is "See where we begin" (to First Question) and the
+    secondary is "Read the manifesto". Signing stays at the foot of the page, after the argument, and
+    the masthead "Sign" is demoted to an outline button. Revises DESIGN principle 5 ("the ask is never
+    more than a thumb away") for the hero only.
+35. **The ask is for capable believers: "If you believe this and can help build it, join the work."**
+    (owner's call, 2026-10-25). Not a mass-participation door; a reviewer's "lay person" concern is
+    met by saying the ask plainly, not by widening it. The line repeats under the First Question hero,
+    after the problems, and at the form. Step 2 is renamed "How you'd help" and asks three plain
+    things: *what you do* (build software, design learning, teach, research, fund, tell the story, open
+    doors to schools or government; partly reverses #24), *which problem* (the fourteen, or "not sure
+    yet"), and *what you've done that's closest*. The form says what happens next: "we read every
+    answer; when there are enough people on a problem, we put them in a room and start."
+36. **Money: spend traced to outcome, funders may stay anonymous** (owner's call, 2026-10-25). The
+    principle is now "Every rupee traced to what it did. Funders may stay anonymous. What their money
+    achieved may not." Replaces "Money in the open", which read as naming donors; a reviewer pointed
+    out many funders don't want to be identified, and that tracing spend to outcome was the real
+    point. A per-funder ceiling (to keep "no single funder controls it") is left unstated for now.
+37. **"Tested in public" becomes "Open to research"** (owner's call, 2026-10-25). "With the learner's
+    consent, and a guardian's while they're young, anonymised learning data is open to approved
+    researchers, who can test their own ideas about what works on the platform itself. We publish what
+    fails along with what works." *Approved*, not "anyone": learning traces can be re-identified, so
+    access goes through approval and a secure environment, not public dumps. Guardian consent matches
+    the DPDP Act's verifiable parental consent for under-18s and the "record belongs to the learner"
+    principle. A reviewer said the old line didn't convey the open-data-for-research idea.
+38. **Equity, by name** (owner's call, 2026-10-25). "Gender, caste, class, disability, language and
+    place, and where they meet. We measure who gains by each, and build first for the learners the
+    current system leaves furthest behind." A reviewer asked for explicit intersectionality; "where they
+    meet" says it without a word some readers hear as partisan. Language and place are added because
+    the "Reaching every learner" problems are about them; "measure who gains by each" makes it checkable.
+39. **Participation: built with learners, of any age** (owner's call, 2026-10-25). "Every prototype is
+    tried with learners, of any age, before we call it working. We publish who took part and what
+    changed because of them." Not parents or teachers as partners, and not limited to children. Claims
+    only a gate the project controls, per a reviewer's warning that participation claims must be
+    carried. Paying participants for their time was offered and not taken up.
+40. **Governance undecided, and said so; stakeholders named as roles only** (owner's call,
+    2026-10-25). New principle "Held in common: there's no organisation behind this yet. We'll choose
+    its form in the open, and it will be one that can't be sold." No public/private/PPP commitment yet
+    (a non-profit fits best, but isn't stated). Stakeholders appear as the roles in the join form and one
+    line above it ("We're looking for people who build software, design learning, teach, research, fund,
+    tell the story, or open doors to schools and government"); no institutions named until there are
+    real partners.
+41. **Joining, not signing; one membership; six principles** (owner's call, 2026-10-25).
+    - *Signing reframed as taking part* — "sign" read as too solemn a commitment. The act is "Count me
+      in" (masthead "Join"), step 2 is "What are you good at?", framed as putting your skills where they
+      count most. Public opt-in becomes "the list of people taking part". The live site's "sign"
+      vocabulary (/signed, signature preview, "Written and signed") needs the same pass when ported.
+    - *You join The Fourth R*; the form lives on First Question, where the work is.
+    - *Principles on First Question, in order:* the record belongs to the learner; open to research;
+      equity, by name; built with the people who use it; every rupee traced to what it did; held in
+      common (absorbs "A public good"). Cut: "The learner's question comes first" (it's now the page's
+      name) and "Both kinds of skill count" (lives in problem "Evidence of real understanding").
+      "Non-partisan" moves to clause I of `/`, where the protests are discussed.

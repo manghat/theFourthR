@@ -79,6 +79,7 @@ export async function createTake(
     signupId,
     email,
     handle: payload.handle,
+    roles: payload.roles,
     problems: payload.problems,
     account: payload.account,
     link: payload.link,
