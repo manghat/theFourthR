@@ -74,6 +74,8 @@ export const takes = pgTable(
     roles: text("roles").array().notNull().default([]),
     /** Zero to two problem ids from content/problems.ts, or `other`. */
     problems: text("problems").array().notNull(),
+    /** With `other`: the problem we're missing, in their words. DECISIONS.md #43. */
+    proposal: text("proposal"),
     /** What they've done that's closest, and what they'd try first. */
     account: text("account").notNull(),
     link: text("link"),

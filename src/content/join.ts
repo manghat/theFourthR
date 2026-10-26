@@ -1,9 +1,10 @@
 /**
- * Joining. Two steps, deliberately (DECISIONS.md #3, #24, #35, #41):
- *   1. count me in — name, email, city, two ticks. Public, if you choose.
- *   2. what you're good at — private, optional (content/take.ts). The work.
- * Step 2 is saved separately, so leaving at step 2 never costs a name.
- * Code still says "sign" (routes, tables); the words on screen don't.
+ * Joining, in one form (DECISIONS.md #44, replacing the two steps of #3/#24):
+ *   i.  how you'd help — what you do, where you'd start, what you've done
+ *       (content/take.ts). Private.
+ *   ii. who you are — name, email, city, two ticks. Public only if you tick.
+ * Code still says "sign" in places (the `signups` table, SignBlock); the
+ * words on screen don't.
  */
 
 /** The ask, said the same way everywhere it appears (DECISIONS.md #35). */
@@ -19,7 +20,11 @@ export const ASK = {
 export const SIGN = {
   label: "Join the work",
   title: "Count me in",
-  lede: "Add your name to The Fourth R. Then tell us what you’re good at, and we’ll put it where it counts most.",
+  lede: "Tell us what you’re good at and where you’d start. A person reads every word, and we put you where your skills count most.",
+  parts: {
+    help: "How you’d help",
+    you: "Who you are",
+  },
   name: { label: "Your name", autocomplete: "name" },
   email: {
     label: "Email",
@@ -27,7 +32,7 @@ export const SIGN = {
   },
   city: { label: "City", hint: "Optional." },
   publicOptIn:
-    "Show my first name and city on the list of people taking part.",
+    "Show my first name, my city and the problem I chose on the list of people taking part. Never what I wrote.",
   consent:
     "I’m 16 or older, and you can email me about this. Nothing else, ever.",
   privacy: "What we keep and why",
@@ -47,10 +52,7 @@ export const DONE = {
   title: "You’re in, {first}.",
   reflectProblems: "Thank you for saying how you’d help with {problems}.",
   reflectRoles: "Thank you for saying what you’re good at.",
-  reflectNone: "You can tell us what you’re good at any time, from the problems page. It stays private.",
-  next: "We read every answer. When there are enough people on a problem, we put them in a room and start.",
-  problemsLink: "Read the fourteen problems",
-  takeLink: "Say how you’d help",
+  problemsLink: "Back to the problems",
   listLink: "See who’s taking part",
 } as const;
 

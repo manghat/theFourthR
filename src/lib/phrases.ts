@@ -7,7 +7,7 @@ import { OTHER } from "@/content/take";
 const PROBLEM_NAME = new Map<string, string>(
   PROBLEMS.map((p) => [p.id, p.name.charAt(0).toLowerCase() + p.name.slice(1)]),
 );
-PROBLEM_NAME.set(OTHER.id, "something not on the list");
+PROBLEM_NAME.set(OTHER.id, "the problem you named");
 
 export function joinList(items: string[]): string {
   const list = items.filter(Boolean);

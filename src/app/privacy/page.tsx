@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 };
 
 /**
- * Describes what the code actually does (src/app/api/sign, src/app/api/take,
+ * Describes what the code actually does (src/app/api/join, src/db/queries.ts,
  * src/lib/request-meta.ts). If the code changes, this page changes with it.
  * There is no legal entity yet; the legal review is CONTENT-GAPS.md #3.
  */
@@ -27,16 +27,20 @@ export default function PrivacyPage() {
       <div className="wrap doc doc-grid">
         <div>
           <h2>What you give us</h2>
-          <p>When you sign: your name, your email address, the city if you add one, and which of the two boxes you ticked.</p>
           <p>
-            When you take a problem: which one, what you wrote, the link if you gave one, and the time you said you can give. If you
-            take one without signing, also your email and the name or handle you chose — which can be anything.
+            When you join, two kinds of thing, in one form. About you: your name, your email address, the city if you add one,
+            and which of the two boxes you ticked. About how you’d help: what you do, which problem you chose, what you wrote
+            (including a problem you propose, if you name one), the link if you gave one, and the time you said you can give.
+          </p>
+          <p>
+            If your email was already on the list, what you write is kept too, but nothing about your first entry changes and
+            nothing new is shown publicly. Write to us if you want the two put together.
           </p>
 
           <h2>Who reads what you write</h2>
           <p>
-            Signing and taking a problem are different on purpose. Your signature can be public, if you tick the box. What you
-            write when you take a problem is private: only Ashwin reads it, and none of it is ever published.
+            Your name can be public, if you tick the box. What you write about how you’d help is private: only Ashwin reads it,
+            and none of it is ever published.
           </p>
           <p>
             <strong>Right now a person reads every answer</strong>, start to finish, and no AI sees it. If we bring in an AI to
@@ -58,7 +62,7 @@ export default function PrivacyPage() {
 
           <h2>What we do with it</h2>
           <ul>
-            <li>Send you one email to confirm you signed.</li>
+            <li>Send you one email to confirm you joined.</li>
             <li>Write to you when the first open prototype has work in it.</li>
             <li>Work out who to introduce to whom.</li>
           </ul>
@@ -72,13 +76,13 @@ export default function PrivacyPage() {
 
           <h2>The public list</h2>
           <p>
-            Only if you tick the box: your first name and your city — and, if you also ticked “show what I’m working on” after
-            taking a problem, that problem’s name. Never what you wrote. You can be removed at any time by asking.
+            Only if you tick the box: your first name, your city, and the name of the problem you chose. Never what you wrote,
+            and never a problem you proposed. You can be removed at any time by asking.
           </p>
 
           <h2>Age</h2>
           <p>
-            Signing is for people aged 16 and over. If you’re younger and signed anyway, or you’re a parent who’s found your
+            Joining is for people aged 16 and over. If you’re younger and joined anyway, or you’re a parent who’s found your
             child’s name here, email {mail} and we’ll delete it — no questions.
           </p>
 

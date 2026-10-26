@@ -83,4 +83,10 @@ export const PROBLEMS_INTRO = {
   label: "The fourteen problems",
   hook: "Fourteen hard problems stand between us and a school built on *curiosity*. Bring what you know.",
   lead: "We don’t have the blueprint, and we won’t pretend to. These are the questions, not the answers. Each one names the work others have already done, so you can start where they stopped.",
+  /** DECISIONS.md #43: the list is open. */
+  missing: {
+    title: "Missing a problem?",
+    body: "Fourteen is where we start, not where we stop. If something hard stands in the way and it isn’t here, name it. If it belongs on the list, it goes on the list.",
+    cta: "Propose a problem",
+  },
 } as const;

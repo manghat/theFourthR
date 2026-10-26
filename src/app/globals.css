@@ -414,7 +414,8 @@ strong { font-weight: 600; }
 .sign-form-col { scroll-margin-top: 96px; }
 @media (min-width: 1024px) {
   .sign-grid { grid-template-columns: repeat(12, minmax(0, 1fr)); }
-  .sign-doc { grid-column: 1 / 7; }
+  /* The form is long; the ask and your signature line stay in view beside it. */
+  .sign-doc { grid-column: 1 / 7; position: sticky; top: 96px; align-self: start; }
   .sign-form-col { grid-column: 8 / 13; }
 }
 
@@ -490,7 +491,13 @@ textarea.input { min-height: 104px; resize: vertical; line-height: 1.45; }
 
 .hp { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
 
-/* Taking a problem — step 2 after signing, and /problems/take */
+/* The join form (DECISIONS.md #44): one form, two parts — in the join block and on /problems/take */
+.join-lede { margin: 0 0 var(--s6); }
+.join { gap: var(--s8); }
+.join-part { display: grid; gap: var(--s6); min-width: 0; }
+.join-part + .join-part { padding-top: var(--s6); border-top: 2px solid var(--ink); }
+.join-part-head { margin: 0; font-family: var(--serif); font-weight: 500; font-size: var(--t-h3); line-height: 1.2; }
+.join-part-i { font-family: var(--serif-italic); font-style: italic; font-weight: 400; color: var(--accent); margin-right: 0.15em; }
 .take-step { display: grid; gap: var(--s6); }
 .take-head { display: grid; gap: var(--s3); }
 .take-head p { margin: 0; }
@@ -774,6 +781,23 @@ textarea.input { min-height: 104px; resize: vertical; line-height: 1.45; }
 .pb-art a:hover { color: var(--accent); }
 .pb-act { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s3) var(--s5); }
 .pb-permalink { font: 400 var(--t-micro) / 1.4 var(--sans); color: var(--ink-3); }
+
+/* The list is open (DECISIONS.md #43): a dashed fifteenth, waiting to be named. */
+.pb-missing {
+  display: grid; grid-template-columns: 2.75rem minmax(0, 1fr); column-gap: var(--s4); row-gap: var(--s5);
+  align-items: start; margin-top: clamp(var(--s7), 6vw, var(--s9));
+  padding: var(--s6) var(--s5); border: 1.5px dashed var(--ink-3); border-radius: 4px;
+}
+.pb-missing-n { font: 600 var(--t-micro) / 2.1 var(--sans); color: var(--accent); letter-spacing: 0.04em; }
+.pb-missing h3 { margin: 0 0 var(--s2); font-family: var(--serif); font-weight: 500; font-size: var(--t-h3); line-height: 1.2; }
+.pb-missing p { margin: 0; color: var(--ink-2); max-width: 34em; text-wrap: pretty; }
+.pb-missing .btn { grid-column: 2; justify-self: start; }
+@media (max-width: 559px) {
+  .pb-missing { grid-template-columns: minmax(0, 1fr); }
+  .pb-missing-n { line-height: 1.4; }
+  .pb-missing .btn { grid-column: 1; }
+}
+.take .proposal textarea { min-height: 110px; }
 @media (max-width: 640px) {
   .pb summary { grid-template-columns: minmax(0, 1fr) 2rem; }
   .pb-n { grid-column: 1 / -1; line-height: 1.4; }

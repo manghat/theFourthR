@@ -12,10 +12,15 @@ export const MAX = {
   account: 6000,
   link: 500,
   problems: 2,
+  /** A problem not on the list, named in the person's own words. */
+  proposal: 2000,
 } as const;
 
 /** "Two or three sentences at least" — the cheapest seriousness filter. */
 export const MIN_ACCOUNT = 80;
+
+/** Enough to name a problem, not to argue it: a sentence will do. */
+export const MIN_PROPOSAL = 20;
 
 /** Deliberately permissive — the RFC-correct regex rejects real addresses. */
 export const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;

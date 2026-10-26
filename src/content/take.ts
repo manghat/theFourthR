@@ -1,9 +1,7 @@
 /**
- * Taking a problem — the private half of joining (DECISIONS.md #24).
- *
- * Signing is public: a stance, with your name on it. Taking a problem is
- * private: a commitment to work, read by us and no one else. The same form
- * runs standalone at `/problems/take` and as step 2 after signing.
+ * How you'd help — the private half of the one join form (DECISIONS.md #24,
+ * #44). Your name can be public; what you write here never is. The form runs
+ * in the join block and alone at `/problems/take?p=…`.
  *
  * Every field says why it's asked. For now a person reads every answer, and no
  * AI sees it: every take is saved `hand_written` so that stays true for it even
@@ -29,10 +27,14 @@ export const ROLES = [
 
 export type RoleId = (typeof ROLES)[number]["id"];
 
-/** Not a problem — the door for funders, storytellers, organisers. */
+/**
+ * A problem we haven't named. Picking it opens a field to name it in your own
+ * words (`takes.proposal`); the fourteen are where we start, not a closed list
+ * (DECISIONS.md #43).
+ */
 export const OTHER = {
   id: "other",
-  name: "Something not on this list",
+  name: "A problem that isn’t here",
 } as const;
 
 export const HOURS = [
@@ -45,12 +47,10 @@ export type HoursId = (typeof HOURS)[number]["id"];
 
 export const TAKE = {
   page: {
-    label: "Say how you’d help",
-    title: "What are you good at?",
+    label: "Join the work",
+    title: "Count me in",
     lead: "Your best skills, put to use beyond just making money. Tell us what you do, which problem you could help with, and what you’ve done that’s closest to it. Only Ashwin reads it, and nothing about you is published unless you choose.",
   },
-  stepTitle: "What are you good at?",
-  stepLede: "Private. Only Ashwin reads it. We use it to put your skills where they’ll count most, next to people whose skills complete yours.",
 
   roles: {
     legend: "What you do",
@@ -60,6 +60,11 @@ export const TAKE = {
     legend: "Which problem could you help with?",
     hint: "Optional: one or two, if one is yours. Funders and storytellers often help across all of them.",
     full: "Two chosen.",
+  },
+  proposal: {
+    label: "What’s the problem we’re missing?",
+    why: "Name it in your own words: what’s hard about it, and who it holds back. If it belongs on the list, it goes on the list.",
+    placeholder: "A sentence or two is enough.",
   },
 
   ai: {
@@ -83,53 +88,33 @@ export const TAKE = {
     legend: "Time you can really give",
     why: "Why we ask: so we never hand you more than you offered.",
   },
-  handle: {
-    label: "What should we call you?",
-    why: "Optional. A first name or a handle is fine.",
-  },
-  email: {
-    label: "Email",
-    why: "Why we ask: it’s the only way to reach you. Never public, never shared.",
-  },
-  consent:
-    "I’m 16 or older, and you can email me about this. Nothing else.",
-  showOnList:
-    "Show the problem I chose next to my name on the list of people taking part.",
-
-  submit: "Send",
-  submitting: "Sending…",
-  skip: "Skip for now",
 
   errors: {
     roles: "Pick at least one thing you do.",
     tooMany: "Two at most.",
+    proposal: "Name the problem in a sentence or two.",
     account: "Say a little more. Two or three sentences at least.",
     link: "That link doesn’t look right. It should start with https://",
     hours: "Pick how much time you can give.",
-    email: "That email doesn’t look right.",
-    consent: "Tick this so we can write to you about it.",
-    network: "That didn’t go through. Check your connection and try again.",
   },
 
   done: {
-    eyebrow: "Sent",
-    title: "Got it{comma}{first}.",
     readByPerson: "A person will read it, start to finish.",
     fit: "When there are enough people on {problems}, we’ll put you in a room together and start.",
     fitNone: "When there’s a room your skills fit, we’ll write.",
-    signTitle: "One more thing, if you’re willing.",
-    signBody: "What you sent is private. Adding your name to The Fourth R, publicly if you choose, is how the list of people taking part grows.",
-    signCta: "Count me in",
-    problemsLink: "Back to the problems",
+    proposed: "We’ll read the problem you named too. If it belongs on the list, it goes up.",
   },
 } as const;
 
 /** The interview prompt people paste into their own AI. Plain text on purpose. */
 export function interviewPrompt(problemIds: string[]): string {
-  const chosen = PROBLEMS.filter((p) => problemIds.includes(p.id));
+  const chosen = PROBLEMS.filter((p) => problemIds.includes(p.id)).map((p) => `“${p.name}” — ${p.oneLiner}`);
+  if (problemIds.includes(OTHER.id)) {
+    chosen.push("One that isn’t on the list yet. Help me name it clearly: what’s hard about it, and who it holds back.");
+  }
   const which =
     chosen.length > 0
-      ? chosen.map((p) => `“${p.name}” — ${p.oneLiner}`).join("\n")
+      ? chosen.join("\n")
       : "(I haven’t picked one yet — help me choose from thefourthr.now/first-question#problems.)";
   return [
     "Interview me, one question at a time, so I can volunteer for First Question, the first work of The Fourth R (thefourthr.now): a non-partisan, public-good effort to rebuild learning around the learner’s own question.",

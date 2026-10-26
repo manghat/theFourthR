@@ -1,6 +1,7 @@
 import { z } from "zod";
 
 import { PROBLEM_IDS } from "@/content/problems";
+import { SIGN } from "@/content/join";
 import { HOURS, OTHER, ROLES, TAKE } from "@/content/take";
 
 /**
@@ -8,8 +9,8 @@ import { HOURS, OTHER, ROLES, TAKE } from "@/content/take";
  * server mirrors the client exactly — and never trusts it.
  */
 
-export { EMAIL_RE, isValidEmail, MAX, MIN_ACCOUNT, normaliseLink } from "./limits";
-import { EMAIL_RE, MAX, MIN_ACCOUNT, normaliseLink } from "./limits";
+export { EMAIL_RE, isValidEmail, MAX, MIN_ACCOUNT, MIN_PROPOSAL, normaliseLink } from "./limits";
+import { EMAIL_RE, MAX, MIN_ACCOUNT, MIN_PROPOSAL, normaliseLink } from "./limits";
 
 const TAKEABLE = [OTHER.id, ...PROBLEM_IDS] as [string, ...string[]];
 const HOUR_IDS = HOURS.map((h) => h.id) as [string, ...string[]];
@@ -21,51 +22,12 @@ const clean = (value: string | null | undefined): string | null => {
 };
 
 /* -------------------------------------------------------------------------- */
-/* Step 1 — sign                                                               */
+/* Joining — one form, one request (DECISIONS.md #44)                          */
 /* -------------------------------------------------------------------------- */
 
-export const signSchema = z
+export const joinSchema = z
   .object({
-    name: z
-      .string()
-      .max(MAX.name)
-      .transform((s) => s.trim().replace(/\s+/g, " ")),
-    email: z
-      .string()
-      .max(MAX.email)
-      .transform((s) => s.trim().toLowerCase()),
-    location: z.string().max(MAX.location).nullish(),
-    publicOptIn: z.boolean().default(false),
-    consent: z.literal(true, {
-      message: "Tick this so we can write to you.",
-    }),
-    /** Honeypot: any value means a bot filled a hidden field. */
-    website: z.string().max(0).optional().or(z.literal("")),
-  })
-  .transform((data) => ({ ...data, location: clean(data.location) }))
-  .refine((d) => d.name.length > 0, { message: "Add your name.", path: ["name"] })
-  .refine((d) => EMAIL_RE.test(d.email), {
-    message: "That email doesn’t look right.",
-    path: ["email"],
-  });
-
-export type SignInput = z.input<typeof signSchema>;
-export type SignPayload = z.output<typeof signSchema>;
-
-/* -------------------------------------------------------------------------- */
-/* Taking a problem — after signing (token) or standalone (email + consent)    */
-/* -------------------------------------------------------------------------- */
-
-export const takeSchema = z
-  .object({
-    /** After signing: the signup id and the token `/api/sign` issued for it. */
-    id: z.string().uuid().nullish(),
-    token: z.string().min(10).max(100).nullish(),
-    /** Standalone: who to reach, and the permission to. */
-    email: z.string().max(MAX.email).nullish(),
-    consent: z.boolean().nullish(),
-    handle: z.string().max(MAX.handle).nullish(),
-
+    /* How you'd help — private. */
     roles: z
       .array(z.enum(ROLE_IDS))
       .min(1, TAKE.errors.roles)
@@ -76,6 +38,8 @@ export const takeSchema = z
       .default([])
       .transform((list) => [...new Set(list)])
       .refine((list) => list.length <= MAX.problems, { message: TAKE.errors.tooMany }),
+    /** Required, in their words, when they pick "a problem that isn't here" (DECISIONS.md #43). */
+    proposal: z.string().max(MAX.proposal).nullish(),
     account: z
       .string()
       .max(MAX.account)
@@ -84,25 +48,38 @@ export const takeSchema = z
     link: z.string().max(MAX.link).nullish(),
     hours: z.enum(HOUR_IDS, { message: TAKE.errors.hours }),
     handWritten: z.boolean().default(false),
-    showOnList: z.boolean().default(false),
+
+    /* Who you are — public only if they tick. */
+    name: z
+      .string()
+      .max(MAX.name)
+      .transform((s) => s.trim().replace(/\s+/g, " ")),
+    email: z
+      .string()
+      .max(MAX.email)
+      .transform((s) => s.trim().toLowerCase()),
+    location: z.string().max(MAX.location).nullish(),
+    publicOptIn: z.boolean().default(false),
+    consent: z.literal(true, { message: SIGN.errors.consent }),
+
+    /** Honeypot: any value means a bot filled a hidden field. */
     website: z.string().max(0).optional().or(z.literal("")),
   })
   .transform((d) => ({
     ...d,
-    email: d.email ? d.email.trim().toLowerCase() : null,
-    handle: clean(d.handle),
+    location: clean(d.location),
+    // Kept only alongside the "other" pick it describes.
+    proposal: d.problems.includes(OTHER.id) ? clean(d.proposal) : null,
     link: d.link?.trim() ? normaliseLink(d.link) : null,
     linkGiven: Boolean(d.link?.trim()),
   }))
-  .refine((d) => !d.linkGiven || d.link !== null, { message: TAKE.errors.link, path: ["link"] })
-  .refine((d) => (d.id && d.token) || (d.email && EMAIL_RE.test(d.email)), {
-    message: TAKE.errors.email,
-    path: ["email"],
+  .refine((d) => !d.problems.includes(OTHER.id) || (d.proposal ?? "").length >= MIN_PROPOSAL, {
+    message: TAKE.errors.proposal,
+    path: ["proposal"],
   })
-  .refine((d) => (d.id && d.token) || d.consent === true, {
-    message: TAKE.errors.consent,
-    path: ["consent"],
-  });
+  .refine((d) => !d.linkGiven || d.link !== null, { message: TAKE.errors.link, path: ["link"] })
+  .refine((d) => d.name.length > 0, { message: SIGN.errors.name, path: ["name"] })
+  .refine((d) => EMAIL_RE.test(d.email), { message: SIGN.errors.email, path: ["email"] });
 
-export type TakeInput = z.input<typeof takeSchema>;
-export type TakePayload = z.output<typeof takeSchema>;
+export type JoinInput = z.input<typeof joinSchema>;
+export type JoinPayload = z.output<typeof joinSchema>;

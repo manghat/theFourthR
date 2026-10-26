@@ -2,6 +2,7 @@ import Link from "next/link";
 
 import { PROBLEMS_INTRO } from "@/content/first-question";
 import { GROUPS, problemsIn } from "@/content/problems";
+import { OTHER } from "@/content/take";
 import { PROBLEM_NUMBER } from "./Atlas";
 import { Inline } from "./Inline";
 import { ProblemsControls } from "./ProblemsControls";
@@ -103,6 +104,19 @@ export function ProblemsSection() {
                 </ol>
               </section>
             ))}
+
+            <aside className="pb-missing" aria-labelledby="pb-missing-t">
+              <span className="pb-missing-n" aria-hidden="true">
+                15?
+              </span>
+              <div>
+                <h3 id="pb-missing-t">{PROBLEMS_INTRO.missing.title}</h3>
+                <p>{PROBLEMS_INTRO.missing.body}</p>
+              </div>
+              <Link prefetch={false} href={`/problems/take?p=${OTHER.id}`} className="btn btn-ghost btn-small">
+                {PROBLEMS_INTRO.missing.cta} <span className="arrow" aria-hidden="true">→</span>
+              </Link>
+            </aside>
           </div>
         </div>
       </div>

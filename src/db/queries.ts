@@ -3,7 +3,7 @@ import { and, desc, eq, sql } from "drizzle-orm";
 import { PROBLEMS } from "@/content/problems";
 import { firstNameOf } from "@/lib/phrases";
 import type { RosterEntry } from "@/lib/types";
-import type { SignPayload, TakePayload } from "@/lib/validate";
+import type { JoinPayload } from "@/lib/validate";
 import { getDb } from "./index";
 import { signups, takes } from "./schema";
 
@@ -15,84 +15,52 @@ export type RequestMeta = {
 };
 
 /**
- * Step 1. Insert-only: a second signature with the same email does NOT
- * overwrite the first. Otherwise anyone who knows an address could rename a
- * stranger's signature or flip them onto the public list.
+ * Joining: the signature and what they'd do, in one transaction
+ * (DECISIONS.md #44). The signature is insert-only: a second join with the
+ * same email does NOT touch the first, or anyone who knows an address could
+ * rename a stranger or flip them onto the public list. Their answer is still
+ * kept, unlinked and never shown, and the caller answers exactly as for a new
+ * join, so the form can't be used to check who has joined.
  */
-export async function createSignup(
-  payload: SignPayload,
-  meta: RequestMeta,
-): Promise<{ id: string; created: boolean }> {
+export async function createJoin(payload: JoinPayload, meta: RequestMeta): Promise<{ created: boolean }> {
   const db = getDb();
   if (!db) throw new Error("DATABASE_URL is not configured");
 
-  const inserted = await db
-    .insert(signups)
-    .values({
-      name: payload.name,
+  return db.transaction(async (tx) => {
+    const [inserted] = await tx
+      .insert(signups)
+      .values({
+        name: payload.name,
+        email: payload.email,
+        location: payload.location,
+        publicOptIn: payload.publicOptIn,
+        consent: payload.consent,
+        referrer: meta.referrer,
+        utm: meta.utm,
+      })
+      .onConflictDoNothing({ target: signups.email })
+      .returning({ id: signups.id });
+    const signupId = inserted?.id ?? null;
+
+    await tx.insert(takes).values({
+      signupId,
       email: payload.email,
-      location: payload.location,
-      publicOptIn: payload.publicOptIn,
-      consent: payload.consent,
+      handle: payload.name,
+      roles: payload.roles,
+      problems: payload.problems,
+      proposal: payload.proposal,
+      account: payload.account,
+      link: payload.link,
+      hours: payload.hours,
+      handWritten: payload.handWritten,
+      // One tick covers both: on the list, with the problem chosen.
+      showOnList: signupId ? payload.publicOptIn : false,
+      consent: true,
       referrer: meta.referrer,
       utm: meta.utm,
-    })
-    .onConflictDoNothing({ target: signups.email })
-    .returning({ id: signups.id });
-
-  if (inserted[0]) return { id: inserted[0].id, created: true };
-
-  const [existing] = await db
-    .select({ id: signups.id })
-    .from(signups)
-    .where(eq(signups.email, payload.email))
-    .limit(1);
-  return { id: existing!.id, created: false };
-}
-
-/**
- * Taking a problem. Append-only. When `signupId` is given the caller has
- * already verified the sign token for it; the email is then taken from the
- * signature, never from the request.
- */
-export async function createTake(
-  payload: TakePayload,
-  signupId: string | null,
-  meta: RequestMeta,
-): Promise<boolean> {
-  const db = getDb();
-  if (!db) throw new Error("DATABASE_URL is not configured");
-
-  let email = payload.email;
-  if (signupId) {
-    const [row] = await db
-      .select({ email: signups.email })
-      .from(signups)
-      .where(eq(signups.id, signupId))
-      .limit(1);
-    if (!row) return false;
-    email = row.email;
-  }
-  if (!email) return false;
-
-  await db.insert(takes).values({
-    signupId,
-    email,
-    handle: payload.handle,
-    roles: payload.roles,
-    problems: payload.problems,
-    account: payload.account,
-    link: payload.link,
-    hours: payload.hours,
-    handWritten: payload.handWritten,
-    // Only meaningful for a linked, public signature; stored as asked.
-    showOnList: signupId ? payload.showOnList : false,
-    // Signing already gave permission to write; standalone asks for it.
-    consent: signupId ? true : payload.consent === true,
-    referrer: meta.referrer,
-    utm: meta.utm,
+    });
+    return { created: signupId !== null };
   });
-  return true;
 }
 
 /** Withdraw email consent. Reached from the unsubscribe link. */
@@ -125,9 +93,8 @@ function cityOf(location: string | null): string | null {
 }
 
 /**
- * Only opted-in signers, and only what they agreed to show: first name, city,
- * and — if they also ticked "show what I'm working on" — the name of the
- * problem they most recently took. Nothing else from `takes` ever leaves.
+ * Only opted-in members, and only what they agreed to show: first name, city,
+ * and the name of the problem they chose. Nothing else from `takes` ever leaves.
  * Nothing is fabricated: if three people have signed, this returns three.
  */
 export async function listRoster(limit = 500): Promise<RosterEntry[]> {
@@ -153,7 +120,8 @@ export async function listRoster(limit = 500): Promise<RosterEntry[]> {
 
   return rows.map((row) => ({
     firstName: firstNameOf(row.name),
-    workingOn: PROBLEM_NAME.get(row.working?.[0] ?? "") ?? null,
+    // A proposed problem ("other") is never named publicly; show the first real one.
+    workingOn: row.working?.map((id) => PROBLEM_NAME.get(id)).find(Boolean) ?? null,
     city: cityOf(row.location),
   }));
 }

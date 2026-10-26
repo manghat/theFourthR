@@ -182,3 +182,21 @@ Calls made on the owner's behalf ("you decide"), with the reason. Numbered; appe
     linking to its problem. It fills the First Question hero and the hand-off panel on `/`. Links are
     only the dependencies the `hard` texts name; long cross-links were cut for legibility. First
     Question has its own share card.
+43. **The fourteen are open: anyone can propose a problem that isn't on the list** (owner's call,
+    2026-10-26: "allow people to submit more directions if it is not included in the list"). The
+    form's "other" pick becomes "A problem that isn't here"; choosing it opens a required field
+    ("What's the problem we're missing?", at least a sentence), saved privately to `takes.proposal`
+    (migration `0002_takes_proposal.sql`, additive). The problems section ends with a dashed
+    "15?" card, "Missing a problem?", linking to `/problems/take?p=other`. A proposal is read like any
+    take; if it belongs on the list, it is added by hand. Nothing proposed is published.
+44. **Joining is one form, not two steps** (owner's call, 2026-10-26: "'Count me in' alongside just the
+    name, email, and city does not really make as much sense… merge these two into one step").
+    Supersedes the two-step split of #3/#24/#41. One "Count me in" form in two parts: *i. How you'd
+    help* (what you do, which problem or a proposed one, what you've done that's closest, a link, time)
+    and *ii. Who you are* (name, email, city, public tick, consent). One request to `/api/join` writes
+    the signup and the take in one transaction; `/api/sign`, `/api/take` and the take token are gone.
+    One public tick now covers name, city and the problem chosen (never a proposed one, never what
+    was written). A repeat email keeps the first signup untouched, stores the new answer unlinked,
+    and gets the same response, so the form can't reveal who has joined. `/problems/take?p=…` shows
+    the same form with problems preselected. Trade-off accepted: joining now asks for a few honest
+    lines of what you've done, so it's heavier than a bare signature, by design (#35).

@@ -6,7 +6,7 @@ import { PROBLEM_IDS } from "@/content/problems";
 import { OTHER } from "@/content/take";
 import { MAX } from "@/lib/limits";
 
-import { TakeForm } from "./TakeForm";
+import { JoinForm } from "./JoinForm";
 
 const TAKEABLE = new Set<string>([...PROBLEM_IDS, OTHER.id]);
 
@@ -18,5 +18,5 @@ const TAKEABLE = new Set<string>([...PROBLEM_IDS, OTHER.id]);
 export function TakeFromUrl() {
   const params = useSearchParams();
   const initial = [...new Set(params.getAll("p"))].filter((id) => TAKEABLE.has(id)).slice(0, MAX.problems);
-  return <TakeForm mode={{ kind: "standalone", initial }} />;
+  return <JoinForm initial={initial} />;
 }
