@@ -422,7 +422,7 @@ function Done({ stage }: { stage: Extract<Stage, { kind: "done" }> }) {
       <p>{DONE.next}</p>
       <div className="links">
         {taken ? (
-          <Link prefetch={false} href="/problems" className="textlink">
+          <Link prefetch={false} href="/first-question#problems" className="textlink">
             {DONE.problemsLink} <span aria-hidden="true">→</span>
           </Link>
         ) : (

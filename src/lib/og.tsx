@@ -50,3 +50,28 @@ export function LadderCard({ kicker, foot }: { kicker: string; foot: string }) {
     </div>
   );
 }
+
+/** First Question's share card: the name, the tagline in blue, the count of problems. */
+export function QuestionCard({ name, tagline, foot }: { name: string; tagline: string; foot: string }) {
+  return (
+    <div
+      style={{
+        width: "100%", height: "100%", display: "flex", flexDirection: "column",
+        justifyContent: "space-between", background: "#f3efe6", color: "#16130e",
+        padding: "64px 72px", fontFamily: "Newsreader",
+      }}
+    >
+      <div style={{ display: "flex", fontFamily: "Public Sans", fontSize: 22, letterSpacing: 2, color: "#4b463d" }}>
+        THE FIRST WORK OF THE FOURTH R
+      </div>
+      <div style={{ display: "flex", flexDirection: "column" }}>
+        <div style={{ display: "flex", fontSize: 150, fontWeight: 300, letterSpacing: -5, lineHeight: 0.95 }}>{name}</div>
+        <div style={{ display: "flex", fontSize: 54, fontStyle: "italic", color: "#2438a6", marginTop: 18 }}>{tagline}</div>
+      </div>
+      <div style={{ display: "flex", justifyContent: "space-between", fontSize: 30, color: "#16130e" }}>
+        <span>{foot}</span>
+        <span style={{ fontFamily: "Public Sans", fontSize: 22, color: "#4b463d" }}>thefourthr.now</span>
+      </div>
+    </div>
+  );
+}

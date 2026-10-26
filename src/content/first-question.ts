@@ -13,6 +13,7 @@ export const FQ = {
   name: "First Question",
   tagline: "Learning that starts where you’re curious.",
   lede: "For most of us, school was a place to give the right answer. Our questions waited at the door. First Question opens it: learning that starts from what the learner wants to know, on solid foundations, with teachers who have time to teach.",
+  seeProblems: "See the fourteen problems",
   description:
     "The first work of The Fourth R: learning that starts where you’re curious. Fourteen open problems, and a place for capable people to help build it.",
 } as const;
@@ -77,8 +78,9 @@ export const PRINCIPLES: { lead: string; rest: string }[] = [
   },
 ];
 
-export const UNKNOWN = {
-  label: "What we don’t know yet",
+/** The fourteen, in full: they live here now (/problems redirects). */
+export const PROBLEMS_INTRO = {
+  label: "The fourteen problems",
   hook: "Fourteen hard problems stand between us and a school built on *curiosity*. Bring what you know.",
-  link: "Read the fourteen problems",
+  lead: "We don’t have the blueprint, and we won’t pretend to. These are the questions, not the answers. Each one names the work others have already done, so you can start where they stopped.",
 } as const;

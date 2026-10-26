@@ -130,7 +130,7 @@ export function interviewPrompt(problemIds: string[]): string {
   const which =
     chosen.length > 0
       ? chosen.map((p) => `“${p.name}” — ${p.oneLiner}`).join("\n")
-      : "(I haven’t picked one yet — help me choose from thefourthr.now/problems.)";
+      : "(I haven’t picked one yet — help me choose from thefourthr.now/first-question#problems.)";
   return [
     "Interview me, one question at a time, so I can volunteer for First Question, the first work of The Fourth R (thefourthr.now): a non-partisan, public-good effort to rebuild learning around the learner’s own question.",
     "",

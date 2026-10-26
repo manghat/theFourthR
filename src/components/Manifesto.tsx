@@ -1,7 +1,4 @@
-import Link from "next/link";
-
 import { NOTES, type Clause } from "@/content/manifesto";
-import { GROUPS, problemsIn } from "@/content/problems";
 import { Inline } from "./Inline";
 
 const ACCENT = ["Reimagine", "curiosity"];
@@ -116,57 +113,6 @@ export function Principles({
             </li>
           ))}
         </ol>
-      </div>
-    </section>
-  );
-}
-
-/** The fourteen, as an index under a one-line hook. */
-export function Unknown({
-  label,
-  hook,
-  link,
-  after,
-}: {
-  label: string;
-  hook: string;
-  link: string;
-  after?: React.ReactNode;
-}) {
-  return (
-    <section id="unknown" className="section" aria-labelledby="unknown-title">
-      <div className="wrap">
-        <header className="section-head">
-          <p className="label">{label}</p>
-          <h2 id="unknown-title" className="h2 hook">
-            <Inline text={hook} />
-          </h2>
-        </header>
-        <div className="unknown-body">
-          <div className="problem-index">
-            {GROUPS.map((group) => (
-              <div key={group.id} className="pi-group" data-reveal>
-                <h3 className="label">{group.name}</h3>
-                <ol>
-                  {problemsIn(group.id).map((p) => (
-                    <li key={p.id}>
-                      <Link prefetch={false} href={`/problems#${p.id}`}>
-                        <span>{p.name}</span>
-                        <span className="go" aria-hidden="true">→</span>
-                      </Link>
-                    </li>
-                  ))}
-                </ol>
-              </div>
-            ))}
-          </div>
-          <p className="unknown-cta">
-            <Link prefetch={false} href="/problems" className="textlink">
-              {link} <span aria-hidden="true">→</span>
-            </Link>
-          </p>
-          {after}
-        </div>
       </div>
     </section>
   );

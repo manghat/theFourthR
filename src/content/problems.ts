@@ -5,7 +5,7 @@
  * carrying real, named prior art so a reader can check we did our homework.
  *
  * Ids are stable — they are stored in `signups.sub_pieces` and used as
- * `/problems#id` anchors.
+ * `/first-question#id` anchors (and the atlas).
  */
 
 export type GroupId = "understanding" | "teaching" | "reach" | "record";

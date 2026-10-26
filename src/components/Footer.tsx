@@ -14,7 +14,7 @@ export function Footer() {
           <nav className="footer-nav" aria-label="Footer">
             <Link prefetch={false} href="/">The manifesto</Link>
             <Link prefetch={false} href="/first-question">First Question</Link>
-            <Link prefetch={false} href="/problems">The fourteen problems</Link>
+            <Link prefetch={false} href="/first-question#problems">The fourteen problems</Link>
             <Link prefetch={false} href="/signed">Who’s in</Link>
             <Link prefetch={false} href="/first-question#sign">Join the work</Link>
             <Link prefetch={false} href="/privacy">Privacy</Link>

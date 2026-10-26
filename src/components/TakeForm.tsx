@@ -463,7 +463,7 @@ export function TakeDone({ result }: { result: TakeResult }) {
         </Link>
       </div>
       <div className="links">
-        <Link prefetch={false} href="/problems" className="textlink">
+        <Link prefetch={false} href="/first-question#problems" className="textlink">
           {TAKE.done.problemsLink} <span aria-hidden="true">→</span>
         </Link>
       </div>

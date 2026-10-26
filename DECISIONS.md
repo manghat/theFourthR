@@ -171,3 +171,14 @@ Calls made on the owner's behalf ("you decide"), with the reason. Numbered; appe
       common (absorbs "A public good"). Cut: "The learner's question comes first" (it's now the page's
       name) and "Both kinds of skill count" (lives in problem "Evidence of real understanding").
       "Non-partisan" moves to clause I of `/`, where the protests are discussed.
+42. **The fourteen problems live on First Question; `/problems` is gone** (owner's call, 2026-10-26:
+    "the first question needs to have all of the problems and a more detailed view"). `/problems`
+    308-redirects to `/first-question#problems`. Each problem is a native `<details>`: name and
+    one-liner closed; what makes it hard, prior art ("start where others stopped") and "I can help
+    with this" (to `/problems/take?p=id`) open. Works without JS; a small client helper adds
+    open-on-#hash, open/close all, and a sticky rail marking the current group. New signature visual:
+    **the atlas**, the fourteen drawn as four constellations around a blue "?", code-drawn SVG,
+    interactive with CSS `:has()` alone (hover/focus names a star and lights its links), each star
+    linking to its problem. It fills the First Question hero and the hand-off panel on `/`. Links are
+    only the dependencies the `hard` texts name; long cross-links were cut for legibility. First
+    Question has its own share card.

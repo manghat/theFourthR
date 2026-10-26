@@ -1,5 +1,6 @@
 import Link from "next/link";
 
+import { Atlas } from "@/components/Atlas";
 import { Hero } from "@/components/Hero";
 import { Clauses } from "@/components/Manifesto";
 import { RosterList } from "@/components/RosterList";
@@ -39,14 +40,17 @@ export default async function Home() {
           <header className="section-head">
             <p className="label" id="first-title">{MANDATE.label}</p>
           </header>
-          <Link prefetch={false} href={FQ.path} className="mandate">
-            <span className="mandate-name">{FQ.name}</span>
-            <span className="mandate-tag">{FQ.tagline}</span>
-            <span className="mandate-body">{MANDATE.body}</span>
-            <span className="mandate-go">
-              {MANDATE.link} <span aria-hidden="true">→</span>
-            </span>
-          </Link>
+          <div className="mandate">
+            <Link prefetch={false} href={FQ.path} className="mandate-text">
+              <span className="mandate-name">{FQ.name}</span>
+              <span className="mandate-tag">{FQ.tagline}</span>
+              <span className="mandate-body">{MANDATE.body}</span>
+              <span className="mandate-go">
+                {MANDATE.link} <span aria-hidden="true">→</span>
+              </span>
+            </Link>
+            <Atlas className="atlas-panel" />
+          </div>
           <p className="mandate-later">{MANDATE.later}</p>
         </div>
       </section>
