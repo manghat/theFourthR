@@ -14,6 +14,8 @@ export const MAX = {
   problems: 2,
   /** A problem not on the list, named in the person's own words. */
   proposal: 2000,
+  /** "Something else" under What you do. */
+  roleOther: 200,
 } as const;
 
 /** "Two or three sentences at least" — the cheapest seriousness filter. */

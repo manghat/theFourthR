@@ -72,6 +72,8 @@ export const takes = pgTable(
 
     /** What they do: role ids from content/take.ts ROLES. Added for DECISIONS.md #35. */
     roles: text("roles").array().notNull().default([]),
+    /** With the `other` role: what else they do, in their words. DECISIONS.md #45. */
+    roleOther: text("role_other"),
     /** Zero to two problem ids from content/problems.ts, or `other`. */
     problems: text("problems").array().notNull(),
     /** With `other`: the problem we're missing, in their words. DECISIONS.md #43. */

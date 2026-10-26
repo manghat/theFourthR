@@ -23,6 +23,8 @@ export const ROLES = [
   { id: "fund", label: "Fund" },
   { id: "story", label: "Tell the story" },
   { id: "doors", label: "Open doors to schools or government" },
+  /** Opens a field to say what, in their words (`takes.role_other`, DECISIONS.md #45). */
+  { id: "other", label: "Something else" },
 ] as const;
 
 export type RoleId = (typeof ROLES)[number]["id"];
@@ -55,6 +57,10 @@ export const TAKE = {
   roles: {
     legend: "What you do",
     hint: "Pick any that fit.",
+  },
+  roleOther: {
+    label: "What else do you do?",
+    why: "In a few words. Law, policy, illustration, running events: anything you’d bring.",
   },
   problems: {
     legend: "Which problem could you help with?",
@@ -91,6 +97,7 @@ export const TAKE = {
 
   errors: {
     roles: "Pick at least one thing you do.",
+    roleOther: "Say what else you do, in a few words.",
     tooMany: "Two at most.",
     proposal: "Name the problem in a sentence or two.",
     account: "Say a little more. Two or three sentences at least.",

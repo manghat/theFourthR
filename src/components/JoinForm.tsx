@@ -16,9 +16,9 @@ import { firstNameOf, problemPhrase } from "@/lib/phrases";
  */
 export type JoinResult = { first: string; roles: RoleId[]; problems: string[] };
 
-type Field = "roles" | "proposal" | "account" | "link" | "hours" | "name" | "email" | "consent" | "form";
+type Field = "roles" | "roleOther" | "proposal" | "account" | "link" | "hours" | "name" | "email" | "consent" | "form";
 type Errors = Partial<Record<Field, string>>;
-const ORDER: Field[] = ["roles", "proposal", "account", "link", "hours", "name", "email", "consent"];
+const ORDER: Field[] = ["roles", "roleOther", "proposal", "account", "link", "hours", "name", "email", "consent"];
 
 const fill = (s: string, vars: Record<string, string>) =>
   s.replace(/\{(\w+)\}/g, (_, k: string) => vars[k] ?? "");
@@ -36,6 +36,7 @@ export function JoinForm({
   const uid = useId();
   const [roles, setRoles] = useState<RoleId[]>([]);
   const [problems, setProblems] = useState<string[]>(initial);
+  const [roleOther, setRoleOther] = useState("");
   const [proposal, setProposal] = useState("");
   const [account, setAccount] = useState("");
   const [link, setLink] = useState("");
@@ -53,6 +54,7 @@ export function JoinForm({
 
   const refs = {
     roles: useRef<HTMLParagraphElement>(null),
+    roleOther: useRef<HTMLInputElement>(null),
     proposal: useRef<HTMLTextAreaElement>(null),
     account: useRef<HTMLTextAreaElement>(null),
     link: useRef<HTMLInputElement>(null),
@@ -68,6 +70,7 @@ export function JoinForm({
 
   const full = problems.length >= MAX.problems;
   const proposing = problems.includes(OTHER.id);
+  const otherRole = roles.includes("other");
   const toggle = (id: string) => setProblems((x) => (x.includes(id) ? x.filter((v) => v !== id) : [...x, id]));
   const toggleRole = (id: RoleId) => {
     setRoles((x) => (x.includes(id) ? x.filter((v) => v !== id) : [...x, id]));
@@ -77,6 +80,7 @@ export function JoinForm({
   function validate(): Errors {
     const e: Errors = {};
     if (roles.length === 0) e.roles = TAKE.errors.roles;
+    if (otherRole && roleOther.trim().length < 2) e.roleOther = TAKE.errors.roleOther;
     if (proposing && proposal.trim().length < MIN_PROPOSAL) e.proposal = TAKE.errors.proposal;
     if (account.trim().length < MIN_ACCOUNT) e.account = TAKE.errors.account;
     if (link.trim() && !normaliseLink(link)) e.link = TAKE.errors.link;
@@ -108,6 +112,7 @@ export function JoinForm({
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
           roles,
+          roleOther: otherRole ? roleOther : null,
           problems,
           proposal: proposing ? proposal : null,
           account,
@@ -187,6 +192,29 @@ export function JoinForm({
             ))}
           </div>
           {errorText("roles", true)}
+          {otherRole ? (
+            <div className="field">
+              <label htmlFor={`${uid}-roleOther`}>{TAKE.roleOther.label}</label>
+              <span id={why("roleOther")} className="hint">
+                {TAKE.roleOther.why}
+              </span>
+              <input
+                ref={refs.roleOther}
+                id={`${uid}-roleOther`}
+                className="input"
+                maxLength={MAX.roleOther}
+                value={roleOther}
+                onChange={(e) => {
+                  setRoleOther(e.target.value);
+                  if (e.target.value.trim().length >= 2) clear("roleOther");
+                }}
+                aria-invalid={errors.roleOther ? true : undefined}
+                aria-describedby={describe(why("roleOther"), err("roleOther"))}
+                required
+              />
+              {errorText("roleOther")}
+            </div>
+          ) : null}
         </fieldset>
 
         <fieldset aria-describedby={why("problems")}>

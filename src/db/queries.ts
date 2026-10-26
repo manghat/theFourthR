@@ -47,6 +47,7 @@ export async function createJoin(payload: JoinPayload, meta: RequestMeta): Promi
       email: payload.email,
       handle: payload.name,
       roles: payload.roles,
+      roleOther: payload.roleOther,
       problems: payload.problems,
       proposal: payload.proposal,
       account: payload.account,

@@ -32,6 +32,8 @@ export const joinSchema = z
       .array(z.enum(ROLE_IDS))
       .min(1, TAKE.errors.roles)
       .transform((list) => [...new Set(list)]),
+    /** Required, in their words, when they pick "Something else" (DECISIONS.md #45). */
+    roleOther: z.string().max(MAX.roleOther).nullish(),
     /** Optional since DECISIONS.md #35: a funder or storyteller may pick none. */
     problems: z
       .array(z.enum(TAKEABLE))
@@ -68,11 +70,16 @@ export const joinSchema = z
   .transform((d) => ({
     ...d,
     location: clean(d.location),
+    roleOther: d.roles.includes("other") ? clean(d.roleOther) : null,
     // Kept only alongside the "other" pick it describes.
     proposal: d.problems.includes(OTHER.id) ? clean(d.proposal) : null,
     link: d.link?.trim() ? normaliseLink(d.link) : null,
     linkGiven: Boolean(d.link?.trim()),
   }))
+  .refine((d) => !d.roles.includes("other") || (d.roleOther ?? "").length >= 2, {
+    message: TAKE.errors.roleOther,
+    path: ["roleOther"],
+  })
   .refine((d) => !d.problems.includes(OTHER.id) || (d.proposal ?? "").length >= MIN_PROPOSAL, {
     message: TAKE.errors.proposal,
     path: ["proposal"],

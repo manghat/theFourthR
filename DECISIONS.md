@@ -200,3 +200,7 @@ Calls made on the owner's behalf ("you decide"), with the reason. Numbered; appe
     and gets the same response, so the form can't reveal who has joined. `/problems/take?p=…` shows
     the same form with problems preselected. Trade-off accepted: joining now asks for a few honest
     lines of what you've done, so it's heavier than a bare signature, by design (#35).
+45. **"Something else" under What you do** (owner's call, 2026-10-26: "for each, there should be
+    another option that allows the user to provide input"). Roles gain an `other` id; picking it opens
+    a required short field ("What else do you do?"), saved privately to `takes.role_other`
+    (migration `0003_takes_role_other.sql`, additive). Problems already had theirs (#43).
