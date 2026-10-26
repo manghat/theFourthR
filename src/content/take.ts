@@ -106,10 +106,10 @@ export const TAKE = {
   },
 
   done: {
-    readByPerson: "A person will read it, start to finish.",
+    readByPerson: "A person will read every word.",
     fit: "When there are enough people on {problems}, we’ll put you in a room together and start.",
     fitNone: "When there’s a room your skills fit, we’ll write.",
-    proposed: "We’ll read the problem you named too. If it belongs on the list, it goes up.",
+    proposed: "If the problem you named belongs on the list, it goes up.",
   },
 } as const;
 

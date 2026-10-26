@@ -49,9 +49,7 @@ export const SIGN = {
 
 export const DONE = {
   eyebrow: "You’re in",
-  title: "You’re in, {first}.",
-  reflectProblems: "Thank you for saying how you’d help with {problems}.",
-  reflectRoles: "Thank you for saying what you’re good at.",
+  title: "Thank you, {first}.",
   problemsLink: "Back to the problems",
   listLink: "See who’s taking part",
 } as const;

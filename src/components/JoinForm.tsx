@@ -502,6 +502,8 @@ function ReadNote({ problems }: { problems: string[] }) {
 
 function JoinDone({ result }: { result: JoinResult }) {
   const head = useRef<HTMLHeadingElement>(null);
+  // A proposed problem has no room yet; only the listed ones do.
+  const named = result.problems.filter((p) => p !== OTHER.id);
   useEffect(() => head.current?.focus(), []);
   return (
     <div className="done" aria-live="polite">
@@ -510,13 +512,10 @@ function JoinDone({ result }: { result: JoinResult }) {
         {fill(DONE.title, { first: result.first })}
       </h3>
       <p>
-        {result.problems.length > 0
-          ? fill(DONE.reflectProblems, { problems: problemPhrase(result.problems) })
-          : DONE.reflectRoles}{" "}
         {TAKE.done.readByPerson}
         {result.problems.includes(OTHER.id) ? ` ${TAKE.done.proposed}` : null}
       </p>
-      <p>{result.problems.some((p) => p !== OTHER.id) ? fill(TAKE.done.fit, { problems: problemPhrase(result.problems.filter((p) => p !== OTHER.id)) }) : TAKE.done.fitNone}</p>
+      <p>{named.length > 0 ? fill(TAKE.done.fit, { problems: problemPhrase(named) }) : TAKE.done.fitNone}</p>
       <div className="links">
         <Link prefetch={false} href="/first-question#problems" className="textlink">
           {DONE.problemsLink} <span aria-hidden="true">→</span>
