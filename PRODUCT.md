@@ -1,9 +1,9 @@
 # Product
 
-> Synthesized from the resolved wayfinder tickets in `.scratch/manifesto/`
+> Synthesized from the resolved wayfinder tickets in `archive/july-manifesto/` (local only)
 > (decisions #1–#37). Where this file and those tickets disagree, the tickets win.
-> `.scratch/manifesto/COPY.md` remains the authoritative source of every string
-> the site ships; this file governs strategy and design, never wording.
+> The site's words live in `src/content/*.ts` (the July `COPY.md` is superseded; see BRIEF.md and
+> DECISIONS.md for the October redo). This file governs strategy and design, never wording.
 
 ## Register
 

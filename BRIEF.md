@@ -1,7 +1,7 @@
 # BRIEF — The Fourth R, the redo
 
 Intake: 2026-10-11. Branch `redo` (the July site stays on `main`). Sources: this intake, plus the
-prior record in `.scratch/manifesto/` (JOURNAL #1–#45, COPY.md, tickets 10–13). Where this brief and
+prior record in `archive/july-manifesto/` (local only) (JOURNAL #1–#45, COPY.md, tickets 10–13). Where this brief and
 the old record disagree, **this brief wins** — "everything reopens."
 
 ## The business and the goal

@@ -42,3 +42,9 @@ next-env.d.ts
 
 # superseded intermediate QA shots (final sets live in qa/final and qa/take)
 /qa/*.png
+
+# local-only: agent tooling and the July 2026 planning archive (private notes, not for the public repo)
+/.claude/
+/.agents/
+/skills-lock.json
+/archive/
