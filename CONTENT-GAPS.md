@@ -3,9 +3,9 @@
 What the site needs from a human before (or soon after) launch. Nothing here is papered over with
 invented content; each gap is handled honestly in the build as described.
 
-1. **The work repo is private.** `github.com/manghat/theFourthR` 404s for strangers. The site promises
-   to build "in public", so: make a public repo (or org) for the work, then set `SITE.repoUrl` in
-   `src/content/site.ts`. Until then no page links to it. *(Owner decision; was ticket 11.)*
+1. ~~**The work repo is private.**~~ **Resolved 2026-12-17:** `github.com/manghat/theFourthR` is
+   public and `SITE.repoUrl` in `src/content/site.ts` points to it, so the footer links to it
+   ("The work"). *(Was ticket 11.)*
 2. **`hello@thefourthr.now` must receive mail.** It's published in the signature block, footer,
    privacy page and email. Not verified from here.
 3. **Resend is not configured** (no API key, sending domain unverified). Signing works without it;

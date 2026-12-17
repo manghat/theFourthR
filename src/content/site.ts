@@ -19,11 +19,10 @@ export const SITE = {
   contactEmail: "hello@thefourthr.now",
 
   /**
-   * The open work repo. `null` while `github.com/manghat/theFourthR` is
-   * private: a link that 404s for strangers is worse than no link
-   * (CONTENT-GAPS.md #1). Set it and every "the work" link appears.
+   * The open work repo (public since 2026-12-17, CONTENT-GAPS.md #1).
+   * Set to `null` to hide every "the work" link.
    */
-  repoUrl: null as string | null,
+  repoUrl: "https://github.com/manghat/theFourthR" as string | null,
 } as const;
 
 /** Every value that may still carry a `[[PLACEHOLDER]]`. */
