@@ -1,11 +1,24 @@
 import type { Metadata } from "next";
 
 import { Atlas } from "@/components/Atlas";
-import { Clauses, Principles } from "@/components/Manifesto";
+import {
+  BuildArchitecture,
+  BuildContribute,
+  BuildDemo,
+  BuildRoadmap,
+  BuildSpec,
+  BuildTenets,
+  BuildWhy,
+} from "@/components/Build";
 import { ProblemsSection } from "@/components/ProblemsSection";
 import { SignBlock } from "@/components/SignBlock";
-import { FQ, FQ_CLAUSES, PRINCIPLES, PRINCIPLES_TITLE } from "@/content/first-question";
+import { BUILD, BUILD_HERO } from "@/content/build";
+import { FQ } from "@/content/first-question";
 import { ASK } from "@/content/join";
+import "./build.css";
+
+/** The repo bar's numbers are cached for an hour (lib/github.ts). */
+export const revalidate = 3600;
 
 export const metadata: Metadata = {
   title: `${FQ.name}: ${FQ.tagline}`,
@@ -18,6 +31,7 @@ export const metadata: Metadata = {
 /**
  * The first mandate, and the home of the fourteen problems (DECISIONS.md #33,
  * #42). It dives straight into learning: none of the institutions framing on `/`.
+ * Since #47 it leads with the first build, the open-source tutor, shown working.
  */
 export default function FirstQuestionPage() {
   return (
@@ -31,9 +45,13 @@ export default function FirstQuestionPage() {
             </h1>
             <p className="fq-tag">{FQ.tagline}</p>
             <p className="lead fq-lede">{FQ.lede}</p>
+            <p className="fq-build">{FQ.buildLine}</p>
             <div className="hero-actions">
-              <a href="#sign" className="btn btn-primary">
-                {ASK.button} <span className="arrow" aria-hidden="true">→</span>
+              <a href="#demo" className="btn btn-primary">
+                {BUILD_HERO.ctaPrimary} <span aria-hidden="true">↓</span>
+              </a>
+              <a href={BUILD.repoUrl} className="btn btn-ghost">
+                {BUILD_HERO.ctaSecondary} <span aria-hidden="true">↗</span>
               </a>
               <a href="#problems" className="textlink">
                 {FQ.seeProblems} <span aria-hidden="true">↓</span>
@@ -44,8 +62,18 @@ export default function FirstQuestionPage() {
         </div>
       </section>
 
-      <Clauses id="why" label="Why we start here" clauses={FQ_CLAUSES} />
+      <div className="pm">
+        <BuildSpec />
+        <BuildWhy />
+        <BuildDemo />
+        <BuildTenets />
+        <BuildArchitecture />
+        <BuildRoadmap />
+      </div>
       <ProblemsSection />
+      <div className="pm">
+        <BuildContribute />
+      </div>
       <section className="section fq-ask" aria-label="The ask">
         <div className="wrap">
           <div className="fq-ask-inner">
@@ -59,7 +87,6 @@ export default function FirstQuestionPage() {
           </div>
         </div>
       </section>
-      <Principles numeral="IV" title={PRINCIPLES_TITLE} items={PRINCIPLES} />
       <SignBlock />
     </main>
   );

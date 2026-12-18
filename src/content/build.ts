@@ -1,9 +1,11 @@
 /**
- * `/` — The Fourth R as an open-source product manifesto (DECISIONS.md #46).
- * The first build is Broadly (github.com/manghat/boundless). Every claim about
- * the build is checkable in that repo; the eval figures are one dated run.
- * The full manifesto text moved to `/manifesto` (content/manifesto.ts).
+ * First Question's build: the open-source tutor and everything shown about it
+ * on `/first-question` (DECISIONS.md #46, #47). The first build is Broadly
+ * (github.com/manghat/boundless). Every claim about it is checkable in that
+ * repo; the eval figures are one dated run. `/` keeps the manifesto.
  */
+
+import { PRINCIPLES } from "./first-question";
 
 export const BUILD = {
   name: "Broadly",
@@ -12,19 +14,13 @@ export const BUILD = {
   licence: "AGPL-3.0",
 } as const;
 
-export const HOME_HERO = {
-  label: "An open-source manifesto",
-  title: "An answer is now the cheapest thing in the room.",
-  titleAccent: "Build learning on the question.",
-  lede: "The Fourth R is an open effort to rebuild public institutions for a world with AI in it, starting with learning. The first build is a tutor that won’t hand over the answer. It finds where your understanding ends, teaches one step at a time, and moves on only when you can show you’ve got it.",
+export const BUILD_HERO = {
   ctaPrimary: "Watch a session",
   ctaSecondary: "Read the code",
-  name: "The name: Resist, Reform, Re-create, Reimagine. The streets are doing the first two. This is the fourth: deciding what an institution is for, then building it in the open.",
-  manifestoLink: "Read the manifesto",
 } as const;
 
 export const SPEC: { k: string; v: string; note?: string }[] = [
-  { k: "mandate", v: "First Question", note: "learning that starts where you’re curious" },
+  { k: "part of", v: "The Fourth R", note: "its first mandate" },
   { k: "first build", v: "Broadly", note: "goal → route → tutor → learning map" },
   { k: "status", v: "Working prototype, for adults learning on their own" },
   { k: "since", v: "May 2026" },
@@ -36,7 +32,7 @@ export const SPEC: { k: string; v: string; note?: string }[] = [
 export const WHY = {
   sec: "01 · the problem",
   title: "School was built to reward the right answer. AI just made answers free.",
-  aside: "Three numbers, each sourced. They’re why we start with learning, and why now.",
+  aside: "Three numbers, each sourced. They’re why we start where we do, and why now.",
   facts: [
     {
       tag: "work is changing",
@@ -163,20 +159,43 @@ export const EVALS = {
 
 export type TenetStatus = "shipped" | "partly" | "not yet";
 
+type Tenet = { id: string; status: TenetStatus; title: string; why: string; label: string; now: string };
+
+/** The six principles keep the owner's words (DECISIONS.md #36–41); only the status is added. */
+const P = (lead: string) => {
+  const p = PRINCIPLES.find((x) => x.lead === lead);
+  if (!p) throw new Error(`No principle: ${lead}`);
+  return { title: p.lead, why: p.rest };
+};
+
 export const TENETS = {
   sec: "03 · tenets",
   title: "What we hold to, and where the code stands on each.",
   aside: "A tenet we can’t check in the code is a slogan. Each one says what’s true today, including where we fall short.",
-  items: [
-    { id: "T1", status: "shipped", title: "Ask before telling.", why: "Answers handed over freely raise practice scores and cut what learners can do alone. The tutor guesses with you first, teaches one fact, then checks.", label: "in the code", now: "Every Untangle step is hunch → teaching → check. The harness counts “hunch leak” and “premature advance” on every run." },
-    { id: "T2", status: "shipped", title: "No grades, no streaks, no leaderboards.", why: "Progress describes movement, not rank. Confidence is the learner’s own, said in words.", label: "in the code", now: "States run `not yet → in view → engaged → demonstrated`. The Gut Check is guessing / think so / sure, never a number." },
-    { id: "T3", status: "shipped", title: "The learner owns the meaning.", why: "The goal is in their words. Suggestions are offers. Nothing counts as learned until they accept it.", label: "in the code", now: "The learner writes their own purpose; it’s never drafted for them. Map updates are proposed and accepted one by one." },
-    { id: "T4", status: "shipped", title: "Every claim checked, every change tested.", why: "A tutor that teaches a wrong fact confidently is worse than none.", label: "in the code", now: "Every teaching shown is fact-checked by a second call. Each prompt is versioned and evaluated before release; runs are kept in `docs/evals/`." },
-    { id: "T5", status: "partly", title: "The record belongs to the learner.", why: "And to a guardian while they’re young. Not to a school, not to a company, not to us.", label: "today", now: "Maps are stored per learner, but in our database, behind a Google sign-in. A record the learner holds and carries is open problems 12 and 13." },
-    { id: "T6", status: "not yet", title: "Works where most learners are.", why: "Cheap phones, shared devices, patchy networks, their own language.", label: "today", now: "It needs a good connection, a Google account and English, and runs on a commercial model. That’s problems 08 and 09, and the reason the first users are adults." },
-    { id: "T7", status: "partly", title: "Held in common.", why: "Open source, owned by no one, in a form that can’t be sold.", label: "today", now: "AGPL-3.0, so any hosted fork must share its changes. There’s no organisation yet; we’ll choose its form in the open." },
-    { id: "T8", status: "not yet", title: "Children only after safety.", why: "Built with learners of any age, but nothing reaches a child before consent, privacy and harm testing are real.", label: "today", now: "Broadly is for adults learning on their own. Problems 05 and 11 come before any school." },
-  ] satisfies { id: string; status: TenetStatus; title: string; why: string; label: string; now: string }[],
+  groups: [
+    {
+      name: "In the tutor today",
+      items: [
+        { id: "T1", status: "shipped", title: "Ask before telling.", why: "Answers handed over freely raise practice scores and cut what learners can do alone. The tutor guesses with you first, teaches one fact, then checks.", label: "in the code", now: "Every Untangle step is hunch → teaching → check. The harness counts “hunch leak” and “premature advance” on every run." },
+        { id: "T2", status: "shipped", title: "No grades, no streaks, no leaderboards.", why: "Progress describes movement, not rank. Confidence is the learner’s own, said in words.", label: "in the code", now: "States run `not yet → in view → engaged → demonstrated`. The Gut Check is guessing / think so / sure, never a number." },
+        { id: "T3", status: "shipped", title: "The learner owns the meaning.", why: "The goal is in their words. Suggestions are offers. Nothing counts as learned until they accept it.", label: "in the code", now: "The learner writes their own purpose; it’s never drafted for them. Map updates are proposed and accepted one by one." },
+        { id: "T4", status: "shipped", title: "Every claim checked, every change tested.", why: "A tutor that teaches a wrong fact confidently is worse than none.", label: "in the code", now: "Every teaching shown is fact-checked by a second call. Each prompt is versioned and evaluated before release; runs are kept in `docs/evals/`." },
+      ],
+    },
+    {
+      name: "What we hold to",
+      items: [
+        { id: "T5", status: "partly", ...P("The record belongs to the learner."), label: "today", now: "Maps are stored per learner, but in our database, behind a Google sign-in. A record the learner holds and carries is open problems 12 and 13." },
+        { id: "T6", status: "not yet", ...P("Open to research."), label: "today", now: "Nothing is open to researchers yet. The eval reports and transcripts are public, but they come from simulated learners." },
+        { id: "T7", status: "not yet", ...P("Equity, by name."), label: "today", now: "Broadly doesn’t yet record enough about who a learner is to measure who gains. Problem 10 is where that starts." },
+        { id: "T8", status: "not yet", ...P("Built with the people who use it."), label: "today", now: "So far it’s tested on simulated learners in the harness. Real learners, and a published list of who took part, come before we call it working." },
+        { id: "T9", status: "not yet", ...P("Every rupee traced to what it did."), label: "today", now: "No money has come in yet. This applies from the first rupee. Problem 14." },
+        { id: "T10", status: "partly", ...P("Held in common."), label: "today", now: "AGPL-3.0, so any hosted fork must share its changes. The form it takes is still to be chosen, in the open." },
+        { id: "T11", status: "not yet", title: "Works where most learners are.", why: "Cheap phones, shared devices, patchy networks, their own language.", label: "today", now: "It needs a good connection, a Google account and English, and runs on a commercial model. That’s problems 08 and 09, and the reason the first users are adults." },
+        { id: "T12", status: "not yet", title: "Children only after safety.", why: "Built with learners of any age, but nothing reaches a child before consent, privacy and harm testing are real.", label: "today", now: "Broadly is for adults learning on their own. Problems 05 and 11 come before any school." },
+      ],
+    },
+  ] satisfies { name: string; items: Tenet[] }[],
 };
 
 export type ModState = "built" | "half" | "todo";
@@ -265,17 +284,8 @@ export const ROADMAP = {
   ] as { tone: "now" | "next" | "later"; chip: string; title: string; sub: string; items: { text: string; ref?: number }[] }[],
 };
 
-export const OPEN_PROBLEMS = {
-  sec: "06 · open problems",
-  title: "Fourteen problems between this prototype and a public good.",
-  aside: "Each has what makes it hard and the prior art to start from. Pick one you could move.",
-  /** Problems Broadly has made a start on. */
-  started: ["tutor"] as string[],
-  missing: { title: "A problem that isn’t here", group: "propose it" },
-};
-
 export const CONTRIBUTE = {
-  sec: "07 · contribute",
+  sec: "06 · contribute",
   title: "If you believe this and can help build it, join the work.",
   aside: "We read every answer. When there are enough people on a problem, we put them in a room and start.",
   run: {

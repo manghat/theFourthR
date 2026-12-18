@@ -218,3 +218,13 @@ Calls made on the owner's behalf ("you decide"), with the reason. Numbered; appe
     left out, never guessed). IBM Plex Mono joins as a third voice, for machinery only. The old home
     (four-R ladder, three clauses, the hand-off to First Question) moved whole to `/manifesto`.
     Naming (one name for Broadly and its repo) is still open.
+47. **The build belongs on First Question; `/` stays the manifesto** (owner's call, 2026-12-18, the same
+    day: "we actually want to update the first question page with all of this because that is the one
+    pertaining to learning"). Revises #46. `/` is restored exactly as before (ladder, three clauses,
+    the hand-off to First Question, join, roster); `/manifesto` 308-redirects to `/`. First Question
+    keeps its hero and atlas, adds one line on the build, and then runs: at a glance → the problem →
+    the session replay and evals → tenets → architecture → roadmap → the fourteen problems (in full,
+    as before) → contribute → the ask → join. The six principles are now tenets T5–T10, in the
+    owner's words, each with an honest status (four are "not yet"); the four tutor tenets and two
+    reach/safety tenets join them. The "Why we start here" clauses are replaced by the three sourced
+    numbers. The repo bar stays on every page.

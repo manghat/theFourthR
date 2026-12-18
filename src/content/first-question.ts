@@ -13,9 +13,12 @@ export const FQ = {
   name: "First Question",
   tagline: "Learning that starts where you’re curious.",
   lede: "For most of us, school was a place to give the right answer. Our questions waited at the door. First Question opens it: learning that starts from what the learner wants to know, on solid foundations, with teachers who have time to teach.",
+  /** DECISIONS.md #47: the page leads with the first build. */
+  buildLine:
+    "The first build is open source and working: a tutor that won’t hand over the answer. It finds where your understanding ends, teaches one step at a time, and moves on only when you can show you’ve got it.",
   seeProblems: "See the fourteen problems",
   description:
-    "The first work of The Fourth R: learning that starts where you’re curious. Fourteen open problems, and a place for capable people to help build it.",
+    "The first work of The Fourth R: learning that starts where you’re curious. An open-source tutor that asks before it tells, tested in public, and fourteen open problems for capable people to help build.",
 } as const;
 
 export const FQ_CLAUSES: Clause[] = [

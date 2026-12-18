@@ -108,8 +108,8 @@ signing, today's date stamps in beside it and the form gives way to "What would 
 
 ## Revision, December 2026 (DECISIONS.md #46)
 
-`/` is now an open-source product manifesto; the "Public Record" document lives on at `/manifesto`
-and `/first-question`. Same paper, ink and blue. A third typeface, **IBM Plex Mono**, carries only
+`/first-question` now leads with the open-source first build (#47); `/` stays the "Public Record"
+manifesto. Same paper, ink and blue. A third typeface, **IBM Plex Mono**, carries only
 machinery: status chips, ids, numbers, commands, the repo bar. Status is always shape + label, never
 colour alone (filled = shipped, half = partly/next, dashed = open). Home styles live in
-`src/app/home.css`, prefixed `pm-`.
+`src/app/first-question/build.css`, prefixed `pm-`.

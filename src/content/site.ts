@@ -8,9 +8,9 @@ export const SITE = {
   /** The canonical host — the apex redirects here (Vercel domain settings). */
   url: "https://www.thefourthr.now",
 
-  title: "The Fourth R — an open-source manifesto for learning with AI",
+  title: "The Fourth R — Resist. Reform. Re-create. Reimagine.",
   description:
-    "An open, non-partisan effort to rebuild public institutions for a world with AI, starting with learning. The first build is an open-source tutor that asks before it tells. See it work, read the code, take a problem.",
+    "A non-partisan manifesto for reimagining public institutions, starting with learning: First Question. Read it in three minutes. If you can help build it, join the work.",
 
   signer: "Ashwin Manghat",
   /** Shown on the author’s signature line. */

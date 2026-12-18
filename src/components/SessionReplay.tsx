@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 
-import { DEMO, type Frame } from "@/content/home";
+import { DEMO, type Frame } from "@/content/build";
 
 const START = 3;
 

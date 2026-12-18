@@ -60,7 +60,7 @@ export const STANDING = {
   notFound: {
     title: "Nothing here.",
     body: "This page doesn’t exist — yet. The manifesto does.",
-    link: "Go to the home page",
+    link: "Read the manifesto",
   },
   footerLine: "A manifesto in progress. Non-partisan. Not for sale.",
 } as const;

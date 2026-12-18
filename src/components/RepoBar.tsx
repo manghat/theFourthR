@@ -1,4 +1,4 @@
-import { BUILD } from "@/content/home";
+import { BUILD } from "@/content/build";
 import { SITE } from "@/content/site";
 import { repoStats } from "@/lib/github";
 
