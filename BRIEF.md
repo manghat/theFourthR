@@ -13,7 +13,7 @@ the old record disagree, **this brief wins** — "everything reopens."
   building what comes next. It scales to every public sphere (the long vision). **Education is the
   first mandate**, and in education, reimagining starts with **curiosity**. *(Supersedes #15's
   "curiosity is the fourth R" and the "R they left off the list" gloss.)*
-- **Kind:** a movement / manifesto site with a signing flow. Not a product, not a startup.
+- **Kind:** a movement / manifesto site with a signing flow. Not a startup. *(Since 2026-12-18 the home page leads with the open-source first build, Broadly — DECISIONS.md #46. Still nothing for sale.)*
 - **Primary action:** sign the manifesto. **Then:** say what you'd bring (piece → specific open
   problem). **Secondary:** read the open problems and argue in the open work repo.
 - **Success at 90 days:** people who named a *specific* problem, posted in the work surface, did a

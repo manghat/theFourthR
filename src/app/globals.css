@@ -26,6 +26,8 @@
      preloading it cost the LCP text its bandwidth (BUILD_NOTES.md). */
   --serif-italic: var(--font-newsreader-italic), "Iowan Old Style", Georgia, serif;
   --sans: var(--font-public-sans), system-ui, -apple-system, "Segoe UI", sans-serif;
+  /* The third voice: machinery only — status, ids, numbers, code (DECISIONS.md #46). */
+  --mono: var(--font-plex-mono), ui-monospace, "SF Mono", Menlo, Consolas, monospace;
 
   --t-micro: 0.8125rem;
   --t-small: 0.9375rem;
@@ -892,3 +894,18 @@ textarea.input { min-height: 104px; resize: vertical; line-height: 1.45; }
 .atlas:has(.star.g-reach:is(:hover,:focus-visible)) .atlas-label.g-reach { fill: var(--accent); }
 .atlas:has(.star.g-record:is(:hover,:focus-visible)) .atlas-label.g-record { fill: var(--accent); }
 .atlas:has(.star:is(:hover,:focus-visible)) .atlas-cap-idle { opacity: 0; }
+
+/* -------------------------------------------------------------------------- */
+/* Repo bar — where the work lives, on every page (DECISIONS.md #46)          */
+/* -------------------------------------------------------------------------- */
+
+.repobar { background: var(--ink); color: #cfc8b8; font: 400 0.8125rem / 1.3 var(--mono); }
+.repobar-inner { display: flex; align-items: center; gap: 6px var(--s5); min-height: 40px; flex-wrap: wrap; padding-block: 6px; }
+.repobar a { color: var(--paper); text-decoration: none; }
+.repobar a:hover { color: #b9c3ff; }
+.repobar a:focus-visible { outline-color: #b9c3ff; }
+.repobar-pill { border: 1px solid #6b655a; border-radius: 999px; padding: 1px 8px; font-size: 0.6875rem; color: #b8b0a0; }
+.repobar-sep { color: #5d574c; }
+.repobar-dim { color: #9a9282; }
+.repobar-gap { flex: 1; }
+@media (max-width: 759px) { .repobar-wide, .repobar-sep { display: none; } }

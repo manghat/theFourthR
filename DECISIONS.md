@@ -204,3 +204,17 @@ Calls made on the owner's behalf ("you decide"), with the reason. Numbered; appe
     another option that allows the user to provide input"). Roles gain an `other` id; picking it opens
     a required short field ("What else do you do?"), saved privately to `takes.role_other`
     (migration `0003_takes_role_other.sql`, additive). Problems already had theirs (#43).
+46. **The home page is an open-source product manifesto, led by the first build** (owner's call,
+    2026-12-18: "take a step back and look at this completely as a tech product manifesto"; approved
+    from `prototypes/product-manifesto`). Revises BRIEF "not a product": `/` now shows the product,
+    but nothing is for sale. The first build is **Broadly** (`github.com/manghat/boundless`,
+    AGPL-3.0), the tutor the owner has been building since May 2026. `/` runs: thesis → the problem
+    (three sourced numbers) → a real Untangle session from Broadly's eval harness, stepped through,
+    labelled as a simulated learner → the latest eval run → eight tenets, each with its status in the
+    code (shipped / partly / not yet, gaps included: Google sign-in, commercial model, English, adults
+    only) → architecture with the fourteen problems placed in it → an undated roadmap ("next" from
+    open issues) → the problems as issues → how to contribute → the join form. A repo bar on every page
+    reads open/closed issues and last push live from GitHub (hourly cache; on failure the figure is
+    left out, never guessed). IBM Plex Mono joins as a third voice, for machinery only. The old home
+    (four-R ladder, three clauses, the hand-off to First Question) moved whole to `/manifesto`.
+    Naming (one name for Broadly and its repo) is still open.

@@ -1,10 +1,11 @@
 import type { Metadata, Viewport } from "next";
-import { Newsreader, Public_Sans } from "next/font/google";
+import { IBM_Plex_Mono, Newsreader, Public_Sans } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 
 import { Footer } from "@/components/Footer";
 import { Masthead } from "@/components/Masthead";
 import { Observe } from "@/components/Observe";
+import { RepoBar } from "@/components/RepoBar";
 import { SITE } from "@/content/site";
 import "./globals.css";
 
@@ -32,6 +33,15 @@ const newsreaderItalic = Newsreader({
 const publicSans = Public_Sans({
   variable: "--font-public-sans",
   subsets: ["latin"],
+  display: "swap",
+  preload: false,
+});
+
+/* Mono carries the machinery (status, ids, numbers). Never the LCP text, so not preloaded. */
+const plexMono = IBM_Plex_Mono({
+  variable: "--font-plex-mono",
+  subsets: ["latin"],
+  weight: ["400", "500", "600"],
   display: "swap",
   preload: false,
 });
@@ -74,7 +84,7 @@ export default function RootLayout({
     <html
       lang="en"
       data-scroll-behavior="smooth"
-      className={`${newsreader.variable} ${newsreaderItalic.variable} ${publicSans.variable}`}
+      className={`${newsreader.variable} ${newsreaderItalic.variable} ${publicSans.variable} ${plexMono.variable}`}
       suppressHydrationWarning
     >
       <head>
@@ -84,6 +94,7 @@ export default function RootLayout({
         <a className="skip-link" href="#main">
           Skip to content
         </a>
+        <RepoBar />
         <Masthead />
         {children}
         <Footer />

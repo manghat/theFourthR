@@ -48,3 +48,6 @@ next-env.d.ts
 /.agents/
 /skills-lock.json
 /archive/
+
+# throwaway design prototypes (local only)
+/prototypes/
